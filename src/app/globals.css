@@ -15,6 +15,7 @@
   --color-ink-disabled: #a8a29e;
   --color-ink-accent: #c2410c;
   --color-ink-error: #dc2626;
+  --color-ink-warning: #ca8a04;
 
   /* backgrounds */
   --color-page: #ffffff;
@@ -29,6 +30,7 @@
   --color-success: #16a34a;
   --color-info: #2563eb;
   --color-warning: #ca8a04;
+  --color-warning-subtle: #fefce8;
 
   /* borders */
   --color-line: #d6d3d1;
@@ -42,6 +44,10 @@
   --text-h2: 32px;
   --text-h2--line-height: 40px;
   --text-h2--letter-spacing: -0.3px;
+
+  /* effects */
+  --shadow-sticky: 0 2px 8px 0 rgb(28 26 23 / 0.08);
+  --shadow-popover: 0 8px 24px 0 rgb(28 26 23 / 0.12);
 }
 
 body {
