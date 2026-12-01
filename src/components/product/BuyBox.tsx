@@ -2,10 +2,11 @@
 
 import Link from "next/link";
 import { useActionState, useState } from "react";
-import { CheckCircle2, Minus, Plus, ShoppingCart, X } from "lucide-react";
+import { CheckCircle2, ShoppingCart, X } from "lucide-react";
 import { createOneClickLead, type OneClickState } from "@/app/product/[slug]/actions";
 import { Button } from "@/components/ui/Button";
 import { Modal } from "@/components/ui/Modal";
+import { QtyStepper } from "@/components/ui/QtyStepper";
 import { addToCart, useCart } from "@/lib/cart";
 import { formatPrice } from "@/lib/format";
 import type { ProductVariant } from "@/db/queries/product";
@@ -86,37 +87,7 @@ export function BuyBox({ name, sku, variants, sizeChart }: Props) {
 
       <div className="flex flex-col gap-2">
         <div className="flex gap-3">
-          <div className="flex h-12 items-center rounded-lg border border-line">
-            <button
-              type="button"
-              aria-label="Менше"
-              disabled={qty <= 1}
-              onClick={() => setQty((q) => q - 1)}
-              className="flex size-12 items-center justify-center disabled:text-ink-disabled"
-            >
-              <Minus className="size-5" aria-hidden />
-            </button>
-            <input
-              type="number"
-              aria-label="Кількість"
-              min={1}
-              max={Math.max(1, left)}
-              value={qty}
-              onChange={(e) =>
-                setQty(Math.min(Math.max(1, Number(e.target.value) || 1), Math.max(1, left)))
-              }
-              className="w-14 [appearance:textfield] bg-transparent text-center font-medium [&::-webkit-inner-spin-button]:appearance-none"
-            />
-            <button
-              type="button"
-              aria-label="Більше"
-              disabled={qty >= left}
-              onClick={() => setQty((q) => q + 1)}
-              className="flex size-12 items-center justify-center disabled:text-ink-disabled"
-            >
-              <Plus className="size-5" aria-hidden />
-            </button>
-          </div>
+          <QtyStepper value={qty} max={left} onChange={setQty} />
           <Button
             className="flex-1"
             icon={<ShoppingCart aria-hidden />}

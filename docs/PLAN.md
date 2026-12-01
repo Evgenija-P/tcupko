@@ -130,15 +130,15 @@
 - [x] 0. Репо, `main`/`dev`, скіли, CLAUDE.md, план, макет переглянуто
 - [x] 1. `chore/setup` — Next + TS + Tailwind + ESLint/Prettier, OpenNext, Workers Builds
       (main/dev), заглушка на `tcupko.evgenija-borisjuk.workers.dev`, noindex для не-прод хостів
-- [ ] 2. `feat/design-system` — токени, шрифти, UI-кіт, Header + мегаменю + мобільний
+- [x] 2. `feat/design-system` — токени, шрифти, UI-кіт, Header + мегаменю + мобільний
       каталог, Footer
-- [ ] 3. `feat/db` — схема, міграції, seed (товари, варіанти, характеристики, теги);
+- [x] 3. `feat/db` — схема, міграції, seed (товари, варіанти, характеристики, теги);
       D1 створено: `tcupko`, id `f2400a59-7248-4b91-aba2-edb08f04a70e` — додати binding у
       `wrangler.jsonc`
-- [ ] 4. `feat/catalog` — головна, категорія/підкатегорія, фільтри, сортування, пагінація
-- [ ] 5. `feat/product` — сторінка товару, галерея, розміри, таблиця розмірів, SEO (JSON-LD)
-- [ ] 6. `feat/search` — пошук і підказки
-- [ ] 7. `feat/cart` — кошик, знижка, «Додано до кошика», «Зміна залишку»
+- [x] 4. `feat/catalog` — головна, категорія/підкатегорія, фільтри, сортування, пагінація
+- [x] 5. `feat/product` — сторінка товару, галерея, розміри, таблиця розмірів, SEO (JSON-LD)
+- [x] 6. `feat/search` — пошук і підказки
+- [x] 7. `feat/cart` — кошик, знижка, «Додано до кошика», «Зміна залишку»
 - [ ] 8. `feat/order` — форма, перевізники↔оплата, API НП, Turnstile, server action,
       Resend, «Замовлення оформлено», QR НБУ
 - [ ] 9. `feat/telegram` — бот: замовлення з кнопками, «в один клік», форми; Cron

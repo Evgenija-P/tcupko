@@ -1,19 +1,44 @@
 {
   "categories": [
-    { "slug": "zakhyst-ochei", "name": "Захист очей та обличчя", "sort": 1 },
-    { "slug": "okuliary", "name": "Окуляри захисні", "parent": "zakhyst-ochei", "sort": 1 },
-    { "slug": "shchytky-maski", "name": "Щитки та маски", "parent": "zakhyst-ochei", "sort": 2 },
+    {
+      "slug": "zakhyst-ochei",
+      "name": "Захист очей та обличчя",
+      "sort": 1
+    },
+    {
+      "slug": "okuliary",
+      "name": "Окуляри захисні",
+      "parent": "zakhyst-ochei",
+      "sort": 1
+    },
+    {
+      "slug": "shchytky-maski",
+      "name": "Щитки та маски",
+      "parent": "zakhyst-ochei",
+      "sort": 2
+    },
     {
       "slug": "skeltsia",
       "name": "Скельця та світлофільтри",
       "parent": "zakhyst-ochei",
       "sort": 3
     },
-
-    { "slug": "zakhyst-dykhannia", "name": "Захист органів дихання", "sort": 2 },
-    { "slug": "respiratory", "name": "Респіратори", "parent": "zakhyst-dykhannia", "sort": 1 },
-
-    { "slug": "zakhyst-ruk", "name": "Захист рук", "sort": 3 },
+    {
+      "slug": "zakhyst-dykhannia",
+      "name": "Захист органів дихання",
+      "sort": 2
+    },
+    {
+      "slug": "respiratory",
+      "name": "Респіратори",
+      "parent": "zakhyst-dykhannia",
+      "sort": 1
+    },
+    {
+      "slug": "zakhyst-ruk",
+      "name": "Захист рук",
+      "sort": 3
+    },
     {
       "slug": "rukavytsi-brezentovi",
       "name": "Рукавиці брезентові",
@@ -38,24 +63,63 @@
       "parent": "zakhyst-ruk",
       "sort": 4
     },
-
-    { "slug": "spetsodiah", "name": "Спецодяг", "sort": 4 },
-    { "slug": "zakhysni-kostiumy", "name": "Захисні костюми", "parent": "spetsodiah", "sort": 1 },
-    { "slug": "fartukhy", "name": "Фартухи", "parent": "spetsodiah", "sort": 2 },
+    {
+      "slug": "spetsodiah",
+      "name": "Спецодяг",
+      "sort": 4
+    },
+    {
+      "slug": "zakhysni-kostiumy",
+      "name": "Захисні костюми",
+      "parent": "spetsodiah",
+      "sort": 1
+    },
+    {
+      "slug": "fartukhy",
+      "name": "Фартухи",
+      "parent": "spetsodiah",
+      "sort": 2
+    },
     {
       "slug": "nakolinnyky-nalokitnyky",
       "name": "Наколінники та налокітники",
       "parent": "spetsodiah",
       "sort": 3
     },
-
-    { "slug": "abrazyvy", "name": "Абразиви", "sort": 5 },
-    { "slug": "vidrizni-kruhy", "name": "Відрізні круги", "parent": "abrazyvy", "sort": 1 },
-    { "slug": "shlifuvalni-kruhy", "name": "Шліфувальні круги", "parent": "abrazyvy", "sort": 2 },
-    { "slug": "shchitky", "name": "Щітки", "parent": "abrazyvy", "sort": 3 },
-
-    { "slug": "zvariuvannia", "name": "Зварювання", "sort": 6 },
-    { "slug": "elektrody", "name": "Електроди", "parent": "zvariuvannia", "sort": 1 },
+    {
+      "slug": "abrazyvy",
+      "name": "Абразиви",
+      "sort": 5
+    },
+    {
+      "slug": "vidrizni-kruhy",
+      "name": "Відрізні круги",
+      "parent": "abrazyvy",
+      "sort": 1
+    },
+    {
+      "slug": "shlifuvalni-kruhy",
+      "name": "Шліфувальні круги",
+      "parent": "abrazyvy",
+      "sort": 2
+    },
+    {
+      "slug": "shchitky",
+      "name": "Щітки",
+      "parent": "abrazyvy",
+      "sort": 3
+    },
+    {
+      "slug": "zvariuvannia",
+      "name": "Зварювання",
+      "sort": 6
+    },
+    {
+      "slug": "elektrody",
+      "name": "Електроди",
+      "parent": "zvariuvannia",
+      "sort": 1
+    },
     {
       "slug": "zvariuvalnyi-drit",
       "name": "Зварювальний дріт",
@@ -68,17 +132,64 @@
       "parent": "zvariuvannia",
       "sort": 3
     },
-    { "slug": "forsunky", "name": "Форсунки", "parent": "zvariuvannia", "sort": 4 },
-
-    { "slug": "zakhyst-holovy", "name": "Захист голови та слуху", "sort": 7 },
-    { "slug": "kasky", "name": "Каски", "parent": "zakhyst-holovy", "sort": 1 },
-    { "slug": "berushi", "name": "Беруші", "parent": "zakhyst-holovy", "sort": 2 },
-
-    { "slug": "hospodarski-tovary", "name": "Інструмент та господарські товари", "sort": 8 },
-    { "slug": "izolenta", "name": "Ізолента", "parent": "hospodarski-tovary", "sort": 1 },
-    { "slug": "markery", "name": "Маркери", "parent": "hospodarski-tovary", "sort": 2 },
-    { "slug": "ruletky", "name": "Рулетки", "parent": "hospodarski-tovary", "sort": 3 },
-    { "slug": "ushchilniuvachi", "name": "Ущільнювачі", "parent": "hospodarski-tovary", "sort": 4 },
+    {
+      "slug": "forsunky",
+      "name": "Форсунки",
+      "parent": "zvariuvannia",
+      "sort": 4
+    },
+    {
+      "slug": "zakhyst-holovy",
+      "name": "Захист голови та слуху",
+      "sort": 7
+    },
+    {
+      "slug": "kasky",
+      "name": "Каски",
+      "parent": "zakhyst-holovy",
+      "sort": 1
+    },
+    {
+      "slug": "berushi",
+      "name": "Беруші",
+      "parent": "zakhyst-holovy",
+      "sort": 2
+    },
+    {
+      "slug": "navushnyky",
+      "name": "Навушники",
+      "parent": "zakhyst-holovy",
+      "sort": 3
+    },
+    {
+      "slug": "hospodarski-tovary",
+      "name": "Інструмент та господарські товари",
+      "sort": 8
+    },
+    {
+      "slug": "izolenta",
+      "name": "Ізолента",
+      "parent": "hospodarski-tovary",
+      "sort": 1
+    },
+    {
+      "slug": "markery",
+      "name": "Маркери",
+      "parent": "hospodarski-tovary",
+      "sort": 2
+    },
+    {
+      "slug": "ruletky",
+      "name": "Рулетки",
+      "parent": "hospodarski-tovary",
+      "sort": 3
+    },
+    {
+      "slug": "ushchilniuvachi",
+      "name": "Ущільнювачі",
+      "parent": "hospodarski-tovary",
+      "sort": 4
+    },
     {
       "slug": "petli",
       "name": "Петлі для дверей і воріт",
@@ -87,15 +198,261 @@
     }
   ],
   "tags": [
-    { "slug": "zakhyst-ochei", "name": "Захист очей" },
-    { "slug": "zakhyst-dykhannia", "name": "Захист дихання" },
-    { "slug": "zakhyst-ruk", "name": "Захист рук" },
-    { "slug": "zakhyst-slukhu", "name": "Захист слуху" },
-    { "slug": "zvariuvannia", "name": "Зварювання" },
-    { "slug": "obrobka-metalu", "name": "Обробка металу" },
-    { "slug": "elektryka", "name": "Електрика" },
-    { "slug": "rozmitka", "name": "Розмітка та вимірювання" },
-    { "slug": "hospodarstvo", "name": "Ремонт і господарство" }
+    {
+      "slug": "zakhyst-ochei",
+      "name": "Захист очей"
+    },
+    {
+      "slug": "zakhyst-dykhannia",
+      "name": "Захист дихання"
+    },
+    {
+      "slug": "zakhyst-ruk",
+      "name": "Захист рук"
+    },
+    {
+      "slug": "zakhyst-slukhu",
+      "name": "Захист слуху"
+    },
+    {
+      "slug": "zvariuvannia",
+      "name": "Зварювання"
+    },
+    {
+      "slug": "obrobka-metalu",
+      "name": "Обробка металу"
+    },
+    {
+      "slug": "elektryka",
+      "name": "Електрика"
+    },
+    {
+      "slug": "rozmitka",
+      "name": "Розмітка та вимірювання"
+    },
+    {
+      "slug": "hospodarstvo",
+      "name": "Ремонт і господарство"
+    }
   ],
-  "products": []
+  "products": [
+    {
+      "sku": "UNIV-B",
+      "slug": "kaska-zakhysna-universal-bila",
+      "name": "Каска захисна «Універсал», біла",
+      "category": "kasky",
+      "price": 115,
+      "stock": 3,
+      "description": "Захищає голову під час будівельних і монтажних робіт. Внутрішнє оголів’я на стрічках, розмір 52–63 см. Вироблено в Україні.",
+      "attributes": {
+        "Колір": "білий"
+      },
+      "images": [
+        {
+          "path": "kaska-zakhysna-universal-bila-1.webp",
+          "alt": "Каска захисна «Універсал», біла"
+        },
+        {
+          "path": "kaska-zakhysna-universal-bila-2.webp",
+          "alt": "Каска захисна «Універсал», біла, фото 2"
+        },
+        {
+          "path": "kaska-zakhysna-universal-bila-3.webp",
+          "alt": "Каска захисна «Універсал», біла, фото 3"
+        }
+      ],
+      "isNew": true
+    },
+    {
+      "sku": "UNIV-CH",
+      "slug": "kaska-zakhysna-universal-chervona",
+      "name": "Каска захисна «Універсал», червона",
+      "category": "kasky",
+      "price": 115,
+      "stock": 5,
+      "description": "Захищає голову під час будівельних і монтажних робіт. Внутрішнє оголів’я на стрічках, розмір 52–63 см. Вироблено в Україні.",
+      "attributes": {
+        "Колір": "червоний"
+      },
+      "images": [
+        {
+          "path": "kaska-zakhysna-universal-chervona-1.webp",
+          "alt": "Каска захисна «Універсал», червона"
+        },
+        {
+          "path": "kaska-zakhysna-universal-chervona-2.webp",
+          "alt": "Каска захисна «Універсал», червона, фото 2"
+        },
+        {
+          "path": "kaska-zakhysna-universal-chervona-3.webp",
+          "alt": "Каска захисна «Універсал», червона, фото 3"
+        }
+      ],
+      "isNew": true
+    },
+    {
+      "sku": "20100",
+      "slug": "shchytok-sitchastyi-haisser-20100",
+      "name": "Щиток захисний сітчастий Haisser 20100",
+      "category": "shchytky-maski",
+      "price": 220,
+      "stock": 5,
+      "description": "Захищає обличчя під час роботи з тримерами, бензопилами й травокосарками. Матеріал: поліпропілен, метал. ДСТУ EN 1731:2017.",
+      "attributes": {
+        "Бренд": "Haisser"
+      },
+      "tags": ["zakhyst-ochei"],
+      "images": [
+        {
+          "path": "shchytok-sitchastyi-haisser-20100-1.webp",
+          "alt": "Щиток захисний сітчастий Haisser 20100"
+        },
+        {
+          "path": "shchytok-sitchastyi-haisser-20100-2.webp",
+          "alt": "Щиток захисний сітчастий Haisser 20100, фото 2"
+        },
+        {
+          "path": "shchytok-sitchastyi-haisser-20100-3.webp",
+          "alt": "Щиток захисний сітчастий Haisser 20100, фото 3"
+        }
+      ],
+      "isNew": true
+    },
+    {
+      "sku": "20010",
+      "slug": "shchytok-sitchastyi-werk-20010",
+      "name": "Щиток захисний сітчастий Werk 20010",
+      "category": "shchytky-maski",
+      "price": 205,
+      "stock": 3,
+      "description": "Для роботи з тримерами, бензопилами й травокосарками. Сітчастий екран, регульоване оголів’я.",
+      "attributes": {
+        "Бренд": "Werk"
+      },
+      "tags": ["zakhyst-ochei"],
+      "images": [
+        {
+          "path": "shchytok-sitchastyi-werk-20010-1.webp",
+          "alt": "Щиток захисний сітчастий Werk 20010"
+        },
+        {
+          "path": "shchytok-sitchastyi-werk-20010-2.webp",
+          "alt": "Щиток захисний сітчастий Werk 20010, фото 2"
+        },
+        {
+          "path": "shchytok-sitchastyi-werk-20010-3.webp",
+          "alt": "Щиток захисний сітчастий Werk 20010, фото 3"
+        }
+      ],
+      "isNew": true
+    },
+    {
+      "sku": "9431211",
+      "slug": "navushnyky-skladni-sigma-9431211",
+      "name": "Навушники захисні складні Sigma 9431211",
+      "category": "navushnyky",
+      "price": 170,
+      "stock": 7,
+      "description": "Захищають органи слуху, знижуючи шум у побуті та на гучних роботах. Складаються для зберігання.",
+      "attributes": {
+        "Бренд": "Sigma"
+      },
+      "tags": ["zakhyst-slukhu"],
+      "images": [
+        {
+          "path": "navushnyky-skladni-sigma-9431211-1.webp",
+          "alt": "Навушники захисні складні Sigma 9431211"
+        },
+        {
+          "path": "navushnyky-skladni-sigma-9431211-2.webp",
+          "alt": "Навушники захисні складні Sigma 9431211, фото 2"
+        }
+      ],
+      "isNew": true
+    },
+    {
+      "sku": "SP-0050",
+      "slug": "nakolinnyky-miaki-intertool-sp-0050",
+      "name": "Наколінники захисні м’які Intertool SP-0050, 2 шт",
+      "category": "nakolinnyky-nalokitnyky",
+      "price": 430,
+      "stock": 18,
+      "description": "Неопрен, усередині формована піна, кріплення двома еластичними ременями. Продаються коробкою, у коробці 2 шт.",
+      "attributes": {
+        "Бренд": "Intertool",
+        "Матеріал": "неопрен"
+      },
+      "tags": ["hospodarstvo"],
+      "images": [
+        {
+          "path": "nakolinnyky-miaki-intertool-sp-0050-1.webp",
+          "alt": "Наколінники захисні м’які Intertool SP-0050, 2 шт"
+        },
+        {
+          "path": "nakolinnyky-miaki-intertool-sp-0050-2.webp",
+          "alt": "Наколінники захисні м’які Intertool SP-0050, 2 шт, фото 2"
+        },
+        {
+          "path": "nakolinnyky-miaki-intertool-sp-0050-3.webp",
+          "alt": "Наколінники захисні м’які Intertool SP-0050, 2 шт, фото 3"
+        }
+      ],
+      "isNew": true
+    },
+    {
+      "sku": "9192225",
+      "slug": "okuliary-uvex-pheos-9192225",
+      "name": "Окуляри захисні uvex pheos 9192225",
+      "category": "okuliary",
+      "price": 200,
+      "stock": 8,
+      "description": "Прозора лінза, чорно-зелена оправа. Покриття проти запотівання всередині та проти подряпин зовні.",
+      "attributes": {
+        "Бренд": "uvex",
+        "Тип": "відкриті"
+      },
+      "tags": ["zakhyst-ochei"],
+      "images": [
+        {
+          "path": "okuliary-uvex-pheos-9192225-1.webp",
+          "alt": "Окуляри захисні uvex pheos 9192225"
+        },
+        {
+          "path": "okuliary-uvex-pheos-9192225-2.webp",
+          "alt": "Окуляри захисні uvex pheos 9192225, фото 2"
+        },
+        {
+          "path": "okuliary-uvex-pheos-9192225-3.webp",
+          "alt": "Окуляри захисні uvex pheos 9192225, фото 3"
+        }
+      ],
+      "isNew": true
+    },
+    {
+      "sku": "9411001",
+      "slug": "okuliary-zakryti-sigma-jet-9411001",
+      "name": "Окуляри захисні закриті Sigma Jet 9411001, прозорі",
+      "category": "okuliary",
+      "price": 145,
+      "stock": 10,
+      "description": "Захищають очі від летючих частинок під час слюсарних, будівельних і ремонтних робіт. Полікарбонатна лінза 1-го оптичного класу з покриттям проти подряпин, захист від УФ-випромінювання, вентиляція закритого типу.",
+      "attributes": {
+        "Бренд": "Sigma",
+        "Тип": "закриті",
+        "Матеріал": "полікарбонат"
+      },
+      "tags": ["zakhyst-ochei"],
+      "images": [
+        {
+          "path": "okuliary-zakryti-sigma-jet-9411001-1.webp",
+          "alt": "Окуляри захисні закриті Sigma Jet 9411001, прозорі"
+        },
+        {
+          "path": "okuliary-zakryti-sigma-jet-9411001-2.webp",
+          "alt": "Окуляри захисні закриті Sigma Jet 9411001, прозорі, фото 2"
+        }
+      ],
+      "isNew": true
+    }
+  ]
 }
