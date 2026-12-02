@@ -5,6 +5,7 @@ import { z } from "zod";
 import { getDb } from "@/db";
 import { leads, products, productVariants } from "@/db/schema";
 import { normalizeUaPhone } from "@/lib/phone";
+import { verifyTurnstile } from "@/lib/turnstile";
 
 export type OneClickState = { ok: true } | { ok: false; error: string } | null;
 
@@ -14,6 +15,7 @@ const schema = z.object({
   variantId: z.coerce.number().int().positive(),
   qty: z.coerce.number().int().min(1).max(999),
   website: z.string().max(0).optional(), // honeypot: bots fill every field
+  turnstile: z.string().max(2048).optional(),
 });
 
 /** "Купити в один клік": saves a lead; the owner calls back. Stock is NOT reserved. */
@@ -21,6 +23,9 @@ export async function createOneClickLead(_: OneClickState, form: FormData): Prom
   const parsed = schema.safeParse(Object.fromEntries(form));
   if (!parsed.success) {
     return { ok: false, error: parsed.error.issues[0]?.message ?? "Перевірте поля форми" };
+  }
+  if (!(await verifyTurnstile(parsed.data.turnstile))) {
+    return { ok: false, error: "Не вдалося підтвердити, що ви не робот. Спробуйте ще раз." };
   }
   const phone = normalizeUaPhone(parsed.data.phone);
   if (!phone) return { ok: false, error: "Вкажіть номер у форматі +380 XX XXX XX XX" };

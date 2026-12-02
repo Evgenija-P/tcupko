@@ -6,6 +6,7 @@ import { CheckCircle2, ShoppingCart, X } from "lucide-react";
 import { createOneClickLead, type OneClickState } from "@/app/product/[slug]/actions";
 import { Button } from "@/components/ui/Button";
 import { Modal } from "@/components/ui/Modal";
+import { Turnstile } from "@/components/ui/Turnstile";
 import { QtyStepper } from "@/components/ui/QtyStepper";
 import { addToCart, useCart } from "@/lib/cart";
 import { formatPrice } from "@/lib/format";
@@ -16,10 +17,11 @@ type Props = {
   sku: string;
   variants: ProductVariant[];
   sizeChart: string[][] | null;
+  turnstileSiteKey: string;
 };
 
 /** Size, quantity, "В кошик", "Купити в один клік" (Figma "Блок покупки"). */
-export function BuyBox({ name, sku, variants, sizeChart }: Props) {
+export function BuyBox({ name, sku, variants, sizeChart, turnstileSiteKey }: Props) {
   const sized = variants.some((v) => v.size);
   const firstInStock = variants.find((v) => v.stock > 0) ?? variants[0];
   const [variantId, setVariantId] = useState(firstInStock.id);
@@ -158,13 +160,17 @@ export function BuyBox({ name, sku, variants, sizeChart }: Props) {
       )}
 
       <Modal open={oneClick} onClose={() => setOneClick(false)} title="Купити в один клік">
-        <OneClickForm
-          key={`${variant.id}-${oneClick}`}
-          name={name}
-          sku={sku}
-          variant={variant}
-          qty={qty}
-        />
+        {/* mounted only while open: the Turnstile check runs when it is actually needed */}
+        {oneClick && (
+          <OneClickForm
+            key={variant.id}
+            name={name}
+            sku={sku}
+            variant={variant}
+            qty={qty}
+            turnstileSiteKey={turnstileSiteKey}
+          />
+        )}
       </Modal>
     </div>
   );
@@ -175,16 +181,23 @@ function OneClickForm({
   sku,
   variant,
   qty,
+  turnstileSiteKey,
 }: {
   name: string;
   sku: string;
   variant: ProductVariant;
   qty: number;
+  turnstileSiteKey: string;
 }) {
-  const [state, action, pending] = useActionState<OneClickState, FormData>(
-    createOneClickLead,
-    null,
-  );
+  const [token, setToken] = useState("");
+  const [round, setRound] = useState(0);
+  const [state, action, pending] = useActionState<OneClickState, FormData>(async (prev, form) => {
+    const result = await createOneClickLead(prev, form);
+    // a Turnstile token works once: ask for a fresh one after every attempt
+    setToken("");
+    setRound((n) => n + 1);
+    return result;
+  }, null);
 
   if (state?.ok) {
     return (
@@ -210,6 +223,7 @@ function OneClickForm({
       </div>
       <input type="hidden" name="variantId" value={variant.id} />
       <input type="hidden" name="qty" value={qty} />
+      <input type="hidden" name="turnstile" value={token} />
       <input
         type="text"
         name="website"
@@ -245,7 +259,8 @@ function OneClickForm({
           {state.error}
         </p>
       )}
-      <Button type="submit" loading={pending}>
+      <Turnstile key={round} siteKey={turnstileSiteKey} onToken={setToken} />
+      <Button type="submit" loading={pending} disabled={!token}>
         Замовити
       </Button>
       <p className="text-sm text-ink-muted">Ми зателефонуємо, щоб уточнити деталі</p>

@@ -4,6 +4,11 @@
   "name": "tcupko",
   "compatibility_date": "2026-11-13",
   "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+  // Public Turnstile key (the secret key is a Cloudflare secret). Plain-text variables set only
+  // in the dashboard are wiped by the next deploy, so it lives here.
+  "vars": {
+    "TURNSTILE_SITE_KEY": "0x4AAAAAAGcnH2mHfOG_JnDP",
+  },
   "assets": {
     "directory": ".open-next/assets",
     "binding": "ASSETS",

@@ -20,7 +20,7 @@ export default function CheckoutPage() {
           ]}
         />
         <h1 className="text-[32px] leading-10 font-bold lg:text-h1">Оформлення замовлення</h1>
-        <CheckoutForm />
+        <CheckoutForm turnstileSiteKey={process.env.TURNSTILE_SITE_KEY ?? ""} />
       </Container>
     </main>
   );

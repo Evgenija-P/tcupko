@@ -7,6 +7,7 @@ import { orderItems, orders, productVariants } from "@/db/schema";
 import { allowedPayments, checkDelivery, orderSchema, type OrderInput } from "@/lib/order";
 import { priceCart } from "@/lib/pricing";
 import { nextShipDate } from "@/lib/shipping";
+import { verifyTurnstile } from "@/lib/turnstile";
 
 export type PlaceOrderResult =
   | { ok: true; token: string }
@@ -22,6 +23,9 @@ export async function placeOrder(input: OrderInput): Promise<PlaceOrderResult> {
 
   const parsed = orderSchema.safeParse(input);
   if (!parsed.success) return invalid(parsed.error.issues[0]?.message ?? "Перевірте поля форми");
+  if (!(await verifyTurnstile(parsed.data.turnstileToken))) {
+    return invalid("Не вдалося підтвердити, що ви не робот. Спробуйте ще раз.");
+  }
   const { contacts, carrier, payment, comment, lines } = parsed.data;
   if (!allowedPayments[carrier].includes(payment)) {
     return invalid("Такий спосіб оплати недоступний для цієї доставки");
