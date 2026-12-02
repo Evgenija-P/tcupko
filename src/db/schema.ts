@@ -175,6 +175,8 @@ export const orders = sqliteTable("orders", {
   payUntil: integer({ mode: "timestamp" }),
   customerEmailSentAt: integer({ mode: "timestamp" }),
   ownerNotifiedAt: integer({ mode: "timestamp" }),
+  /** The owner's Telegram card: edited when the status changes. */
+  telegramMessageId: integer(),
 });
 
 /** Snapshot of what was bought, at the price of that moment. */
