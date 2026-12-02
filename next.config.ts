@@ -12,6 +12,19 @@ const nextConfig: NextConfig = {
       },
     },
   },
+  // One canonical host: www.tcupko.shop → tcupko.shop (permanent).
+  async redirects() {
+    return PRODUCTION_HOST
+      ? [
+          {
+            source: "/:path*",
+            has: [{ type: "host" as const, value: `www.${PRODUCTION_HOST}` }],
+            destination: `https://${PRODUCTION_HOST}/:path*`,
+            permanent: true,
+          },
+        ]
+      : [];
+  },
   // Only the production host may be indexed: *.workers.dev and preview URLs get noindex.
   async headers() {
     return [
