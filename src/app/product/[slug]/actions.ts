@@ -4,6 +4,7 @@ import { eq } from "drizzle-orm";
 import { z } from "zod";
 import { getDb } from "@/db";
 import { leads, products, productVariants } from "@/db/schema";
+import { notifyLead } from "@/lib/notify-owner";
 import { normalizeUaPhone } from "@/lib/phone";
 import { verifyTurnstile } from "@/lib/turnstile";
 
@@ -45,19 +46,31 @@ export async function createOneClickLead(_: OneClickState, form: FormData): Prom
     .where(eq(productVariants.id, parsed.data.variantId));
   if (!row) return { ok: false, error: "Товар не знайдено, оновіть сторінку" };
 
-  await db.insert(leads).values({
-    type: "one_click",
+  const price = row.price ?? row.productPrice;
+  const [lead] = await db
+    .insert(leads)
+    .values({
+      type: "one_click",
+      name: parsed.data.name,
+      phone,
+      payload: {
+        variantId: parsed.data.variantId,
+        qty: parsed.data.qty,
+        productName: row.name,
+        sku: row.sku,
+        size: row.size,
+        price,
+      },
+    })
+    .returning({ id: leads.id });
+  notifyLead(lead.id, {
     name: parsed.data.name,
     phone,
-    payload: {
-      variantId: parsed.data.variantId,
-      qty: parsed.data.qty,
-      productName: row.name,
-      sku: row.sku,
-      size: row.size,
-      price: row.price ?? row.productPrice,
-    },
+    productName: row.name,
+    sku: row.sku,
+    size: row.size,
+    qty: parsed.data.qty,
+    price,
   });
-  // TODO(feat/telegram): notify the owner.
   return { ok: true };
 }
