@@ -9,6 +9,7 @@ import { OrderSummary } from "@/components/cart/OrderSummary";
 import { StockNotice } from "@/components/cart/StockNotice";
 import { Button, ButtonLink } from "@/components/ui/Button";
 import { TextArea, TextField } from "@/components/ui/Field";
+import { Turnstile } from "@/components/ui/Turnstile";
 import { RadioCard } from "@/components/ui/RadioCard";
 import { contacts as shop } from "@/constants/contacts";
 import { clearCart, useStockChanges } from "@/lib/cart";
@@ -42,7 +43,7 @@ const emptyForm = {
 };
 type Form = typeof emptyForm;
 
-export function CheckoutForm() {
+export function CheckoutForm({ turnstileSiteKey }: { turnstileSiteKey: string }) {
   // the form lives above CartData so that re-reading the stock never resets it
   const [form, setForm] = useState<Form>(emptyForm);
   const [step, setStep] = useState(0);
@@ -85,6 +86,7 @@ export function CheckoutForm() {
             step={step}
             setStep={setStep}
             onDone={() => setDone(true)}
+            turnstileSiteKey={turnstileSiteKey}
           />
         )}
       </CartData>
@@ -102,12 +104,14 @@ function Steps({
   step,
   setStep,
   onDone,
+  turnstileSiteKey,
 }: StepProps & {
   rows: Row[];
   recheck: () => void;
   step: number;
   setStep: (step: number) => void;
   onDone: () => void;
+  turnstileSiteKey: string;
 }) {
   const totals = priceCart(rows);
   const [errors, setErrors] = useState<Errors>({});
@@ -161,6 +165,7 @@ function Steps({
             recheck={recheck}
             back={() => go(1)}
             onDone={onDone}
+            turnstileSiteKey={turnstileSiteKey}
           />
         )}
       </div>
@@ -289,12 +294,21 @@ function PaymentStep({
   recheck,
   back,
   onDone,
-}: StepProps & { rows: Row[]; recheck: () => void; back: () => void; onDone: () => void }) {
+  turnstileSiteKey,
+}: StepProps & {
+  rows: Row[];
+  recheck: () => void;
+  back: () => void;
+  onDone: () => void;
+  turnstileSiteKey: string;
+}) {
   const router = useRouter();
   const changes = useStockChanges();
   const [pending, startTransition] = useTransition();
   const [error, setError] = useState("");
   const [stale, setStale] = useState(false);
+  const [token, setToken] = useState("");
+  const [round, setRound] = useState(0);
   const c = form.contacts;
 
   function confirm(e: FormEvent) {
@@ -304,6 +318,7 @@ function PaymentStep({
       const result = await placeOrder({
         ...form,
         accepted: true,
+        turnstileToken: token,
         lines: rows.map((r) => ({ variantId: r.variantId, qty: r.qty })),
       }).catch(() => null);
       if (result?.ok) {
@@ -312,6 +327,9 @@ function PaymentStep({
         router.replace(`/checkout/done/${result.token}`);
         return;
       }
+      // a Turnstile token works once: ask for a fresh one before the next attempt
+      setToken("");
+      setRound((n) => n + 1);
       if (result?.reason === "stock") {
         setStale(true);
         recheck();
@@ -421,7 +439,8 @@ function PaymentStep({
           {error}
         </p>
       )}
-      <Button type="submit" loading={pending} disabled={!form.accepted || stale}>
+      <Turnstile key={round} siteKey={turnstileSiteKey} onToken={setToken} />
+      <Button type="submit" loading={pending} disabled={!form.accepted || stale || !token}>
         Підтвердити замовлення
       </Button>
       <p className="text-xs text-ink-muted">

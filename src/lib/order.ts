@@ -101,6 +101,7 @@ export const orderSchema = z.object({
     .min(1)
     .max(100),
   website: z.string().max(0), // honeypot: bots fill every field
+  turnstileToken: z.string().min(1, "Не вдалося підтвердити, що ви не робот").max(2048),
 });
 
 export type OrderInput = z.input<typeof orderSchema>;
