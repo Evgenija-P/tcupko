@@ -1,7 +1,8 @@
 "use client";
 
 import Script from "next/script";
-import { useCallback, useRef } from "react";
+import { useCallback, useRef, useState } from "react";
+import { contacts } from "@/constants/contacts";
 
 type Api = {
   render: (el: HTMLElement, options: Record<string, unknown>) => string;
@@ -22,8 +23,10 @@ type Props = {
 /**
  * Cloudflare Turnstile: normally invisible, shows a check only if it doubts the visitor.
  * The token is single-use: to get a new one, remount the component (change its `key`).
+ * It tells the visitor what is going on, so a failed check never leaves a silently grey button.
  */
 export function Turnstile({ siteKey, onToken }: Props) {
+  const [status, setStatus] = useState<"checking" | "ok" | "failed">("checking");
   const widget = useRef<string | undefined>(undefined);
   const box = useRef<HTMLDivElement | null>(null);
 
@@ -33,9 +36,23 @@ export function Turnstile({ siteKey, onToken }: Props) {
       sitekey: siteKey,
       appearance: "interaction-only",
       language: "uk",
-      callback: onToken,
-      "expired-callback": () => onToken(""),
-      "error-callback": () => onToken(""),
+      callback: (token: string) => {
+        setStatus("ok");
+        onToken(token);
+      },
+      // an expired token is refreshed by Turnstile itself
+      "expired-callback": () => {
+        setStatus("checking");
+        onToken("");
+      },
+      "error-callback": () => {
+        setStatus("failed");
+        onToken("");
+      },
+      "timeout-callback": () => {
+        setStatus("failed");
+        onToken("");
+      },
     });
   }, [siteKey, onToken]);
 
@@ -60,6 +77,15 @@ export function Turnstile({ siteKey, onToken }: Props) {
         onReady={render}
       />
       <div ref={attach} />
+      {status === "checking" && (
+        <p className="text-xs text-ink-muted">Перевіряємо, що ви не робот…</p>
+      )}
+      {status === "failed" && (
+        <p role="alert" className="text-sm text-ink-error">
+          Не вдалося пройти перевірку. Оновіть сторінку або зателефонуйте {contacts.phone}: оформимо
+          замовлення по телефону.
+        </p>
+      )}
     </>
   );
 }
