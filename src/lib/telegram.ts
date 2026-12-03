@@ -1,7 +1,5 @@
-import "server-only";
-
 /**
- * Telegram Bot API for owner notifications. Never throws: a failed message must not break an
+ * Telegram Bot API for owner notifications (also used by the scheduled job, hence no `server-only`). Never throws: a failed message must not break an
  * order. The bot token sits in the request URL, so errors are logged without it.
  */
 const TIMEOUT_MS = 5000;

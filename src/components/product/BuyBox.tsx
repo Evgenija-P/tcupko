@@ -191,7 +191,15 @@ function OneClickForm({
 }) {
   const [token, setToken] = useState("");
   const [round, setRound] = useState(0);
+  const [values, setValues] = useState<Record<string, string>>({});
   const [state, action, pending] = useActionState<OneClickState, FormData>(async (prev, form) => {
+    // React resets the form after an action: remember what was typed and put it back
+    setValues(
+      Object.fromEntries([...form].filter(([, v]) => typeof v === "string")) as Record<
+        string,
+        string
+      >,
+    );
     const result = await createOneClickLead(prev, form);
     // a Turnstile token works once: ask for a fresh one after every attempt
     setToken("");
@@ -236,6 +244,7 @@ function OneClickForm({
         Ім&apos;я*
         <input
           name="name"
+          defaultValue={values.name}
           required
           autoComplete="name"
           placeholder="Введіть ім'я"
@@ -246,6 +255,7 @@ function OneClickForm({
         Телефон*
         <input
           name="phone"
+          defaultValue={values.phone}
           type="tel"
           required
           inputMode="tel"

@@ -64,7 +64,7 @@ export function orderButtons(o: Pick<OrderForMessage, "id" | "status" | "payment
   ];
 }
 
-export function leadMessage(l: {
+export function oneClickMessage(l: {
   name: string | null;
   phone: string;
   productName: string;
@@ -81,5 +81,29 @@ export function leadMessage(l: {
     `Код: ${h(l.sku)} · ${l.qty} шт × ${formatPrice(l.price)}`,
     "",
     "Передзвоніть клієнту. Залишок не списано.",
+  ].join("\n");
+}
+
+export function contactMessage(c: { name: string; contact: string; message: string }): string {
+  return ["<b>Повідомлення з сайту</b>", `${h(c.name)} · ${h(c.contact)}`, "", h(c.message)].join(
+    "\n",
+  );
+}
+
+export function wholesaleMessage(w: {
+  company: string;
+  name: string;
+  phone: string;
+  email: string;
+  items: string;
+  comment: string;
+}): string {
+  return [
+    "<b>Запит на гуртову пропозицію</b>",
+    ...(w.company ? [h(w.company)] : []),
+    `${h(w.name)} · ${h(w.phone)}${w.email ? ` · ${h(w.email)}` : ""}`,
+    "",
+    h(w.items),
+    ...(w.comment ? ["", `Коментар: ${h(w.comment)}`] : []),
   ].join("\n");
 }
