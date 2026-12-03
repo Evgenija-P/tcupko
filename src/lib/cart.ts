@@ -88,3 +88,5 @@ export function useStockChanges(): StockChange[] {
 }
 
 export const dismissStockChanges = () => setNotices([]);
+
+export const clearCart = () => store.write([]);

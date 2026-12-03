@@ -169,7 +169,13 @@ export default async function ProductPage({ params }: PageProps<"/product/[slug]
                 </>
               )}
 
-              <BuyBox name={p.name} sku={p.sku} variants={p.variants} sizeChart={p.sizeChart} />
+              <BuyBox
+                name={p.name}
+                sku={p.sku}
+                variants={p.variants}
+                sizeChart={p.sizeChart}
+                turnstileSiteKey={process.env.TURNSTILE_SITE_KEY ?? ""}
+              />
 
               <ul className="flex flex-col gap-4 border-t border-line-subtle pt-4 text-sm">
                 {conditions.map(({ icon: Icon, title, text }) => (

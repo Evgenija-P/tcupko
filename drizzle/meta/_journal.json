@@ -29,6 +29,20 @@
       "when": 1794825618483,
       "tag": "0003_superb_masked_marvel",
       "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "6",
+      "when": 1796135547899,
+      "tag": "0004_chief_molten_man",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "6",
+      "when": 1796227241903,
+      "tag": "0005_omniscient_blob",
+      "breakpoints": true
     }
   ]
 }

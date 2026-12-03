@@ -149,3 +149,52 @@ export const productImages = sqliteTable(
   },
   (t) => [index("images_product_idx").on(t.productId)],
 );
+
+export const orders = sqliteTable("orders", {
+  id: integer().primaryKey({ autoIncrement: true }), // order number = id + 10000
+  /** Unguessable key of the "order placed" page (it shows personal data). */
+  token: text().notNull().unique(),
+  createdAt: integer({ mode: "timestamp" })
+    .notNull()
+    .default(sql`(unixepoch())`),
+  firstName: text().notNull(),
+  lastName: text().notNull(),
+  phone: text().notNull(),
+  email: text().notNull(),
+  carrier: text({ enum: ["np", "ukrposhta", "meest", "pickup"] }).notNull(),
+  delivery: text({ mode: "json" }).$type<Record<string, string>>().notNull(),
+  payment: text({ enum: ["iban", "cod", "cash"] }).notNull(),
+  subtotal: integer().notNull(),
+  discount: integer().notNull(),
+  total: integer().notNull(),
+  comment: text(),
+  status: text({ enum: ["new", "paid", "shipped", "cancelled"] })
+    .notNull()
+    .default("new"),
+  shipDate: text(), // YYYY-MM-DD; null = after payment / by arrangement
+  payUntil: integer({ mode: "timestamp" }),
+  customerEmailSentAt: integer({ mode: "timestamp" }),
+  ownerNotifiedAt: integer({ mode: "timestamp" }),
+  /** The owner's Telegram card: edited when the status changes. */
+  telegramMessageId: integer(),
+});
+
+/** Snapshot of what was bought, at the price of that moment. */
+export const orderItems = sqliteTable(
+  "order_items",
+  {
+    id: integer().primaryKey({ autoIncrement: true }),
+    orderId: integer()
+      .notNull()
+      .references(() => orders.id, { onDelete: "cascade" }),
+    variantId: integer()
+      .notNull()
+      .references(() => productVariants.id),
+    name: text().notNull(),
+    sku: text().notNull(),
+    size: text().notNull().default(""),
+    price: integer().notNull(),
+    qty: integer().notNull(),
+  },
+  (t) => [index("order_items_order_idx").on(t.orderId)],
+);
