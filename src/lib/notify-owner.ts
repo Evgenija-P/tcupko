@@ -4,7 +4,7 @@ import { getDb } from "@/db";
 import { getOrder, getOrderForMessage, setOwnerNotified } from "@/db/queries/order";
 import { leads } from "@/db/schema";
 import { inBackground } from "./background";
-import { leadMessage, orderButtons, orderMessage } from "./order-message";
+import { orderButtons, orderMessage } from "./order-message";
 import { sendToOwner } from "./telegram";
 
 export function notifyNewOrder(token: string) {
@@ -17,11 +17,10 @@ export function notifyNewOrder(token: string) {
   });
 }
 
-type LeadInfo = Parameters<typeof leadMessage>[0];
-
-export function notifyLead(id: number, info: LeadInfo) {
+/** `html` is a ready, escaped message (see order-message.ts). */
+export function notifyLead(id: number, html: string) {
   inBackground("Owner lead notification", async () => {
-    const messageId = await sendToOwner(leadMessage(info));
+    const messageId = await sendToOwner(html);
     if (messageId) {
       await getDb().update(leads).set({ ownerNotifiedAt: new Date() }).where(eq(leads.id, id));
     }

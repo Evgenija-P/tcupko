@@ -5,6 +5,7 @@ import { z } from "zod";
 import { getDb } from "@/db";
 import { leads, products, productVariants } from "@/db/schema";
 import { notifyLead } from "@/lib/notify-owner";
+import { oneClickMessage } from "@/lib/order-message";
 import { normalizeUaPhone } from "@/lib/phone";
 import { verifyTurnstile } from "@/lib/turnstile";
 
@@ -63,14 +64,17 @@ export async function createOneClickLead(_: OneClickState, form: FormData): Prom
       },
     })
     .returning({ id: leads.id });
-  notifyLead(lead.id, {
-    name: parsed.data.name,
-    phone,
-    productName: row.name,
-    sku: row.sku,
-    size: row.size,
-    qty: parsed.data.qty,
-    price,
-  });
+  notifyLead(
+    lead.id,
+    oneClickMessage({
+      name: parsed.data.name,
+      phone,
+      productName: row.name,
+      sku: row.sku,
+      size: row.size,
+      qty: parsed.data.qty,
+      price,
+    }),
+  );
   return { ok: true };
 }

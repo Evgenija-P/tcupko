@@ -3,9 +3,17 @@ import type { CategoryNode } from "@/db/queries/catalog";
 import { CategoryIcon } from "./CategoryIcon";
 
 /** Figma "Category Tile". No category photos yet → the icon sits in the image slot. */
-export function CategoryTiles({ categories }: { categories: CategoryNode[] }) {
+export function CategoryTiles({
+  categories,
+  columns = 8,
+}: {
+  categories: CategoryNode[];
+  columns?: 4 | 8;
+}) {
   return (
-    <ul className="-mx-4 flex gap-3 overflow-x-auto px-4 pb-2 lg:mx-0 lg:grid lg:grid-cols-8 lg:gap-4 lg:px-0 [&::-webkit-scrollbar]:hidden">
+    <ul
+      className={`-mx-4 flex gap-3 overflow-x-auto px-4 pb-2 lg:mx-0 lg:grid lg:gap-4 ${columns === 4 ? "lg:grid-cols-4" : "lg:grid-cols-8"} lg:px-0 [&::-webkit-scrollbar]:hidden`}
+    >
       {categories.map((c) => (
         <li key={c.id} className="w-[120px] shrink-0 lg:w-auto">
           <Link

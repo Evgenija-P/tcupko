@@ -1,7 +1,8 @@
 import "server-only";
-import { and, eq, sql } from "drizzle-orm";
+import { eq, sql } from "drizzle-orm";
 import { getDb } from "@/db";
 import { orderItems, orders, productVariants } from "@/db/schema";
+import { cancelNewOrder, loadOrderForMessage, markOrderPaid } from "@/db/order-status";
 
 export async function getOrder(token: string) {
   const db = getDb();
@@ -26,23 +27,7 @@ export async function getOrder(token: string) {
   return { order, items };
 }
 
-/** Everything the owner's Telegram card needs. */
-export async function getOrderForMessage(id: number) {
-  const db = getDb();
-  const [order] = await db.select().from(orders).where(eq(orders.id, id));
-  if (!order) return null;
-  const items = await db
-    .select({
-      name: orderItems.name,
-      sku: orderItems.sku,
-      size: orderItems.size,
-      qty: orderItems.qty,
-      price: orderItems.price,
-    })
-    .from(orderItems)
-    .where(eq(orderItems.orderId, id));
-  return { ...order, items };
-}
+export const getOrderForMessage = (id: number) => loadOrderForMessage(getDb(), id);
 
 export async function setOwnerNotified(id: number, messageId: number) {
   await getDb()
@@ -51,47 +36,9 @@ export async function setOwnerNotified(id: number, messageId: number) {
     .where(eq(orders.id, id));
 }
 
-/** new → paid. Returns false if the order was not "new" (already handled). */
-export async function markPaid(id: number, shipDate: string): Promise<boolean> {
-  const done = await getDb()
-    .update(orders)
-    .set({ status: "paid", shipDate })
-    .where(and(eq(orders.id, id), eq(orders.status, "new")))
-    .returning({ id: orders.id });
-  return done.length > 0;
-}
+export const markPaid = (id: number, shipDate: string) => markOrderPaid(getDb(), id, shipDate);
 
-/**
- * new → cancelled and the stock goes back. One D1 batch (one transaction): the stock is
- * returned only while the order is still "new", and the status flips in the last statement,
- * so a double click returns the stock once. Returns false if it was not "new".
- */
-export async function cancelOrder(id: number): Promise<boolean> {
-  const db = getDb();
-  const items = await db
-    .select({ variantId: orderItems.variantId, qty: orderItems.qty })
-    .from(orderItems)
-    .where(eq(orderItems.orderId, id));
-  const stillNew = sql`EXISTS (SELECT 1 FROM orders WHERE id = ${id} AND status = 'new')`;
-
-  // the list always ends with the status update, so it is never empty
-  const statements = [
-    ...items.map((i) =>
-      db
-        .update(productVariants)
-        .set({ stock: sql`${productVariants.stock} + ${i.qty}` })
-        .where(and(eq(productVariants.id, i.variantId), stillNew)),
-    ),
-    db
-      .update(orders)
-      .set({ status: "cancelled" })
-      .where(and(eq(orders.id, id), eq(orders.status, "new")))
-      .returning({ id: orders.id }),
-  ] as unknown as Parameters<typeof db.batch>[0];
-  const results = await db.batch(statements);
-  const last = results[results.length - 1] as { id: number }[];
-  return last.length > 0;
-}
+export const cancelOrder = (id: number) => cancelNewOrder(getDb(), id);
 
 export async function setCustomerEmailSent(id: number) {
   await getDb().update(orders).set({ customerEmailSentAt: new Date() }).where(eq(orders.id, id));
