@@ -7,10 +7,13 @@ import { OrderSummary } from "@/components/cart/OrderSummary";
 import { Breadcrumbs } from "@/components/catalog/Breadcrumbs";
 import { ButtonLink } from "@/components/ui/Button";
 import { CopyButton } from "@/components/ui/CopyButton";
+import { QrCode } from "@/components/ui/QrCode";
 import { contacts } from "@/constants/contacts";
 import { getOrder } from "@/db/queries/order";
 import { formatPrice } from "@/lib/format";
+import { nbuQrLink } from "@/lib/nbu-qr";
 import { deliveryLabel, orderNumber, payments } from "@/lib/order";
+import { getPaymentDetails } from "@/lib/requisites";
 
 export const metadata: Metadata = {
   title: "Замовлення оформлено",
@@ -69,7 +72,7 @@ export default async function OrderDonePage({ params }: PageProps<"/checkout/don
               </p>
             </section>
 
-            {order.payment === "iban" && <Requisites total={order.total} number={number} />}
+            {order.payment === "iban" && <Requisites total={order.total} id={order.id} />}
 
             <section className="flex flex-col gap-4">
               <h2 className="text-xl font-semibold">Склад замовлення · {count} шт</h2>
@@ -105,6 +108,34 @@ export default async function OrderDonePage({ params }: PageProps<"/checkout/don
               </ul>
             </section>
 
+            <section className="flex flex-col gap-3">
+              <h2 className="text-xl font-semibold">Що далі?</h2>
+              <ol className="flex flex-col gap-3">
+                <li>
+                  <p className="font-medium">1. Підтвердження</p>
+                  <p className="text-sm text-ink-muted">
+                    {order.customerEmailSentAt
+                      ? `Лист із деталями вже надіслано на ${order.email}.`
+                      : `Надішлемо лист із деталями на ${order.email}.`}
+                  </p>
+                </li>
+                <li>
+                  <p className="font-medium">2. Комплектування</p>
+                  <p className="text-sm text-ink-muted">
+                    Перевіримо замовлення та підготуємо товари до відправлення.
+                  </p>
+                </li>
+                <li>
+                  <p className="font-medium">3. Відправлення</p>
+                  <p className="text-sm text-ink-muted">
+                    {order.carrier === "pickup"
+                      ? "Час і місце самовивозу узгодимо телефоном."
+                      : "Надішлемо номер накладної та статус доставки повідомленням."}
+                  </p>
+                </li>
+              </ol>
+            </section>
+
             <ButtonLink href="/catalog">Перейти до каталогу</ButtonLink>
           </div>
           <OrderSummary
@@ -119,23 +150,22 @@ export default async function OrderDonePage({ params }: PageProps<"/checkout/don
 }
 
 /** Bank details come from secrets; without them the owner sends them by hand. */
-function Requisites({ total, number }: { total: number; number: number }) {
-  const { SHOP_IBAN, SHOP_RECIPIENT, SHOP_TAX_ID } = process.env;
-  const rows =
-    SHOP_IBAN && SHOP_RECIPIENT && SHOP_TAX_ID
-      ? [
-          ["Отримувач", SHOP_RECIPIENT],
-          ["IBAN", SHOP_IBAN],
-          ["РНОКПП", SHOP_TAX_ID],
-          ["Сума", (total / 100).toFixed(2)],
-          ["Призначення", `Замовлення №${number}`],
-        ]
-      : [];
+function Requisites({ total, id }: { total: number; id: number }) {
+  const pay = getPaymentDetails(total, id);
+  const rows = pay
+    ? [
+        ["Отримувач", pay.recipient],
+        ["IBAN", pay.iban],
+        ["РНОКПП", pay.taxId],
+        ["Сума", pay.amount],
+        ["Призначення", pay.purpose],
+      ]
+    : [];
 
   return (
     <section className="flex flex-col gap-3 rounded-xl bg-surface p-6">
       <h2 className="text-xl font-semibold">Реквізити для оплати</h2>
-      {rows.length ? (
+      {pay ? (
         <>
           <p className="text-sm text-ink-muted">Оплатіть протягом 48 годин.</p>
           <dl className="flex flex-col gap-2">
@@ -149,6 +179,12 @@ function Requisites({ total, number }: { total: number; number: number }) {
               </div>
             ))}
           </dl>
+          <div className="flex flex-col gap-2 pt-2">
+            <QrCode value={nbuQrLink(pay)} label="QR-код для оплати" />
+            <p className="text-sm text-ink-muted">
+              Скануйте в застосунку свого банку: сума й призначення заповняться автоматично.
+            </p>
+          </div>
         </>
       ) : (
         <p>Реквізити надішлемо вам після підтвердження замовлення.</p>
