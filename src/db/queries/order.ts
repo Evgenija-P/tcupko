@@ -92,3 +92,7 @@ export async function cancelOrder(id: number): Promise<boolean> {
   const last = results[results.length - 1] as { id: number }[];
   return last.length > 0;
 }
+
+export async function setCustomerEmailSent(id: number) {
+  await getDb().update(orders).set({ customerEmailSentAt: new Date() }).where(eq(orders.id, id));
+}

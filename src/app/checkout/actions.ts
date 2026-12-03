@@ -5,6 +5,7 @@ import { getDb } from "@/db";
 import { getCartItems } from "@/db/queries/cart";
 import { orderItems, orders, productVariants } from "@/db/schema";
 import { allowedPayments, checkDelivery, orderSchema, type OrderInput } from "@/lib/order";
+import { notifyCustomer } from "@/lib/notify-customer";
 import { notifyNewOrder } from "@/lib/notify-owner";
 import { priceCart } from "@/lib/pricing";
 import { nextShipDate } from "@/lib/shipping";
@@ -95,6 +96,6 @@ export async function placeOrder(input: OrderInput): Promise<PlaceOrderResult> {
   }
 
   notifyNewOrder(token);
-  // TODO(feat/order): customer email (Resend)
+  await notifyCustomer(token);
   return { ok: true, token };
 }
