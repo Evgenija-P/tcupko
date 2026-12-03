@@ -16,6 +16,8 @@ const eslintConfig = defineConfig([
     ".open-next/**",
     ".wrangler/**",
     "cloudflare-env.d.ts",
+    // Worker entry: bundled by Wrangler, imports a file that only exists after the build
+    "worker.ts",
   ]),
 ]);
 

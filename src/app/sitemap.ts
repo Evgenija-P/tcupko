@@ -14,6 +14,7 @@ const staticPaths = [
   "/delivery",
   "/returns",
   "/contacts",
+  "/wholesale",
   "/offer",
   "/privacy",
 ];
