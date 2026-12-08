@@ -195,6 +195,42 @@
       "name": "Петлі для дверей і воріт",
       "parent": "hospodarski-tovary",
       "sort": 5
+    },
+    {
+      "slug": "rukavychky-pvkh-tsilni",
+      "name": "Рукавички з суцільним ПВХ-покриттям",
+      "parent": "zakhyst-ruk",
+      "sort": 5
+    },
+    {
+      "slug": "shlifuvalni-strichky",
+      "name": "Шліфувальні стрічки",
+      "parent": "abrazyvy",
+      "sort": 4
+    },
+    {
+      "slug": "aksesuary-zvariuvannia",
+      "name": "Аксесуари для зварювання",
+      "parent": "zvariuvannia",
+      "sort": 5
+    },
+    {
+      "slug": "dysky-pylialni",
+      "name": "Диски пиляльні",
+      "parent": "hospodarski-tovary",
+      "sort": 6
+    },
+    {
+      "slug": "koronky",
+      "name": "Коронки по бетону",
+      "parent": "hospodarski-tovary",
+      "sort": 7
+    },
+    {
+      "slug": "rozetky",
+      "name": "Розетки",
+      "parent": "hospodarski-tovary",
+      "sort": 8
     }
   ],
   "tags": [
@@ -237,222 +273,2946 @@
   ],
   "products": [
     {
-      "sku": "UNIV-B",
-      "slug": "kaska-zakhysna-universal-bila",
-      "name": "Каска захисна «Універсал», біла",
-      "category": "kasky",
-      "price": 115,
-      "stock": 3,
-      "description": "Захищає голову під час будівельних і монтажних робіт. Внутрішнє оголів’я на стрічках, розмір 52–63 см. Вироблено в Україні.",
-      "attributes": {
-        "Колір": "білий"
-      },
-      "images": [
-        {
-          "path": "kaska-zakhysna-universal-bila-1.webp",
-          "alt": "Каска захисна «Універсал», біла"
-        },
-        {
-          "path": "kaska-zakhysna-universal-bila-2.webp",
-          "alt": "Каска захисна «Універсал», біла, фото 2"
-        },
-        {
-          "path": "kaska-zakhysna-universal-bila-3.webp",
-          "alt": "Каска захисна «Універсал», біла, фото 3"
-        }
-      ],
-      "isNew": true
-    },
-    {
-      "sku": "UNIV-CH",
-      "slug": "kaska-zakhysna-universal-chervona",
-      "name": "Каска захисна «Універсал», червона",
-      "category": "kasky",
-      "price": 115,
-      "stock": 5,
-      "description": "Захищає голову під час будівельних і монтажних робіт. Внутрішнє оголів’я на стрічках, розмір 52–63 см. Вироблено в Україні.",
-      "attributes": {
-        "Колір": "червоний"
-      },
-      "images": [
-        {
-          "path": "kaska-zakhysna-universal-chervona-1.webp",
-          "alt": "Каска захисна «Універсал», червона"
-        },
-        {
-          "path": "kaska-zakhysna-universal-chervona-2.webp",
-          "alt": "Каска захисна «Універсал», червона, фото 2"
-        },
-        {
-          "path": "kaska-zakhysna-universal-chervona-3.webp",
-          "alt": "Каска захисна «Універсал», червона, фото 3"
-        }
-      ],
-      "isNew": true
-    },
-    {
-      "sku": "20100",
-      "slug": "shchytok-sitchastyi-haisser-20100",
-      "name": "Щиток захисний сітчастий Haisser 20100",
+      "sku": "S001",
+      "slug": "shchytok-zakhysnyi-400x200-mm-face-shield-z-zhovtym-trymache",
+      "name": "Щиток захисний 400x200 мм (face shield) з жовтим тримачем",
       "category": "shchytky-maski",
-      "price": 220,
-      "stock": 5,
-      "description": "Захищає обличчя під час роботи з тримерами, бензопилами й травокосарками. Матеріал: поліпропілен, метал. ДСТУ EN 1731:2017.",
-      "attributes": {
-        "Бренд": "Haisser"
-      },
-      "tags": ["zakhyst-ochei"],
+      "price": 175,
+      "stock": 0,
+      "description": "Захисний щиток для обличчя з прозорим екраном і регульованим кріпленням на голову.",
+      "attributes": {},
+      "tags": [
+        "zakhyst-ochei"
+      ],
       "images": [
         {
-          "path": "shchytok-sitchastyi-haisser-20100-1.webp",
-          "alt": "Щиток захисний сітчастий Haisser 20100"
+          "path": "shchytok-zakhysnyi-400x200-mm-face-shield-z-zhovtym-trymache-1.webp",
+          "alt": "Щиток захисний 400x200 мм (face shield) з жовтим тримачем"
         },
         {
-          "path": "shchytok-sitchastyi-haisser-20100-2.webp",
-          "alt": "Щиток захисний сітчастий Haisser 20100, фото 2"
-        },
-        {
-          "path": "shchytok-sitchastyi-haisser-20100-3.webp",
-          "alt": "Щиток захисний сітчастий Haisser 20100, фото 3"
+          "path": "shchytok-zakhysnyi-400x200-mm-face-shield-z-zhovtym-trymache-2.webp",
+          "alt": "Щиток захисний 400x200 мм (face shield) з жовтим тримачем, фото 2"
         }
       ],
-      "isNew": true
+      "isNew": false
     },
     {
-      "sku": "20010",
-      "slug": "shchytok-sitchastyi-werk-20010",
-      "name": "Щиток захисний сітчастий Werk 20010",
-      "category": "shchytky-maski",
-      "price": 205,
-      "stock": 3,
-      "description": "Для роботи з тримерами, бензопилами й травокосарками. Сітчастий екран, регульоване оголів’я.",
+      "sku": "9462201",
+      "slug": "nakolinnyky-zakhysni-sigma-spectrum-pvkh-chashka",
+      "name": "Наколінники захисні Sigma Spectrum (ПВХ чашка)",
+      "category": "nakolinnyky-nalokitnyky",
+      "price": 225,
+      "stock": 0,
+      "description": "Захищають колінні суглоби від навантаження, ударів і переохолодження під час будівельних, ремонтних і садових робіт. Жорстка ПВХ-чашка та еластичні ремені для надійної фіксації. Чорні, жовта ПВХ-чашка, еластичні ремені; Дата вир-ва 10/2022.",
       "attributes": {
-        "Бренд": "Werk"
+        "Бренд": "Sigma",
+        "Країна виробництва": "Китай"
       },
-      "tags": ["zakhyst-ochei"],
+      "tags": [
+        "hospodarstvo"
+      ],
       "images": [
         {
-          "path": "shchytok-sitchastyi-werk-20010-1.webp",
-          "alt": "Щиток захисний сітчастий Werk 20010"
+          "path": "nakolinnyky-zakhysni-sigma-spectrum-pvkh-chashka-1.webp",
+          "alt": "Наколінники захисні Sigma Spectrum (ПВХ чашка)"
         },
         {
-          "path": "shchytok-sitchastyi-werk-20010-2.webp",
-          "alt": "Щиток захисний сітчастий Werk 20010, фото 2"
+          "path": "nakolinnyky-zakhysni-sigma-spectrum-pvkh-chashka-2.webp",
+          "alt": "Наколінники захисні Sigma Spectrum (ПВХ чашка), фото 2"
         },
         {
-          "path": "shchytok-sitchastyi-werk-20010-3.webp",
-          "alt": "Щиток захисний сітчастий Werk 20010, фото 3"
+          "path": "nakolinnyky-zakhysni-sigma-spectrum-pvkh-chashka-3.webp",
+          "alt": "Наколінники захисні Sigma Spectrum (ПВХ чашка), фото 3"
+        },
+        {
+          "path": "nakolinnyky-zakhysni-sigma-spectrum-pvkh-chashka-4.webp",
+          "alt": "Наколінники захисні Sigma Spectrum (ПВХ чашка), фото 4"
         }
       ],
-      "isNew": true
+      "isNew": false
     },
     {
-      "sku": "9431211",
-      "slug": "navushnyky-skladni-sigma-9431211",
-      "name": "Навушники захисні складні Sigma 9431211",
-      "category": "navushnyky",
-      "price": 170,
-      "stock": 7,
-      "description": "Захищають органи слуху, знижуючи шум у побуті та на гучних роботах. Складаються для зберігання.",
+      "sku": "9462615",
+      "slug": "nakolinnyky-zakhysni-grad",
+      "name": "Наколінники захисні Grad",
+      "category": "nakolinnyky-nalokitnyky",
+      "price": 135,
+      "stock": 0,
+      "description": "Захищають колінні суглоби від навантаження, ударів і переохолодження під час будівельних, ремонтних і садових робіт. Чорні м'які, на липучках.",
       "attributes": {
-        "Бренд": "Sigma"
+        "Бренд": "Grad",
+        "Країна виробництва": "Китай"
       },
-      "tags": ["zakhyst-slukhu"],
+      "tags": [
+        "hospodarstvo"
+      ],
       "images": [
         {
-          "path": "navushnyky-skladni-sigma-9431211-1.webp",
-          "alt": "Навушники захисні складні Sigma 9431211"
+          "path": "nakolinnyky-zakhysni-grad-1.webp",
+          "alt": "Наколінники захисні Grad"
         },
         {
-          "path": "navushnyky-skladni-sigma-9431211-2.webp",
-          "alt": "Навушники захисні складні Sigma 9431211, фото 2"
+          "path": "nakolinnyky-zakhysni-grad-2.webp",
+          "alt": "Наколінники захисні Grad, фото 2"
+        },
+        {
+          "path": "nakolinnyky-zakhysni-grad-3.webp",
+          "alt": "Наколінники захисні Grad, фото 3"
+        },
+        {
+          "path": "nakolinnyky-zakhysni-grad-4.webp",
+          "alt": "Наколінники захисні Grad, фото 4"
         }
       ],
-      "isNew": true
+      "isNew": false
     },
     {
       "sku": "SP-0050",
       "slug": "nakolinnyky-miaki-intertool-sp-0050",
-      "name": "Наколінники захисні м’які Intertool SP-0050, 2 шт",
+      "name": "Наколінники захисні м'які Intertool (неопрен, піна)",
       "category": "nakolinnyky-nalokitnyky",
-      "price": 430,
+      "price": 530,
       "stock": 18,
-      "description": "Неопрен, усередині формована піна, кріплення двома еластичними ременями. Продаються коробкою, у коробці 2 шт.",
+      "description": "Захищають колінні суглоби від навантаження, ударів і переохолодження під час будівельних, ремонтних і садових робіт. М'який неопрен із формованою піною всередині, фіксація двома еластичними ременями. Синій неопрен, формована піна, 2 еластичні ремені.",
       "attributes": {
         "Бренд": "Intertool",
-        "Матеріал": "неопрен"
+        "Країна виробництва": "Китай"
       },
-      "tags": ["hospodarstvo"],
+      "tags": [
+        "hospodarstvo"
+      ],
       "images": [
         {
           "path": "nakolinnyky-miaki-intertool-sp-0050-1.webp",
-          "alt": "Наколінники захисні м’які Intertool SP-0050, 2 шт"
+          "alt": "Наколінники захисні м'які Intertool (неопрен, піна)"
         },
         {
           "path": "nakolinnyky-miaki-intertool-sp-0050-2.webp",
-          "alt": "Наколінники захисні м’які Intertool SP-0050, 2 шт, фото 2"
+          "alt": "Наколінники захисні м'які Intertool (неопрен, піна), фото 2"
         },
         {
           "path": "nakolinnyky-miaki-intertool-sp-0050-3.webp",
-          "alt": "Наколінники захисні м’які Intertool SP-0050, 2 шт, фото 3"
+          "alt": "Наколінники захисні м'які Intertool (неопрен, піна), фото 3"
+        },
+        {
+          "path": "nakolinnyky-miaki-intertool-sp-0050-4.webp",
+          "alt": "Наколінники захисні м'які Intertool (неопрен, піна), фото 4"
         }
       ],
-      "isNew": true
+      "isNew": false
+    },
+    {
+      "sku": "SP-0029",
+      "slug": "nakolinnyky-zakhysni-humovi-intertool-2-sht",
+      "name": "Наколінники захисні гумові Intertool, 2 шт",
+      "category": "nakolinnyky-nalokitnyky",
+      "price": 170,
+      "stock": 0,
+      "description": "Захищають колінні суглоби від навантаження, ударів і переохолодження під час будівельних, ремонтних і садових робіт. Гумова конструкція, у наборі 2 шт. Гумові, набір x2.",
+      "attributes": {
+        "Бренд": "Intertool",
+        "Країна виробництва": "Китай"
+      },
+      "tags": [
+        "hospodarstvo"
+      ],
+      "images": [
+        {
+          "path": "nakolinnyky-zakhysni-humovi-intertool-2-sht-1.webp",
+          "alt": "Наколінники захисні гумові Intertool, 2 шт"
+        },
+        {
+          "path": "nakolinnyky-zakhysni-humovi-intertool-2-sht-2.webp",
+          "alt": "Наколінники захисні гумові Intertool, 2 шт, фото 2"
+        },
+        {
+          "path": "nakolinnyky-zakhysni-humovi-intertool-2-sht-3.webp",
+          "alt": "Наколінники захисні гумові Intertool, 2 шт, фото 3"
+        },
+        {
+          "path": "nakolinnyky-zakhysni-humovi-intertool-2-sht-4.webp",
+          "alt": "Наколінники захисні гумові Intertool, 2 шт, фото 4"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "sku": "4530",
+      "slug": "kombinezon-zakhysnyi-3m-4530-rozmir-2xl",
+      "name": "Комбінезон захисний 3M 4530, розмір 2XL",
+      "category": "zakhysni-kostiumy",
+      "price": 325,
+      "variants": [
+        {
+          "size": "2XL",
+          "stock": 0
+        }
+      ],
+      "description": "Захисний комбінезон з капюшоном для захисту від пилу, часток і бризок під час фарбування, ремонту, обслуговування. Запечатана заводська упаковка. В запечатаній упаковці; виготовлено 10/2023, придатний до 10/2028.",
+      "attributes": {
+        "Бренд": "3M",
+        "Країна виробництва": "Китай"
+      },
+      "tags": [
+        "zakhyst-dykhannia"
+      ],
+      "images": [
+        {
+          "path": "kombinezon-zakhysnyi-3m-4530-rozmir-2xl-1.webp",
+          "alt": "Комбінезон захисний 3M 4530, розмір 2XL"
+        },
+        {
+          "path": "kombinezon-zakhysnyi-3m-4530-rozmir-2xl-2.webp",
+          "alt": "Комбінезон захисний 3M 4530, розмір 2XL, фото 2"
+        },
+        {
+          "path": "kombinezon-zakhysnyi-3m-4530-rozmir-2xl-3.webp",
+          "alt": "Комбінезон захисний 3M 4530, розмір 2XL, фото 3"
+        },
+        {
+          "path": "kombinezon-zakhysnyi-3m-4530-rozmir-2xl-4.webp",
+          "alt": "Комбінезон захисний 3M 4530, розмір 2XL, фото 4"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "sku": "S007",
+      "slug": "kombinezon-zakhysnyi-odnorazovyi-iz-kapiushonom-sizam-x-guar",
+      "name": "Комбінезон захисний одноразовий із капюшоном Sizam X-Guard 4510, CAT III",
+      "category": "zakhysni-kostiumy",
+      "price": 230,
+      "variants": [
+        {
+          "size": "XL",
+          "stock": 0
+        },
+        {
+          "size": "XXL",
+          "stock": 0
+        }
+      ],
+      "description": "Одноразовий захисний комбінезон із капюшоном категорії CAT III. Відповідає EN 14126, EN 1149-5 (антистатичний), EN 14325, EN ISO 13688. Білий, EN 14126, EN 1149-5, EN 14325, EN ISO 13688; виготовлено 2020-08; Розміри XL та XXL.",
+      "attributes": {
+        "Бренд": "Sizam"
+      },
+      "tags": [
+        "zakhyst-dykhannia"
+      ],
+      "images": [
+        {
+          "path": "kombinezon-zakhysnyi-odnorazovyi-iz-kapiushonom-sizam-x-guar-1.webp",
+          "alt": "Комбінезон захисний одноразовий із капюшоном Sizam X-Guard 4510, CAT III"
+        },
+        {
+          "path": "kombinezon-zakhysnyi-odnorazovyi-iz-kapiushonom-sizam-x-guar-2.webp",
+          "alt": "Комбінезон захисний одноразовий із капюшоном Sizam X-Guard 4510, CAT III, фото 2"
+        },
+        {
+          "path": "kombinezon-zakhysnyi-odnorazovyi-iz-kapiushonom-sizam-x-guar-3.webp",
+          "alt": "Комбінезон захисний одноразовий із капюшоном Sizam X-Guard 4510, CAT III, фото 3"
+        },
+        {
+          "path": "kombinezon-zakhysnyi-odnorazovyi-iz-kapiushonom-sizam-x-guar-4.webp",
+          "alt": "Комбінезон захисний одноразовий із капюшоном Sizam X-Guard 4510, CAT III, фото 4"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "sku": "9431211",
+      "slug": "navushnyky-skladni-sigma-9431211",
+      "name": "Навушники захисні складні Sigma",
+      "category": "navushnyky",
+      "price": 175,
+      "stock": 7,
+      "description": "Складні навушники, що знижують рівень шуму під час роботи з електро- та бензоінструментом. Компактно складаються для перенесення. Жовті, складна дуга, виготовлено 12/2021.",
+      "attributes": {
+        "Бренд": "Sigma",
+        "Країна виробництва": "Китай"
+      },
+      "tags": [
+        "zakhyst-slukhu"
+      ],
+      "images": [
+        {
+          "path": "navushnyky-skladni-sigma-9431211-1.webp",
+          "alt": "Навушники захисні складні Sigma"
+        },
+        {
+          "path": "navushnyky-skladni-sigma-9431211-2.webp",
+          "alt": "Навушники захисні складні Sigma, фото 2"
+        },
+        {
+          "path": "navushnyky-skladni-sigma-9431211-3.webp",
+          "alt": "Навушники захисні складні Sigma, фото 3"
+        },
+        {
+          "path": "navushnyky-skladni-sigma-9431211-4.webp",
+          "alt": "Навушники захисні складні Sigma, фото 4"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "sku": "S009",
+      "slug": "navushnyky-zakhysni-htools-chervono-chorni",
+      "name": "Навушники захисні HTools (червоно-чорні)",
+      "category": "navushnyky",
+      "price": 175,
+      "stock": 0,
+      "description": "Складні навушники, що знижують рівень шуму під час роботи з електро- та бензоінструментом. Компактно складаються для перенесення. Навушники в блістері HTools (House Tools).",
+      "attributes": {
+        "Бренд": "HTools"
+      },
+      "tags": [
+        "zakhyst-slukhu"
+      ],
+      "images": [
+        {
+          "path": "navushnyky-zakhysni-htools-chervono-chorni-1.webp",
+          "alt": "Навушники захисні HTools (червоно-чорні)"
+        },
+        {
+          "path": "navushnyky-zakhysni-htools-chervono-chorni-2.webp",
+          "alt": "Навушники захисні HTools (червоно-чорні), фото 2"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "sku": "S010",
+      "slug": "filtry-3m-6055-a2-para-dlia-napivmasok-3m",
+      "name": "Фільтри 3M 6055 A2 (пара) для напівмасок 3M",
+      "category": "respiratory",
+      "price": 240,
+      "stock": 0,
+      "description": "Змінні фільтри від органічних парів (клас A2) для напівмасок і масок 3M. Продаються парою. Фільтри від органічних парів A2, термін придатності до 12/2030.",
+      "attributes": {
+        "Бренд": "3M",
+        "Країна виробництва": "Китай"
+      },
+      "tags": [
+        "zakhyst-dykhannia"
+      ],
+      "images": [
+        {
+          "path": "filtry-3m-6055-a2-para-dlia-napivmasok-3m-1.webp",
+          "alt": "Фільтри 3M 6055 A2 (пара) для напівмасок 3M"
+        },
+        {
+          "path": "filtry-3m-6055-a2-para-dlia-napivmasok-3m-2.webp",
+          "alt": "Фільтри 3M 6055 A2 (пара) для напівмасок 3M, фото 2"
+        },
+        {
+          "path": "filtry-3m-6055-a2-para-dlia-napivmasok-3m-3.webp",
+          "alt": "Фільтри 3M 6055 A2 (пара) для напівмасок 3M, фото 3"
+        },
+        {
+          "path": "filtry-3m-6055-a2-para-dlia-napivmasok-3m-4.webp",
+          "alt": "Фільтри 3M 6055 A2 (пара) для напівмасок 3M, фото 4"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "sku": "S011",
+      "slug": "pivmaska-filtruvalna-mikron-respirator",
+      "name": "Півмаска фільтрувальна Мікрон (респіратор)",
+      "category": "respiratory",
+      "price": 9,
+      "stock": 0,
+      "description": "Змінні фільтри від органічних парів (клас A2) для напівмасок і масок 3M. Продаються парою.",
+      "attributes": {
+        "Бренд": "Мікрон",
+        "Країна виробництва": "Україна"
+      },
+      "tags": [
+        "zakhyst-dykhannia"
+      ],
+      "images": [
+        {
+          "path": "pivmaska-filtruvalna-mikron-respirator-1.webp",
+          "alt": "Півмаска фільтрувальна Мікрон (респіратор)"
+        },
+        {
+          "path": "pivmaska-filtruvalna-mikron-respirator-2.webp",
+          "alt": "Півмаска фільтрувальна Мікрон (респіратор), фото 2"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "sku": "S012",
+      "slug": "berushi-bahatorazovi-silent-zi-shnurkom-u-boksi-en-352-2",
+      "name": "Беруші багаторазові Silent зі шнурком у боксі, EN 352-2",
+      "category": "berushi",
+      "price": 6,
+      "stock": 0,
+      "description": "Багаторазові беруші зі шнурком у пластиковому боксі для зберігання. Знижують шум під час роботи з інструментом і у гучних приміщеннях. Зелені ялинкові з шнурком, пластиковий бокс; Виробник Silent (Туреччина).",
+      "attributes": {
+        "Бренд": "Silent",
+        "Країна виробництва": "Туреччина"
+      },
+      "tags": [
+        "zakhyst-slukhu"
+      ],
+      "images": [
+        {
+          "path": "berushi-bahatorazovi-silent-zi-shnurkom-u-boksi-en-352-2-1.webp",
+          "alt": "Беруші багаторазові Silent зі шнурком у боксі, EN 352-2"
+        },
+        {
+          "path": "berushi-bahatorazovi-silent-zi-shnurkom-u-boksi-en-352-2-2.webp",
+          "alt": "Беруші багаторазові Silent зі шнурком у боксі, EN 352-2, фото 2"
+        },
+        {
+          "path": "berushi-bahatorazovi-silent-zi-shnurkom-u-boksi-en-352-2-3.webp",
+          "alt": "Беруші багаторазові Silent зі шнурком у боксі, EN 352-2, фото 3"
+        },
+        {
+          "path": "berushi-bahatorazovi-silent-zi-shnurkom-u-boksi-en-352-2-4.webp",
+          "alt": "Беруші багаторазові Silent зі шнурком у боксі, EN 352-2, фото 4"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "sku": "S013",
+      "slug": "okuliary-zakhysni-zakryti-safety-goggles-prozori-z-rezynkoiu",
+      "name": "Окуляри захисні закриті Safety Goggles (прозорі, з резинкою)",
+      "category": "okuliary",
+      "price": 85,
+      "stock": 0,
+      "description": "Закриті захисні окуляри щільно прилягають до обличчя та захищають очі від пилу, бризок і дрібних часток. Прозорі лінзи не спотворюють колір. Прозорі закриті, чорна резинка, картонний топер жовто-синій.",
+      "attributes": {
+        "Тип": "закриті",
+        "Колір лінз": "прозорі"
+      },
+      "tags": [
+        "zakhyst-ochei"
+      ],
+      "images": [
+        {
+          "path": "okuliary-zakhysni-zakryti-safety-goggles-prozori-z-rezynkoiu-1.webp",
+          "alt": "Окуляри захисні закриті Safety Goggles (прозорі, з резинкою)"
+        },
+        {
+          "path": "okuliary-zakhysni-zakryti-safety-goggles-prozori-z-rezynkoiu-2.webp",
+          "alt": "Окуляри захисні закриті Safety Goggles (прозорі, з резинкою), фото 2"
+        },
+        {
+          "path": "okuliary-zakhysni-zakryti-safety-goggles-prozori-z-rezynkoiu-3.webp",
+          "alt": "Окуляри захисні закриті Safety Goggles (прозорі, з резинкою), фото 3"
+        },
+        {
+          "path": "okuliary-zakhysni-zakryti-safety-goggles-prozori-z-rezynkoiu-4.webp",
+          "alt": "Окуляри захисні закриті Safety Goggles (прозорі, з резинкою), фото 4"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "sku": "EGONGRIN",
+      "slug": "okuliary-zakhysni-delta-plus-egon-clear",
+      "name": "Окуляри захисні Delta Plus EGON CLEAR",
+      "category": "okuliary",
+      "price": 140,
+      "stock": 0,
+      "description": "Захисні окуляри з бічним захистом оберігають очі від пилу, стружки та дрібних уламків під час будівельних, слюсарних і садових робіт. Прозорі лінзи не спотворюють колір. EN166/EN170, прозорі, UV400, в індивід; пакеті.",
+      "attributes": {
+        "Бренд": "Delta Plus",
+        "Тип": "відкриті",
+        "Колір лінз": "прозорі"
+      },
+      "tags": [
+        "zakhyst-ochei"
+      ],
+      "images": [
+        {
+          "path": "okuliary-zakhysni-delta-plus-egon-clear-1.webp",
+          "alt": "Окуляри захисні Delta Plus EGON CLEAR"
+        },
+        {
+          "path": "okuliary-zakhysni-delta-plus-egon-clear-2.webp",
+          "alt": "Окуляри захисні Delta Plus EGON CLEAR, фото 2"
+        },
+        {
+          "path": "okuliary-zakhysni-delta-plus-egon-clear-3.webp",
+          "alt": "Окуляри захисні Delta Plus EGON CLEAR, фото 3"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "sku": "S015",
+      "slug": "okuliary-zakhysni-vidkryti-prozori-temno-zelenyi-paket",
+      "name": "Окуляри захисні відкриті прозорі (темно-зелений пакет)",
+      "category": "okuliary",
+      "price": 80,
+      "stock": 0,
+      "description": "Захисні окуляри з бічним захистом оберігають очі від пилу, стружки та дрібних уламків під час будівельних, слюсарних і садових робіт. Прозорі лінзи не спотворюють колір. етикеткою \"Окуляри відкриті\".",
+      "attributes": {
+        "Тип": "відкриті",
+        "Колір лінз": "прозорі"
+      },
+      "tags": [
+        "zakhyst-ochei"
+      ],
+      "images": [
+        {
+          "path": "okuliary-zakhysni-vidkryti-prozori-temno-zelenyi-paket-1.webp",
+          "alt": "Окуляри захисні відкриті прозорі (темно-зелений пакет)"
+        },
+        {
+          "path": "okuliary-zakhysni-vidkryti-prozori-temno-zelenyi-paket-2.webp",
+          "alt": "Окуляри захисні відкриті прозорі (темно-зелений пакет), фото 2"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "sku": "S016",
+      "slug": "okuliary-zakhysni-vidkryti-univet",
+      "name": "Окуляри захисні відкриті Univet",
+      "category": "okuliary",
+      "price": 105,
+      "stock": 0,
+      "description": "Захисні окуляри з бічним захистом оберігають очі від пилу, стружки та дрібних уламків під час будівельних, слюсарних і садових робіт. Прозорі, в пакеті Univet S.r.l; (Італія), Reg; EU 2016/425.",
+      "attributes": {
+        "Бренд": "Univet",
+        "Країна виробництва": "Тайвань",
+        "Тип": "відкриті",
+        "Колір лінз": "прозорі"
+      },
+      "tags": [
+        "zakhyst-ochei"
+      ],
+      "images": [
+        {
+          "path": "okuliary-zakhysni-vidkryti-univet-1.webp",
+          "alt": "Окуляри захисні відкриті Univet"
+        },
+        {
+          "path": "okuliary-zakhysni-vidkryti-univet-2.webp",
+          "alt": "Окуляри захисні відкриті Univet, фото 2"
+        },
+        {
+          "path": "okuliary-zakhysni-vidkryti-univet-3.webp",
+          "alt": "Окуляри захисні відкриті Univet, фото 3"
+        },
+        {
+          "path": "okuliary-zakhysni-vidkryti-univet-4.webp",
+          "alt": "Окуляри захисні відкриті Univet, фото 4"
+        }
+      ],
+      "isNew": false
     },
     {
       "sku": "9192225",
       "slug": "okuliary-uvex-pheos-9192225",
-      "name": "Окуляри захисні uvex pheos 9192225",
+      "name": "Окуляри захисні uvex pheos (чорно-зелені, прозорі)",
       "category": "okuliary",
-      "price": 200,
+      "price": 95,
       "stock": 8,
-      "description": "Прозора лінза, чорно-зелена оправа. Покриття проти запотівання всередині та проти подряпин зовні.",
+      "description": "Захисні окуляри з бічним захистом оберігають очі від пилу, стружки та дрібних уламків під час будівельних, слюсарних і садових робіт. Прозорі лінзи не спотворюють колір. supravision excellence (антизапотівання + антиподряпини), виготовлено 10/2019.",
       "attributes": {
         "Бренд": "uvex",
-        "Тип": "відкриті"
+        "Тип": "відкриті",
+        "Колір лінз": "прозорі"
       },
-      "tags": ["zakhyst-ochei"],
+      "tags": [
+        "zakhyst-ochei"
+      ],
       "images": [
         {
           "path": "okuliary-uvex-pheos-9192225-1.webp",
-          "alt": "Окуляри захисні uvex pheos 9192225"
+          "alt": "Окуляри захисні uvex pheos (чорно-зелені, прозорі)"
         },
         {
           "path": "okuliary-uvex-pheos-9192225-2.webp",
-          "alt": "Окуляри захисні uvex pheos 9192225, фото 2"
+          "alt": "Окуляри захисні uvex pheos (чорно-зелені, прозорі), фото 2"
         },
         {
           "path": "okuliary-uvex-pheos-9192225-3.webp",
-          "alt": "Окуляри захисні uvex pheos 9192225, фото 3"
+          "alt": "Окуляри захисні uvex pheos (чорно-зелені, прозорі), фото 3"
+        },
+        {
+          "path": "okuliary-uvex-pheos-9192225-4.webp",
+          "alt": "Окуляри захисні uvex pheos (чорно-зелені, прозорі), фото 4"
         }
       ],
-      "isNew": true
+      "isNew": false
+    },
+    {
+      "sku": "S018",
+      "slug": "okuliary-zakhysni-chorni-z-bichnymy-shchytkamy-na-shnurku-v",
+      "name": "Окуляри захисні чорні з бічними щитками на шнурку (в пакеті)",
+      "category": "okuliary",
+      "price": 80,
+      "stock": 0,
+      "description": "Захисні окуляри з бічним захистом оберігають очі від пилу, стружки та дрібних уламків під час будівельних, слюсарних і садових робіт. Чорна оправа, прозорі лінзи, шнурок.",
+      "attributes": {
+        "Тип": "відкриті",
+        "Колір лінз": "прозорі"
+      },
+      "tags": [
+        "zakhyst-ochei"
+      ],
+      "images": [
+        {
+          "path": "okuliary-zakhysni-chorni-z-bichnymy-shchytkamy-na-shnurku-v-1.webp",
+          "alt": "Окуляри захисні чорні з бічними щитками на шнурку (в пакеті)"
+        },
+        {
+          "path": "okuliary-zakhysni-chorni-z-bichnymy-shchytkamy-na-shnurku-v-2.webp",
+          "alt": "Окуляри захисні чорні з бічними щитками на шнурку (в пакеті), фото 2"
+        },
+        {
+          "path": "okuliary-zakhysni-chorni-z-bichnymy-shchytkamy-na-shnurku-v-3.webp",
+          "alt": "Окуляри захисні чорні з бічними щитками на шнурку (в пакеті), фото 3"
+        },
+        {
+          "path": "okuliary-zakhysni-chorni-z-bichnymy-shchytkamy-na-shnurku-v-4.webp",
+          "alt": "Окуляри захисні чорні з бічними щитками на шнурку (в пакеті), фото 4"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "sku": "S019",
+      "slug": "okuliary-zakhysni-chorni-z-bichnym-zakhystom-shyroki",
+      "name": "Окуляри захисні чорні з бічним захистом (широкі)",
+      "category": "okuliary",
+      "price": 80,
+      "stock": 0,
+      "description": "Захисні окуляри з бічним захистом оберігають очі від пилу, стружки та дрібних уламків під час будівельних, слюсарних і садових робіт. Чорні відкриті, з бічними щитками.",
+      "attributes": {
+        "Тип": "відкриті",
+        "Колір лінз": "прозорі"
+      },
+      "tags": [
+        "zakhyst-ochei"
+      ],
+      "images": [
+        {
+          "path": "okuliary-zakhysni-chorni-z-bichnym-zakhystom-shyroki-1.webp",
+          "alt": "Окуляри захисні чорні з бічним захистом (широкі)"
+        },
+        {
+          "path": "okuliary-zakhysni-chorni-z-bichnym-zakhystom-shyroki-2.webp",
+          "alt": "Окуляри захисні чорні з бічним захистом (широкі), фото 2"
+        },
+        {
+          "path": "okuliary-zakhysni-chorni-z-bichnym-zakhystom-shyroki-3.webp",
+          "alt": "Окуляри захисні чорні з бічним захистом (широкі), фото 3"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "sku": "S020",
+      "slug": "okuliary-zakhysni-chorni-z-metalevym-hvyntom-bichni-shchytky",
+      "name": "Окуляри захисні чорні з металевим гвинтом, бічні щитки, шнурок",
+      "category": "okuliary",
+      "price": 80,
+      "stock": 0,
+      "description": "Захисні окуляри з бічним захистом оберігають очі від пилу, стружки та дрібних уламків під час будівельних, слюсарних і садових робіт. Оправа чорна, бічні щитки, шнурок, металевий гвинт.",
+      "attributes": {
+        "Тип": "відкриті",
+        "Колір лінз": "прозорі"
+      },
+      "tags": [
+        "zakhyst-ochei"
+      ],
+      "images": [
+        {
+          "path": "okuliary-zakhysni-chorni-z-metalevym-hvyntom-bichni-shchytky-1.webp",
+          "alt": "Окуляри захисні чорні з металевим гвинтом, бічні щитки, шнурок"
+        },
+        {
+          "path": "okuliary-zakhysni-chorni-z-metalevym-hvyntom-bichni-shchytky-2.webp",
+          "alt": "Окуляри захисні чорні з металевим гвинтом, бічні щитки, шнурок, фото 2"
+        },
+        {
+          "path": "okuliary-zakhysni-chorni-z-metalevym-hvyntom-bichni-shchytky-3.webp",
+          "alt": "Окуляри захисні чорні з металевим гвинтом, бічні щитки, шнурок, фото 3"
+        },
+        {
+          "path": "okuliary-zakhysni-chorni-z-metalevym-hvyntom-bichni-shchytky-4.webp",
+          "alt": "Окуляри захисні чорні з металевим гвинтом, бічні щитки, шнурок, фото 4"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "sku": "S021",
+      "slug": "okuliary-zakhysni-zakryti-safety-goggles-syni-sira-rezynka",
+      "name": "Окуляри захисні закриті Safety Goggles сині (сіра резинка)",
+      "category": "okuliary",
+      "price": 85,
+      "stock": 0,
+      "description": "Закриті захисні окуляри щільно прилягають до обличчя та захищають очі від пилу, бризок і дрібних часток. Закриті, синя оправа, сіра резинка; на гумці напис PROVIDE.",
+      "attributes": {
+        "Тип": "закриті",
+        "Колір лінз": "сині"
+      },
+      "tags": [
+        "zakhyst-ochei"
+      ],
+      "images": [
+        {
+          "path": "okuliary-zakhysni-zakryti-safety-goggles-syni-sira-rezynka-1.webp",
+          "alt": "Окуляри захисні закриті Safety Goggles сині (сіра резинка)"
+        },
+        {
+          "path": "okuliary-zakhysni-zakryti-safety-goggles-syni-sira-rezynka-2.webp",
+          "alt": "Окуляри захисні закриті Safety Goggles сині (сіра резинка), фото 2"
+        },
+        {
+          "path": "okuliary-zakhysni-zakryti-safety-goggles-syni-sira-rezynka-3.webp",
+          "alt": "Окуляри захисні закриті Safety Goggles сині (сіра резинка), фото 3"
+        },
+        {
+          "path": "okuliary-zakhysni-zakryti-safety-goggles-syni-sira-rezynka-4.webp",
+          "alt": "Окуляри захисні закриті Safety Goggles сині (сіра резинка), фото 4"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "sku": "S022",
+      "slug": "okuliary-zakhysni-chervoni-nakladni-na-korektsiini",
+      "name": "Окуляри захисні червоні (накладні на корекційні)",
+      "category": "okuliary",
+      "price": 60,
+      "stock": 0,
+      "description": "Захисні окуляри з бічним захистом оберігають очі від пилу, стружки та дрібних уламків під час будівельних, слюсарних і садових робіт. Червоний полікарбонат, вентиляційні прорізи.",
+      "attributes": {
+        "Тип": "відкриті",
+        "Колір лінз": "червоні"
+      },
+      "tags": [
+        "zakhyst-ochei"
+      ],
+      "images": [
+        {
+          "path": "okuliary-zakhysni-chervoni-nakladni-na-korektsiini-1.webp",
+          "alt": "Окуляри захисні червоні (накладні на корекційні)"
+        },
+        {
+          "path": "okuliary-zakhysni-chervoni-nakladni-na-korektsiini-2.webp",
+          "alt": "Окуляри захисні червоні (накладні на корекційні), фото 2"
+        },
+        {
+          "path": "okuliary-zakhysni-chervoni-nakladni-na-korektsiini-3.webp",
+          "alt": "Окуляри захисні червоні (накладні на корекційні), фото 3"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "sku": "S023",
+      "slug": "okuliary-maska-zakhysni-syni-z-siroiu-povstianoiu-pidkladkoi",
+      "name": "Окуляри-маска захисні сині з сірою повстяною підкладкою",
+      "category": "okuliary",
+      "price": 135,
+      "stock": 0,
+      "description": "Закриті захисні окуляри щільно прилягають до обличчя та захищають очі від пилу, бризок і дрібних часток. Закриті, блакитна гумова оправа, повсть.",
+      "attributes": {
+        "Тип": "закриті",
+        "Колір лінз": "сині"
+      },
+      "tags": [
+        "zakhyst-ochei"
+      ],
+      "images": [
+        {
+          "path": "okuliary-maska-zakhysni-syni-z-siroiu-povstianoiu-pidkladkoi-1.webp",
+          "alt": "Окуляри-маска захисні сині з сірою повстяною підкладкою"
+        },
+        {
+          "path": "okuliary-maska-zakhysni-syni-z-siroiu-povstianoiu-pidkladkoi-2.webp",
+          "alt": "Окуляри-маска захисні сині з сірою повстяною підкладкою, фото 2"
+        },
+        {
+          "path": "okuliary-maska-zakhysni-syni-z-siroiu-povstianoiu-pidkladkoi-3.webp",
+          "alt": "Окуляри-маска захисні сині з сірою повстяною підкладкою, фото 3"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "sku": "DSZ-OG-FARINA",
+      "slug": "okuliary-zakhysni-psz-dsz-og-farina-pomaranchevi-vstavky",
+      "name": "Окуляри захисні PSZ DSZ-OG-FARINA (помаранчеві вставки)",
+      "category": "okuliary",
+      "price": 135,
+      "stock": 0,
+      "description": "Захисні окуляри з бічним захистом оберігають очі від пилу, стружки та дрібних уламків під час будівельних, слюсарних і садових робіт. EN 166, чорна оправа з помаранчевими накладками, чорний пакет.",
+      "attributes": {
+        "Бренд": "PSZ",
+        "Тип": "відкриті",
+        "Колір лінз": "прозорі"
+      },
+      "tags": [
+        "zakhyst-ochei"
+      ],
+      "images": [
+        {
+          "path": "okuliary-zakhysni-psz-dsz-og-farina-pomaranchevi-vstavky-1.webp",
+          "alt": "Окуляри захисні PSZ DSZ-OG-FARINA (помаранчеві вставки)"
+        },
+        {
+          "path": "okuliary-zakhysni-psz-dsz-og-farina-pomaranchevi-vstavky-2.webp",
+          "alt": "Окуляри захисні PSZ DSZ-OG-FARINA (помаранчеві вставки), фото 2"
+        },
+        {
+          "path": "okuliary-zakhysni-psz-dsz-og-farina-pomaranchevi-vstavky-3.webp",
+          "alt": "Окуляри захисні PSZ DSZ-OG-FARINA (помаранчеві вставки), фото 3"
+        },
+        {
+          "path": "okuliary-zakhysni-psz-dsz-og-farina-pomaranchevi-vstavky-4.webp",
+          "alt": "Окуляри захисні PSZ DSZ-OG-FARINA (помаранчеві вставки), фото 4"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "sku": "S024b",
+      "slug": "okuliary-zakhysni-psz-dsz-og-farina-biriuzovi-vstavky",
+      "name": "Окуляри захисні PSZ DSZ-OG-FARINA (бірюзові вставки)",
+      "category": "okuliary",
+      "price": 135,
+      "stock": 0,
+      "description": "Захисні окуляри з бічним захистом оберігають очі від пилу, стружки та дрібних уламків під час будівельних, слюсарних і садових робіт. EN 166, бірюзові накладки на дужках і носі.",
+      "attributes": {
+        "Бренд": "PSZ",
+        "Тип": "відкриті",
+        "Колір лінз": "сині"
+      },
+      "tags": [
+        "zakhyst-ochei"
+      ],
+      "images": [
+        {
+          "path": "okuliary-zakhysni-psz-dsz-og-farina-biriuzovi-vstavky-1.webp",
+          "alt": "Окуляри захисні PSZ DSZ-OG-FARINA (бірюзові вставки)"
+        },
+        {
+          "path": "okuliary-zakhysni-psz-dsz-og-farina-biriuzovi-vstavky-2.webp",
+          "alt": "Окуляри захисні PSZ DSZ-OG-FARINA (бірюзові вставки), фото 2"
+        },
+        {
+          "path": "okuliary-zakhysni-psz-dsz-og-farina-biriuzovi-vstavky-3.webp",
+          "alt": "Окуляри захисні PSZ DSZ-OG-FARINA (бірюзові вставки), фото 3"
+        },
+        {
+          "path": "okuliary-zakhysni-psz-dsz-og-farina-biriuzovi-vstavky-4.webp",
+          "alt": "Окуляри захисні PSZ DSZ-OG-FARINA (бірюзові вставки), фото 4"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "sku": "9410241",
+      "slug": "okuliary-zakhysni-sigma-fitter-prozori",
+      "name": "Окуляри захисні Sigma Fitter (прозорі)",
+      "category": "okuliary",
+      "price": 50,
+      "stock": 0,
+      "description": "Захисні окуляри з бічним захистом оберігають очі від пилу, стружки та дрібних уламків під час будівельних, слюсарних і садових робіт. Прозорі лінзи не спотворюють колір. anti-scratch, чорні дужки, блістер Sigma Swiss Safety.",
+      "attributes": {
+        "Бренд": "Sigma",
+        "Країна виробництва": "Китай",
+        "Тип": "відкриті",
+        "Колір лінз": "прозорі"
+      },
+      "tags": [
+        "zakhyst-ochei"
+      ],
+      "images": [
+        {
+          "path": "okuliary-zakhysni-sigma-fitter-prozori-1.webp",
+          "alt": "Окуляри захисні Sigma Fitter (прозорі)"
+        },
+        {
+          "path": "okuliary-zakhysni-sigma-fitter-prozori-2.webp",
+          "alt": "Окуляри захисні Sigma Fitter (прозорі), фото 2"
+        },
+        {
+          "path": "okuliary-zakhysni-sigma-fitter-prozori-3.webp",
+          "alt": "Окуляри захисні Sigma Fitter (прозорі), фото 3"
+        },
+        {
+          "path": "okuliary-zakhysni-sigma-fitter-prozori-4.webp",
+          "alt": "Окуляри захисні Sigma Fitter (прозорі), фото 4"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "sku": "S026",
+      "slug": "okuliary-zakhysni-zhovti-nakladni-sgp",
+      "name": "Окуляри захисні жовті (накладні, SGP)",
+      "category": "okuliary",
+      "price": 80,
+      "stock": 0,
+      "description": "Захисні окуляри з бічним захистом оберігають очі від пилу, стружки та дрібних уламків під час будівельних, слюсарних і садових робіт. Жовті лінзи підвищують контрастність за слабкого освітлення. Жовтий полікарбонат, бічні вентиляційні прорізи.",
+      "attributes": {
+        "Тип": "відкриті",
+        "Колір лінз": "жовті"
+      },
+      "tags": [
+        "zakhyst-ochei"
+      ],
+      "images": [
+        {
+          "path": "okuliary-zakhysni-zhovti-nakladni-sgp-1.webp",
+          "alt": "Окуляри захисні жовті (накладні, SGP)"
+        },
+        {
+          "path": "okuliary-zakhysni-zhovti-nakladni-sgp-2.webp",
+          "alt": "Окуляри захисні жовті (накладні, SGP), фото 2"
+        },
+        {
+          "path": "okuliary-zakhysni-zhovti-nakladni-sgp-3.webp",
+          "alt": "Окуляри захисні жовті (накладні, SGP), фото 3"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "sku": "9410461",
+      "slug": "okuliary-zakhysni-sigma-vulcan-zhovti-burshtynovi",
+      "name": "Окуляри захисні Sigma Vulcan (жовті/бурштинові)",
+      "category": "okuliary",
+      "price": 65,
+      "stock": 0,
+      "description": "Захисні окуляри з бічним захистом оберігають очі від пилу, стружки та дрібних уламків під час будівельних, слюсарних і садових робіт. Жовті лінзи підвищують контрастність за слабкого освітлення. anti-scratch, чорні дужки з помаранчевими вставками.",
+      "attributes": {
+        "Бренд": "Sigma",
+        "Країна виробництва": "Китай",
+        "Тип": "відкриті",
+        "Колір лінз": "жовті"
+      },
+      "tags": [
+        "zakhyst-ochei"
+      ],
+      "images": [
+        {
+          "path": "okuliary-zakhysni-sigma-vulcan-zhovti-burshtynovi-1.webp",
+          "alt": "Окуляри захисні Sigma Vulcan (жовті/бурштинові)"
+        },
+        {
+          "path": "okuliary-zakhysni-sigma-vulcan-zhovti-burshtynovi-2.webp",
+          "alt": "Окуляри захисні Sigma Vulcan (жовті/бурштинові), фото 2"
+        },
+        {
+          "path": "okuliary-zakhysni-sigma-vulcan-zhovti-burshtynovi-3.webp",
+          "alt": "Окуляри захисні Sigma Vulcan (жовті/бурштинові), фото 3"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "sku": "S028",
+      "slug": "okuliary-zakhysni-zhovti-z-rehulovanymy-duzhkamy",
+      "name": "Окуляри захисні жовті з регульованими дужками",
+      "category": "okuliary",
+      "price": 44,
+      "stock": 0,
+      "description": "Захисні окуляри з бічним захистом оберігають очі від пилу, стружки та дрібних уламків під час будівельних, слюсарних і садових робіт. Жовті лінзи підвищують контрастність за слабкого освітлення. Чорна оправа, жовті лінзи, регульована довжина дужок.",
+      "attributes": {
+        "Тип": "відкриті",
+        "Колір лінз": "жовті"
+      },
+      "tags": [
+        "zakhyst-ochei"
+      ],
+      "images": [
+        {
+          "path": "okuliary-zakhysni-zhovti-z-rehulovanymy-duzhkamy-1.webp",
+          "alt": "Окуляри захисні жовті з регульованими дужками"
+        },
+        {
+          "path": "okuliary-zakhysni-zhovti-z-rehulovanymy-duzhkamy-2.webp",
+          "alt": "Окуляри захисні жовті з регульованими дужками, фото 2"
+        },
+        {
+          "path": "okuliary-zakhysni-zhovti-z-rehulovanymy-duzhkamy-3.webp",
+          "alt": "Окуляри захисні жовті з регульованими дужками, фото 3"
+        },
+        {
+          "path": "okuliary-zakhysni-zhovti-z-rehulovanymy-duzhkamy-4.webp",
+          "alt": "Окуляри захисні жовті з регульованими дужками, фото 4"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "sku": "Panorama",
+      "slug": "okuliary-zakhysni-zakryti-rosomz-panorama-zeleni",
+      "name": "Окуляри захисні закриті Росомз Panorama (зелені)",
+      "category": "okuliary",
+      "price": 120,
+      "stock": 0,
+      "description": "Закриті захисні окуляри щільно прилягають до обличчя та захищають очі від пилу, бризок і дрібних часток. ГОСТ, широка панорамна лінза, гумка, паспорт у комплекті.",
+      "attributes": {
+        "Бренд": "Росомз",
+        "Тип": "закриті",
+        "Колір лінз": "прозорі"
+      },
+      "tags": [
+        "zakhyst-ochei"
+      ],
+      "images": [
+        {
+          "path": "okuliary-zakhysni-zakryti-rosomz-panorama-zeleni-1.webp",
+          "alt": "Окуляри захисні закриті Росомз Panorama (зелені)"
+        },
+        {
+          "path": "okuliary-zakhysni-zakryti-rosomz-panorama-zeleni-2.webp",
+          "alt": "Окуляри захисні закриті Росомз Panorama (зелені), фото 2"
+        },
+        {
+          "path": "okuliary-zakhysni-zakryti-rosomz-panorama-zeleni-3.webp",
+          "alt": "Окуляри захисні закриті Росомз Panorama (зелені), фото 3"
+        },
+        {
+          "path": "okuliary-zakhysni-zakryti-rosomz-panorama-zeleni-4.webp",
+          "alt": "Окуляри захисні закриті Росомз Panorama (зелені), фото 4"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "sku": "G-05",
+      "slug": "okuliary-zakhysni-zakryti-triarma-g-05",
+      "name": "Окуляри захисні закриті Triarma G-05",
+      "category": "okuliary",
+      "price": 75,
+      "stock": 0,
+      "description": "Закриті захисні окуляри щільно прилягають до обличчя та захищають очі від пилу, бризок і дрібних часток. Виробництво Jiann Lih Safety (Малайзія), представник ТОВ \"ПромСіЗ\".",
+      "attributes": {
+        "Бренд": "Triarma",
+        "Країна виробництва": "Малайзія",
+        "Тип": "закриті",
+        "Колір лінз": "прозорі"
+      },
+      "tags": [
+        "zakhyst-ochei"
+      ],
+      "images": [
+        {
+          "path": "okuliary-zakhysni-zakryti-triarma-g-05-1.webp",
+          "alt": "Окуляри захисні закриті Triarma G-05"
+        },
+        {
+          "path": "okuliary-zakhysni-zakryti-triarma-g-05-2.webp",
+          "alt": "Окуляри захисні закриті Triarma G-05, фото 2"
+        },
+        {
+          "path": "okuliary-zakhysni-zakryti-triarma-g-05-3.webp",
+          "alt": "Окуляри захисні закриті Triarma G-05, фото 3"
+        },
+        {
+          "path": "okuliary-zakhysni-zakryti-triarma-g-05-4.webp",
+          "alt": "Окуляри захисні закриті Triarma G-05, фото 4"
+        }
+      ],
+      "isNew": false
     },
     {
       "sku": "9411001",
       "slug": "okuliary-zakryti-sigma-jet-9411001",
-      "name": "Окуляри захисні закриті Sigma Jet 9411001, прозорі",
+      "name": "Окуляри захисні закриті Sigma Jet (прозорі)",
       "category": "okuliary",
-      "price": 145,
+      "price": 115,
       "stock": 10,
-      "description": "Захищають очі від летючих частинок під час слюсарних, будівельних і ремонтних робіт. Полікарбонатна лінза 1-го оптичного класу з покриттям проти подряпин, захист від УФ-випромінювання, вентиляція закритого типу.",
+      "description": "Закриті захисні окуляри щільно прилягають до обличчя та захищають очі від пилу, бризок і дрібних часток. Прозорі лінзи не спотворюють колір. Swiss Safety Collection, антизапотівання/антиподряпини.",
       "attributes": {
         "Бренд": "Sigma",
+        "Країна виробництва": "Китай",
         "Тип": "закриті",
-        "Матеріал": "полікарбонат"
+        "Колір лінз": "прозорі"
       },
-      "tags": ["zakhyst-ochei"],
+      "tags": [
+        "zakhyst-ochei"
+      ],
       "images": [
         {
           "path": "okuliary-zakryti-sigma-jet-9411001-1.webp",
-          "alt": "Окуляри захисні закриті Sigma Jet 9411001, прозорі"
+          "alt": "Окуляри захисні закриті Sigma Jet (прозорі)"
         },
         {
           "path": "okuliary-zakryti-sigma-jet-9411001-2.webp",
-          "alt": "Окуляри захисні закриті Sigma Jet 9411001, прозорі, фото 2"
+          "alt": "Окуляри захисні закриті Sigma Jet (прозорі), фото 2"
+        },
+        {
+          "path": "okuliary-zakryti-sigma-jet-9411001-3.webp",
+          "alt": "Окуляри захисні закриті Sigma Jet (прозорі), фото 3"
+        },
+        {
+          "path": "okuliary-zakryti-sigma-jet-9411001-4.webp",
+          "alt": "Окуляри захисні закриті Sigma Jet (прозорі), фото 4"
         }
       ],
-      "isNew": true
+      "isNew": false
+    },
+    {
+      "sku": "9411011",
+      "slug": "okuliary-zakhysni-zakryti-sigma-jet-zhovti",
+      "name": "Окуляри захисні закриті Sigma Jet (жовті)",
+      "category": "okuliary",
+      "price": 155,
+      "stock": 0,
+      "description": "Закриті захисні окуляри щільно прилягають до обличчя та захищають очі від пилу, бризок і дрібних часток. Жовті лінзи підвищують контрастність за слабкого освітлення. Swiss Safety Collection.",
+      "attributes": {
+        "Бренд": "Sigma",
+        "Країна виробництва": "Китай",
+        "Тип": "закриті",
+        "Колір лінз": "жовті"
+      },
+      "tags": [
+        "zakhyst-ochei"
+      ],
+      "images": [
+        {
+          "path": "okuliary-zakhysni-zakryti-sigma-jet-zhovti-1.webp",
+          "alt": "Окуляри захисні закриті Sigma Jet (жовті)"
+        },
+        {
+          "path": "okuliary-zakhysni-zakryti-sigma-jet-zhovti-2.webp",
+          "alt": "Окуляри захисні закриті Sigma Jet (жовті), фото 2"
+        },
+        {
+          "path": "okuliary-zakhysni-zakryti-sigma-jet-zhovti-3.webp",
+          "alt": "Окуляри захисні закриті Sigma Jet (жовті), фото 3"
+        },
+        {
+          "path": "okuliary-zakhysni-zakryti-sigma-jet-zhovti-4.webp",
+          "alt": "Окуляри захисні закриті Sigma Jet (жовті), фото 4"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "sku": "S032",
+      "slug": "okuliary-zakhysni-zakryti-z-porolonovym-obidkom-i-rezynkoiu",
+      "name": "Окуляри захисні закриті з поролоновим обідком і резинкою",
+      "category": "okuliary",
+      "price": 85,
+      "stock": 0,
+      "description": "Закриті захисні окуляри щільно прилягають до обличчя та захищають очі від пилу, бризок і дрібних часток. Укр; пакет синьо-жовтий \"Захисні окуляри\".",
+      "attributes": {
+        "Тип": "закриті",
+        "Колір лінз": "прозорі"
+      },
+      "tags": [
+        "zakhyst-ochei"
+      ],
+      "images": [
+        {
+          "path": "okuliary-zakhysni-zakryti-z-porolonovym-obidkom-i-rezynkoiu-1.webp",
+          "alt": "Окуляри захисні закриті з поролоновим обідком і резинкою"
+        },
+        {
+          "path": "okuliary-zakhysni-zakryti-z-porolonovym-obidkom-i-rezynkoiu-2.webp",
+          "alt": "Окуляри захисні закриті з поролоновим обідком і резинкою, фото 2"
+        },
+        {
+          "path": "okuliary-zakhysni-zakryti-z-porolonovym-obidkom-i-rezynkoiu-3.webp",
+          "alt": "Окуляри захисні закриті з поролоновим обідком і резинкою, фото 3"
+        },
+        {
+          "path": "okuliary-zakhysni-zakryti-z-porolonovym-obidkom-i-rezynkoiu-4.webp",
+          "alt": "Окуляри захисні закриті з поролоновим обідком і резинкою, фото 4"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "sku": "S033",
+      "slug": "okuliary-zakhysni-prozori-vidkryti-nakladni",
+      "name": "Окуляри захисні прозорі відкриті (накладні)",
+      "category": "okuliary",
+      "price": 80,
+      "stock": 0,
+      "description": "Захисні окуляри з бічним захистом оберігають очі від пилу, стружки та дрібних уламків під час будівельних, слюсарних і садових робіт. Прозорі лінзи не спотворюють колір. Прозорий полікарбонат, бічні щитки.",
+      "attributes": {
+        "Тип": "відкриті",
+        "Колір лінз": "прозорі"
+      },
+      "tags": [
+        "zakhyst-ochei"
+      ],
+      "images": [
+        {
+          "path": "okuliary-zakhysni-prozori-vidkryti-nakladni-1.webp",
+          "alt": "Окуляри захисні прозорі відкриті (накладні)"
+        },
+        {
+          "path": "okuliary-zakhysni-prozori-vidkryti-nakladni-2.webp",
+          "alt": "Окуляри захисні прозорі відкриті (накладні), фото 2"
+        },
+        {
+          "path": "okuliary-zakhysni-prozori-vidkryti-nakladni-3.webp",
+          "alt": "Окуляри захисні прозорі відкриті (накладні), фото 3"
+        },
+        {
+          "path": "okuliary-zakhysni-prozori-vidkryti-nakladni-4.webp",
+          "alt": "Окуляри захисні прозорі відкриті (накладні), фото 4"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "sku": "S034",
+      "slug": "okuliary-maska-zakhysni-chorni-z-humovoiu-opravoiu",
+      "name": "Окуляри-маска захисні чорні з гумовою оправою",
+      "category": "okuliary",
+      "price": 135,
+      "stock": 0,
+      "description": "Закриті захисні окуляри щільно прилягають до обличчя та захищають очі від пилу, бризок і дрібних часток. Закриті, чорна гума, широка резинка.",
+      "attributes": {
+        "Тип": "закриті",
+        "Колір лінз": "прозорі"
+      },
+      "tags": [
+        "zakhyst-ochei"
+      ],
+      "images": [
+        {
+          "path": "okuliary-maska-zakhysni-chorni-z-humovoiu-opravoiu-1.webp",
+          "alt": "Окуляри-маска захисні чорні з гумовою оправою"
+        },
+        {
+          "path": "okuliary-maska-zakhysni-chorni-z-humovoiu-opravoiu-2.webp",
+          "alt": "Окуляри-маска захисні чорні з гумовою оправою, фото 2"
+        },
+        {
+          "path": "okuliary-maska-zakhysni-chorni-z-humovoiu-opravoiu-3.webp",
+          "alt": "Окуляри-маска захисні чорні з гумовою оправою, фото 3"
+        },
+        {
+          "path": "okuliary-maska-zakhysni-chorni-z-humovoiu-opravoiu-4.webp",
+          "alt": "Окуляри-маска захисні чорні з гумовою оправою, фото 4"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "sku": "WH4000",
+      "slug": "maska-zvariuvalna-wh4000-shchytok-zvarnyka-chorna",
+      "name": "Маска зварювальна WH4000 (щиток зварника, чорна)",
+      "category": "shchytky-maski",
+      "price": 100,
+      "stock": 0,
+      "description": "Захисна зварювальна маска/щиток для захисту обличчя й очей під час електродугового зварювання. CE, CSA Z94.3, ANSI Z87, AS/NZS 1337; оголов'я на храповику.",
+      "attributes": {},
+      "tags": [
+        "zakhyst-ochei",
+        "zvariuvannia"
+      ],
+      "images": [
+        {
+          "path": "maska-zvariuvalna-wh4000-shchytok-zvarnyka-chorna-1.webp",
+          "alt": "Маска зварювальна WH4000 (щиток зварника, чорна)"
+        },
+        {
+          "path": "maska-zvariuvalna-wh4000-shchytok-zvarnyka-chorna-2.webp",
+          "alt": "Маска зварювальна WH4000 (щиток зварника, чорна), фото 2"
+        },
+        {
+          "path": "maska-zvariuvalna-wh4000-shchytok-zvarnyka-chorna-3.webp",
+          "alt": "Маска зварювальна WH4000 (щиток зварника, чорна), фото 3"
+        },
+        {
+          "path": "maska-zvariuvalna-wh4000-shchytok-zvarnyka-chorna-4.webp",
+          "alt": "Маска зварювальна WH4000 (щиток зварника, чорна), фото 4"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "sku": "S036",
+      "slug": "shchytok-zvariuvalnyka-ruchnyi-fiksovanyi-chornyi-vita",
+      "name": "Щиток зварювальника ручний/фіксований чорний (VITA)",
+      "category": "shchytky-maski",
+      "price": 100,
+      "stock": 0,
+      "description": "Захисна зварювальна маска/щиток для захисту обличчя й очей під час електродугового зварювання. Фібра/пластик, склo у рамці, маркування VITA всередині.",
+      "attributes": {
+        "Бренд": "VITA"
+      },
+      "tags": [
+        "zakhyst-ochei",
+        "zvariuvannia"
+      ],
+      "images": [
+        {
+          "path": "shchytok-zvariuvalnyka-ruchnyi-fiksovanyi-chornyi-vita-1.webp",
+          "alt": "Щиток зварювальника ручний/фіксований чорний (VITA)"
+        },
+        {
+          "path": "shchytok-zvariuvalnyka-ruchnyi-fiksovanyi-chornyi-vita-2.webp",
+          "alt": "Щиток зварювальника ручний/фіксований чорний (VITA), фото 2"
+        },
+        {
+          "path": "shchytok-zvariuvalnyka-ruchnyi-fiksovanyi-chornyi-vita-3.webp",
+          "alt": "Щиток зварювальника ручний/фіксований чорний (VITA), фото 3"
+        },
+        {
+          "path": "shchytok-zvariuvalnyka-ruchnyi-fiksovanyi-chornyi-vita-4.webp",
+          "alt": "Щиток зварювальника ручний/фіксований чорний (VITA), фото 4"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "sku": "20100",
+      "slug": "shchytok-sitchastyi-haisser-20100",
+      "name": "Щиток захисний сітчатий Haisser (для тримера), червоний",
+      "category": "shchytky-maski",
+      "price": 185,
+      "stock": 5,
+      "description": "Захисний щиток для обличчя з прозорим екраном і регульованим кріпленням на голову. EN1731:2017 S, сітка, регульоване оголов'я.",
+      "attributes": {
+        "Бренд": "Haisser"
+      },
+      "tags": [
+        "zakhyst-ochei"
+      ],
+      "images": [
+        {
+          "path": "shchytok-sitchastyi-haisser-20100-1.webp",
+          "alt": "Щиток захисний сітчатий Haisser (для тримера), червоний"
+        },
+        {
+          "path": "shchytok-sitchastyi-haisser-20100-2.webp",
+          "alt": "Щиток захисний сітчатий Haisser (для тримера), червоний, фото 2"
+        },
+        {
+          "path": "shchytok-sitchastyi-haisser-20100-3.webp",
+          "alt": "Щиток захисний сітчатий Haisser (для тримера), червоний, фото 3"
+        },
+        {
+          "path": "shchytok-sitchastyi-haisser-20100-4.webp",
+          "alt": "Щиток захисний сітчатий Haisser (для тримера), червоний, фото 4"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "sku": "20010",
+      "slug": "shchytok-sitchastyi-werk-20010",
+      "name": "Щиток захисний сітчатий Werk (жовтий)",
+      "category": "shchytky-maski",
+      "price": 170,
+      "stock": 3,
+      "description": "Захисний щиток для обличчя з прозорим екраном і регульованим кріпленням на голову. Сітчатий, для роботи з тримерами/бензопилами.",
+      "attributes": {
+        "Бренд": "Werk",
+        "Країна виробництва": "Китай"
+      },
+      "tags": [
+        "zakhyst-ochei"
+      ],
+      "images": [
+        {
+          "path": "shchytok-sitchastyi-werk-20010-1.webp",
+          "alt": "Щиток захисний сітчатий Werk (жовтий)"
+        },
+        {
+          "path": "shchytok-sitchastyi-werk-20010-2.webp",
+          "alt": "Щиток захисний сітчатий Werk (жовтий), фото 2"
+        },
+        {
+          "path": "shchytok-sitchastyi-werk-20010-3.webp",
+          "alt": "Щиток захисний сітчатий Werk (жовтий), фото 3"
+        },
+        {
+          "path": "shchytok-sitchastyi-werk-20010-4.webp",
+          "alt": "Щиток захисний сітчатий Werk (жовтий), фото 4"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "sku": "S040",
+      "slug": "shchytok-zakhysnyi-iz-prozorym-ekranom-i-trymachem-na-holovu",
+      "name": "Щиток захисний із прозорим екраном і тримачем на голову",
+      "category": "shchytky-maski",
+      "price": 135,
+      "stock": 0,
+      "description": "Захисний щиток для обличчя з прозорим екраном і регульованим кріпленням на голову. Жовтий/прозорий тримач, змінний прозорий екран.",
+      "attributes": {},
+      "tags": [
+        "zakhyst-ochei"
+      ],
+      "images": [
+        {
+          "path": "shchytok-zakhysnyi-iz-prozorym-ekranom-i-trymachem-na-holovu-1.webp",
+          "alt": "Щиток захисний із прозорим екраном і тримачем на голову"
+        },
+        {
+          "path": "shchytok-zakhysnyi-iz-prozorym-ekranom-i-trymachem-na-holovu-2.webp",
+          "alt": "Щиток захисний із прозорим екраном і тримачем на голову, фото 2"
+        },
+        {
+          "path": "shchytok-zakhysnyi-iz-prozorym-ekranom-i-trymachem-na-holovu-3.webp",
+          "alt": "Щиток захисний із прозорим екраном і тримачем на голову, фото 3"
+        },
+        {
+          "path": "shchytok-zakhysnyi-iz-prozorym-ekranom-i-trymachem-na-holovu-4.webp",
+          "alt": "Щиток захисний із прозорим екраном і тримачем на голову, фото 4"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "sku": "S042",
+      "slug": "kaska-budivelna-universal-pomarancheva",
+      "name": "Каска будівельна \"Універсал\" помаранчева",
+      "category": "kasky",
+      "price": 110,
+      "stock": 0,
+      "description": "Будівельна захисна каска українського виробництва з підвісною системою та регулюванням за розміром голови. Для будівництва, ремонту й промислових робіт. Made in Ukraine, ЗаКОН, ГОСТ 12.4.091-80, EN 397.",
+      "attributes": {
+        "Бренд": "Універсал",
+        "Країна виробництва": "Україна",
+        "Колір": "помаранчевий"
+      },
+      "tags": [
+        "hospodarstvo"
+      ],
+      "images": [
+        {
+          "path": "kaska-budivelna-universal-pomarancheva-1.webp",
+          "alt": "Каска будівельна \"Універсал\" помаранчева"
+        },
+        {
+          "path": "kaska-budivelna-universal-pomarancheva-2.webp",
+          "alt": "Каска будівельна \"Універсал\" помаранчева, фото 2"
+        },
+        {
+          "path": "kaska-budivelna-universal-pomarancheva-3.webp",
+          "alt": "Каска будівельна \"Універсал\" помаранчева, фото 3"
+        },
+        {
+          "path": "kaska-budivelna-universal-pomarancheva-4.webp",
+          "alt": "Каска будівельна \"Універсал\" помаранчева, фото 4"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "sku": "UNIV-B",
+      "slug": "kaska-zakhysna-universal-bila",
+      "name": "Каска будівельна \"Універсал\" біла",
+      "category": "kasky",
+      "price": 110,
+      "stock": 3,
+      "description": "Будівельна захисна каска українського виробництва з підвісною системою та регулюванням за розміром голови. Для будівництва, ремонту й промислових робіт. Made in Ukraine.",
+      "attributes": {
+        "Бренд": "Універсал",
+        "Країна виробництва": "Україна",
+        "Колір": "білий"
+      },
+      "tags": [
+        "hospodarstvo"
+      ],
+      "images": [
+        {
+          "path": "kaska-zakhysna-universal-bila-1.webp",
+          "alt": "Каска будівельна \"Універсал\" біла"
+        },
+        {
+          "path": "kaska-zakhysna-universal-bila-2.webp",
+          "alt": "Каска будівельна \"Універсал\" біла, фото 2"
+        },
+        {
+          "path": "kaska-zakhysna-universal-bila-3.webp",
+          "alt": "Каска будівельна \"Універсал\" біла, фото 3"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "sku": "UNIV-CH",
+      "slug": "kaska-zakhysna-universal-chervona",
+      "name": "Каска будівельна \"Універсал\" червона",
+      "category": "kasky",
+      "price": 110,
+      "stock": 5,
+      "description": "Будівельна захисна каска українського виробництва з підвісною системою та регулюванням за розміром голови. Для будівництва, ремонту й промислових робіт. Made in Ukraine.",
+      "attributes": {
+        "Бренд": "Універсал",
+        "Країна виробництва": "Україна",
+        "Колір": "червоний"
+      },
+      "tags": [
+        "hospodarstvo"
+      ],
+      "images": [
+        {
+          "path": "kaska-zakhysna-universal-chervona-1.webp",
+          "alt": "Каска будівельна \"Універсал\" червона"
+        },
+        {
+          "path": "kaska-zakhysna-universal-chervona-2.webp",
+          "alt": "Каска будівельна \"Універсал\" червона, фото 2"
+        },
+        {
+          "path": "kaska-zakhysna-universal-chervona-3.webp",
+          "alt": "Каска будівельна \"Універсал\" червона, фото 3"
+        },
+        {
+          "path": "kaska-zakhysna-universal-chervona-4.webp",
+          "alt": "Каска будівельна \"Універсал\" червона, фото 4"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "sku": "WE2103",
+      "slug": "rukavytsi-robochi-werk-trykotazhni-z-pvkh-rozmir-10",
+      "name": "Рукавиці робочі Werk трикотажні з ПВХ, розмір 10",
+      "category": "rukavychky-hb-pvkh",
+      "price": 12,
+      "stock": 0,
+      "description": "Робочі трикотажні рукавиці з ПВХ-крапкою на долоні для надійного хвату: для будівництва, вантажних, складських і садових робіт. Білі трикотажні, ПВХ \"ялинка\", 12 пар в упаковці (упаковка/в'язка).",
+      "attributes": {
+        "Бренд": "Werk",
+        "Країна виробництва": "Китай",
+        "Покриття": "ПВХ-крапка"
+      },
+      "tags": [
+        "zakhyst-ruk"
+      ],
+      "images": [
+        {
+          "path": "rukavytsi-robochi-werk-trykotazhni-z-pvkh-rozmir-10-1.webp",
+          "alt": "Рукавиці робочі Werk трикотажні з ПВХ, розмір 10"
+        },
+        {
+          "path": "rukavytsi-robochi-werk-trykotazhni-z-pvkh-rozmir-10-2.webp",
+          "alt": "Рукавиці робочі Werk трикотажні з ПВХ, розмір 10, фото 2"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "sku": "S046",
+      "slug": "rukavytsi-trykotazhni-z-pvkh-tochkoiu-chorni-zhovtyi-maliuno",
+      "name": "Рукавиці трикотажні з ПВХ-точкою (чорні, жовтий малюнок)",
+      "category": "rukavychky-hb-pvkh",
+      "price": 14,
+      "stock": 0,
+      "description": "Робочі трикотажні рукавиці з ПВХ-крапкою на долоні для надійного хвату: для будівництва, вантажних, складських і садових робіт. Чорний трикотаж, жовтий ПВХ, \"SC\".",
+      "attributes": {
+        "Покриття": "ПВХ-крапка"
+      },
+      "tags": [
+        "zakhyst-ruk"
+      ],
+      "images": [
+        {
+          "path": "rukavytsi-trykotazhni-z-pvkh-tochkoiu-chorni-zhovtyi-maliuno-1.webp",
+          "alt": "Рукавиці трикотажні з ПВХ-точкою (чорні, жовтий малюнок)"
+        },
+        {
+          "path": "rukavytsi-trykotazhni-z-pvkh-tochkoiu-chorni-zhovtyi-maliuno-2.webp",
+          "alt": "Рукавиці трикотажні з ПВХ-точкою (чорні, жовтий малюнок), фото 2"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "sku": "S047",
+      "slug": "rukavytsi-trykotazhni-z-pvkh-tochkoiu-chorni-blakytnyi-maliu",
+      "name": "Рукавиці трикотажні з ПВХ-точкою (чорні, блакитний малюнок)",
+      "category": "rukavychky-hb-pvkh",
+      "price": 14,
+      "stock": 0,
+      "description": "Робочі трикотажні рукавиці з ПВХ-крапкою на долоні для надійного хвату: для будівництва, вантажних, складських і садових робіт. Чорний трикотаж, блакитний ПВХ, \"SC\".",
+      "attributes": {
+        "Покриття": "ПВХ-крапка"
+      },
+      "tags": [
+        "zakhyst-ruk"
+      ],
+      "images": [
+        {
+          "path": "rukavytsi-trykotazhni-z-pvkh-tochkoiu-chorni-blakytnyi-maliu-1.webp",
+          "alt": "Рукавиці трикотажні з ПВХ-точкою (чорні, блакитний малюнок)"
+        },
+        {
+          "path": "rukavytsi-trykotazhni-z-pvkh-tochkoiu-chorni-blakytnyi-maliu-2.webp",
+          "alt": "Рукавиці трикотажні з ПВХ-точкою (чорні, блакитний малюнок), фото 2"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "sku": "BLH161",
+      "slug": "rukavychky-robochi-spetsialist-blh161-z-humovym-pokryttiam-1",
+      "name": "Рукавички робочі Спеціаліст BLH161 з гумовим покриттям, 10.5\"",
+      "category": "rukavychky-pvkh-tsilni",
+      "price": 44,
+      "stock": 0,
+      "description": "Робочі рукавички з суцільним ПВХ-покриттям та трикотажним манжетом: захищають від масел, бензину, лугів і кислот, вологи. Червоні ПВХ, бавовняний манжет, довжина 10.5\".",
+      "attributes": {
+        "Бренд": "Спеціаліст",
+        "Покриття": "піна"
+      },
+      "tags": [
+        "zakhyst-ruk"
+      ],
+      "images": [
+        {
+          "path": "rukavychky-robochi-spetsialist-blh161-z-humovym-pokryttiam-1-1.webp",
+          "alt": "Рукавички робочі Спеціаліст BLH161 з гумовим покриттям, 10.5\""
+        },
+        {
+          "path": "rukavychky-robochi-spetsialist-blh161-z-humovym-pokryttiam-1-2.webp",
+          "alt": "Рукавички робочі Спеціаліст BLH161 з гумовим покриттям, 10.5\", фото 2"
+        },
+        {
+          "path": "rukavychky-robochi-spetsialist-blh161-z-humovym-pokryttiam-1-3.webp",
+          "alt": "Рукавички робочі Спеціаліст BLH161 з гумовим покриттям, 10.5\", фото 3"
+        },
+        {
+          "path": "rukavychky-robochi-spetsialist-blh161-z-humovym-pokryttiam-1-4.webp",
+          "alt": "Рукавички робочі Спеціаліст BLH161 з гумовим покриттям, 10.5\", фото 4"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "sku": "S049",
+      "slug": "rukavytsi-trykotazhni-z-synoiu-pvkh-tochkoiu-bezhevi",
+      "name": "Рукавиці трикотажні з синьою ПВХ-точкою (бежеві)",
+      "category": "rukavychky-hb-pvkh",
+      "price": 13,
+      "stock": 0,
+      "description": "Робочі трикотажні рукавиці з ПВХ-крапкою на долоні для надійного хвату: для будівництва, вантажних, складських і садових робіт. Бежевий х/б трикотаж, синя крапка.",
+      "attributes": {
+        "Покриття": "ПВХ-крапка"
+      },
+      "tags": [
+        "zakhyst-ruk"
+      ],
+      "images": [
+        {
+          "path": "rukavytsi-trykotazhni-z-synoiu-pvkh-tochkoiu-bezhevi-1.webp",
+          "alt": "Рукавиці трикотажні з синьою ПВХ-точкою (бежеві)"
+        },
+        {
+          "path": "rukavytsi-trykotazhni-z-synoiu-pvkh-tochkoiu-bezhevi-2.webp",
+          "alt": "Рукавиці трикотажні з синьою ПВХ-точкою (бежеві), фото 2"
+        },
+        {
+          "path": "rukavytsi-trykotazhni-z-synoiu-pvkh-tochkoiu-bezhevi-3.webp",
+          "alt": "Рукавиці трикотажні з синьою ПВХ-точкою (бежеві), фото 3"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "sku": "S050",
+      "slug": "rukavytsi-trykotazhni-z-blakytnoiu-pvkh-tochkoiu-bili",
+      "name": "Рукавиці трикотажні з блакитною ПВХ-точкою (білі)",
+      "category": "rukavychky-hb-pvkh",
+      "price": 13,
+      "stock": 0,
+      "description": "Робочі трикотажні рукавиці з ПВХ-крапкою на долоні для надійного хвату: для будівництва, вантажних, складських і садових робіт. Білий х/б, блакитна крапка.",
+      "attributes": {
+        "Покриття": "ПВХ-крапка"
+      },
+      "tags": [
+        "zakhyst-ruk"
+      ],
+      "images": [
+        {
+          "path": "rukavytsi-trykotazhni-z-blakytnoiu-pvkh-tochkoiu-bili-1.webp",
+          "alt": "Рукавиці трикотажні з блакитною ПВХ-точкою (білі)"
+        },
+        {
+          "path": "rukavytsi-trykotazhni-z-blakytnoiu-pvkh-tochkoiu-bili-2.webp",
+          "alt": "Рукавиці трикотажні з блакитною ПВХ-точкою (білі), фото 2"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "sku": "S051",
+      "slug": "rukavychky-intertool-neilonovi-z-lateksom-pomaranchevi",
+      "name": "Рукавички Intertool нейлонові з латексом (помаранчеві)",
+      "category": "rukavychky-nitrylovi",
+      "price": 21,
+      "stock": 0,
+      "description": "Робочі рукавички з латексним/пінним покриттям долоні: міцний хват, захист від подряпин та потертостей. Нейлонова основа. Помаранчевий нейлон, чорне латексне покриття, розмір 8.",
+      "attributes": {
+        "Бренд": "Intertool",
+        "Країна виробництва": "Китай",
+        "Покриття": "латекс"
+      },
+      "tags": [
+        "zakhyst-ruk"
+      ],
+      "images": [
+        {
+          "path": "rukavychky-intertool-neilonovi-z-lateksom-pomaranchevi-1.webp",
+          "alt": "Рукавички Intertool нейлонові з латексом (помаранчеві)"
+        },
+        {
+          "path": "rukavychky-intertool-neilonovi-z-lateksom-pomaranchevi-2.webp",
+          "alt": "Рукавички Intertool нейлонові з латексом (помаранчеві), фото 2"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "sku": "S052",
+      "slug": "rukavytsi-trykotazhni-pomaranchevi-z-chornoiu-pvkh-tochkoiu",
+      "name": "Рукавиці трикотажні помаранчеві з чорною ПВХ-точкою",
+      "category": "rukavychky-hb-pvkh",
+      "price": 18,
+      "stock": 0,
+      "description": "Робочі трикотажні рукавиці з ПВХ-крапкою на долоні для надійного хвату: для будівництва, вантажних, складських і садових робіт. Помаранчевий трикотаж, чорна крапка.",
+      "attributes": {
+        "Покриття": "ПВХ-крапка"
+      },
+      "tags": [
+        "zakhyst-ruk"
+      ],
+      "images": [
+        {
+          "path": "rukavytsi-trykotazhni-pomaranchevi-z-chornoiu-pvkh-tochkoiu-1.webp",
+          "alt": "Рукавиці трикотажні помаранчеві з чорною ПВХ-точкою"
+        },
+        {
+          "path": "rukavytsi-trykotazhni-pomaranchevi-z-chornoiu-pvkh-tochkoiu-2.webp",
+          "alt": "Рукавиці трикотажні помаранчеві з чорною ПВХ-точкою, фото 2"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "sku": "S053",
+      "slug": "rukavytsi-neilonovi-300-z-nitryl-lateksnoiu-pinoiu",
+      "name": "Рукавиці нейлонові \"300#\" з нітрил/латексною піною",
+      "category": "rukavychky-nitrylovi",
+      "price": 22,
+      "stock": 0,
+      "description": "Робочі рукавиці з нітриловим покриттям: маслостійкі, добре тримають інструмент і мокрі предмети. Трикотажна основа, манжет. Зелені та блакитно-сірі варіанти.",
+      "attributes": {
+        "Покриття": "нітрил"
+      },
+      "tags": [
+        "zakhyst-ruk"
+      ],
+      "images": [
+        {
+          "path": "rukavytsi-neilonovi-300-z-nitryl-lateksnoiu-pinoiu-1.webp",
+          "alt": "Рукавиці нейлонові \"300#\" з нітрил/латексною піною"
+        },
+        {
+          "path": "rukavytsi-neilonovi-300-z-nitryl-lateksnoiu-pinoiu-2.webp",
+          "alt": "Рукавиці нейлонові \"300#\" з нітрил/латексною піною, фото 2"
+        },
+        {
+          "path": "rukavytsi-neilonovi-300-z-nitryl-lateksnoiu-pinoiu-3.webp",
+          "alt": "Рукавиці нейлонові \"300#\" з нітрил/латексною піною, фото 3"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "sku": "S054",
+      "slug": "rukavytsi-trykotazhni-siri-z-pvkh-tochkoiu",
+      "name": "Рукавиці трикотажні сірі з ПВХ-точкою",
+      "category": "rukavychky-hb-pvkh",
+      "price": 14,
+      "stock": 0,
+      "description": "Робочі трикотажні рукавиці з ПВХ-крапкою на долоні для надійного хвату: для будівництва, вантажних, складських і садових робіт. Сірі.",
+      "attributes": {
+        "Покриття": "ПВХ-крапка"
+      },
+      "tags": [
+        "zakhyst-ruk"
+      ],
+      "images": [
+        {
+          "path": "rukavytsi-trykotazhni-siri-z-pvkh-tochkoiu-1.webp",
+          "alt": "Рукавиці трикотажні сірі з ПВХ-точкою"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "sku": "S055",
+      "slug": "rukavytsi-nitrylovi-zhovti-napivoblyvani-z-manzhetom",
+      "name": "Рукавиці нітрилові жовті напівобливані (з манжетом)",
+      "category": "rukavychky-nitrylovi",
+      "price": 26,
+      "stock": 0,
+      "description": "Робочі рукавиці з нітриловим покриттям: маслостійкі, добре тримають інструмент і мокрі предмети. Трикотажна основа, манжет. Жовтий нітрил, х/б трикотаж, манжет.",
+      "attributes": {
+        "Покриття": "нітрил"
+      },
+      "tags": [
+        "zakhyst-ruk"
+      ],
+      "images": [
+        {
+          "path": "rukavytsi-nitrylovi-zhovti-napivoblyvani-z-manzhetom-1.webp",
+          "alt": "Рукавиці нітрилові жовті напівобливані (з манжетом)"
+        },
+        {
+          "path": "rukavytsi-nitrylovi-zhovti-napivoblyvani-z-manzhetom-2.webp",
+          "alt": "Рукавиці нітрилові жовті напівобливані (з манжетом), фото 2"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "sku": "S056",
+      "slug": "rukavychky-rtela-neilonovi-z-chornym-lateksom-chervoni",
+      "name": "Рукавички RTELA нейлонові з чорним латексом (червоні)",
+      "category": "rukavychky-nitrylovi",
+      "price": 23,
+      "stock": 0,
+      "description": "Робочі рукавички з латексним/пінним покриттям долоні: міцний хват, захист від подряпин та потертостей. Нейлонова основа. EN388, червоний нейлон.",
+      "attributes": {
+        "Бренд": "RTELA",
+        "Покриття": "латекс"
+      },
+      "tags": [
+        "zakhyst-ruk"
+      ],
+      "images": [
+        {
+          "path": "rukavychky-rtela-neilonovi-z-chornym-lateksom-chervoni-1.webp",
+          "alt": "Рукавички RTELA нейлонові з чорним латексом (червоні)"
+        },
+        {
+          "path": "rukavychky-rtela-neilonovi-z-chornym-lateksom-chervoni-2.webp",
+          "alt": "Рукавички RTELA нейлонові з чорним латексом (червоні), фото 2"
+        },
+        {
+          "path": "rukavychky-rtela-neilonovi-z-chornym-lateksom-chervoni-3.webp",
+          "alt": "Рукавички RTELA нейлонові з чорним латексом (червоні), фото 3"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "sku": "S057",
+      "slug": "rukavychky-ogrifox-neilonovi-z-sirym-lateksom",
+      "name": "Рукавички Ogrifox нейлонові з сірим латексом",
+      "category": "rukavychky-nitrylovi",
+      "price": 22,
+      "stock": 0,
+      "description": "Робочі рукавички з латексним/пінним покриттям долоні: міцний хват, захист від подряпин та потертостей. Нейлонова основа. CE, чорний нейлон, сіре покриття.",
+      "attributes": {
+        "Бренд": "Ogrifox",
+        "Покриття": "латекс"
+      },
+      "tags": [
+        "zakhyst-ruk"
+      ],
+      "images": [
+        {
+          "path": "rukavychky-ogrifox-neilonovi-z-sirym-lateksom-1.webp",
+          "alt": "Рукавички Ogrifox нейлонові з сірим латексом"
+        },
+        {
+          "path": "rukavychky-ogrifox-neilonovi-z-sirym-lateksom-2.webp",
+          "alt": "Рукавички Ogrifox нейлонові з сірим латексом, фото 2"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "sku": "S058",
+      "slug": "rukavytsi-nitrylovi-reconit-napivoblyvani-pomaranchevi",
+      "name": "Рукавиці нітрилові RECONIT напівобливані (помаранчеві)",
+      "category": "rukavychky-nitrylovi",
+      "price": 26,
+      "stock": 0,
+      "description": "Робочі рукавиці з нітриловим покриттям: маслостійкі, добре тримають інструмент і мокрі предмети. Трикотажна основа, манжет. З маркуванням EN420, польська інструкція.",
+      "attributes": {
+        "Бренд": "RECONIT",
+        "Покриття": "нітрил"
+      },
+      "tags": [
+        "zakhyst-ruk"
+      ],
+      "images": [
+        {
+          "path": "rukavytsi-nitrylovi-reconit-napivoblyvani-pomaranchevi-1.webp",
+          "alt": "Рукавиці нітрилові RECONIT напівобливані (помаранчеві)"
+        },
+        {
+          "path": "rukavytsi-nitrylovi-reconit-napivoblyvani-pomaranchevi-2.webp",
+          "alt": "Рукавиці нітрилові RECONIT напівобливані (помаранчеві), фото 2"
+        },
+        {
+          "path": "rukavytsi-nitrylovi-reconit-napivoblyvani-pomaranchevi-3.webp",
+          "alt": "Рукавиці нітрилові RECONIT напівобливані (помаранчеві), фото 3"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "sku": "SP-0109",
+      "slug": "rukavytsi-nitrylovi-intertool-rozmir-9",
+      "name": "Рукавиці нітрилові Intertool, розмір 9",
+      "category": "rukavychky-nitrylovi",
+      "price": 26,
+      "stock": 0,
+      "description": "Робочі рукавиці з нітриловим покриттям: маслостійкі, добре тримають інструмент і мокрі предмети. Трикотажна основа, манжет. EN420, 12 пар/уп; (120 пар/ящик).",
+      "attributes": {
+        "Бренд": "Intertool",
+        "Країна виробництва": "Китай",
+        "Покриття": "нітрил"
+      },
+      "tags": [
+        "zakhyst-ruk"
+      ],
+      "images": [
+        {
+          "path": "rukavytsi-nitrylovi-intertool-rozmir-9-1.webp",
+          "alt": "Рукавиці нітрилові Intertool, розмір 9"
+        },
+        {
+          "path": "rukavytsi-nitrylovi-intertool-rozmir-9-2.webp",
+          "alt": "Рукавиці нітрилові Intertool, розмір 9, фото 2"
+        },
+        {
+          "path": "rukavytsi-nitrylovi-intertool-rozmir-9-3.webp",
+          "alt": "Рукавиці нітрилові Intertool, розмір 9, фото 3"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "sku": "S060",
+      "slug": "rukavytsi-lateksni-zhovti-napivoblyvani-recodrag",
+      "name": "Рукавиці латексні жовті напівобливані (Recodrag)",
+      "category": "rukavychky-nitrylovi",
+      "price": 26,
+      "stock": 0,
+      "description": "Робочі рукавички з латексним/пінним покриттям долоні: міцний хват, захист від подряпин та потертостей. Нейлонова основа. Жовті, х/б основа.",
+      "attributes": {
+        "Бренд": "Recodrag",
+        "Покриття": "латекс"
+      },
+      "tags": [
+        "zakhyst-ruk"
+      ],
+      "images": [
+        {
+          "path": "rukavytsi-lateksni-zhovti-napivoblyvani-recodrag-1.webp",
+          "alt": "Рукавиці латексні жовті напівобливані (Recodrag)"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "sku": "S061",
+      "slug": "rukavytsi-nitrylovi-dermagrip-rozmir-10",
+      "name": "Рукавиці нітрилові Dermagrip розмір 10",
+      "category": "rukavychky-nitrylovi",
+      "price": 26,
+      "stock": 0,
+      "description": "Робочі рукавиці з нітриловим покриттям: маслостійкі, добре тримають інструмент і мокрі предмети. Трикотажна основа, манжет. Жовтий нітрил, білий манжет.",
+      "attributes": {
+        "Бренд": "Dermagrip",
+        "Покриття": "нітрил"
+      },
+      "tags": [
+        "zakhyst-ruk"
+      ],
+      "images": [
+        {
+          "path": "rukavytsi-nitrylovi-dermagrip-rozmir-10-1.webp",
+          "alt": "Рукавиці нітрилові Dermagrip розмір 10"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "sku": "S062",
+      "slug": "rukavytsi-pvkh-maslobenzostiiki-intertool-chervoni",
+      "name": "Рукавиці ПВХ маслобензостійкі Intertool (червоні)",
+      "category": "rukavychky-pvkh-tsilni",
+      "price": 44,
+      "stock": 0,
+      "description": "Робочі рукавички з суцільним ПВХ-покриттям та трикотажним манжетом: захищають від масел, бензину, лугів і кислот, вологи. EN 420, довгий манжет.",
+      "attributes": {
+        "Бренд": "Intertool",
+        "Країна виробництва": "Китай",
+        "Покриття": "ПВХ суцільне"
+      },
+      "tags": [
+        "zakhyst-ruk"
+      ],
+      "images": [
+        {
+          "path": "rukavytsi-pvkh-maslobenzostiiki-intertool-chervoni-1.webp",
+          "alt": "Рукавиці ПВХ маслобензостійкі Intertool (червоні)"
+        },
+        {
+          "path": "rukavytsi-pvkh-maslobenzostiiki-intertool-chervoni-2.webp",
+          "alt": "Рукавиці ПВХ маслобензостійкі Intertool (червоні), фото 2"
+        },
+        {
+          "path": "rukavytsi-pvkh-maslobenzostiiki-intertool-chervoni-3.webp",
+          "alt": "Рукавиці ПВХ маслобензостійкі Intertool (червоні), фото 3"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "sku": "5231701",
+      "slug": "strichka-shlifuvalna-werk-75x457-mm-k100-10-sht",
+      "name": "Стрічка шліфувальна Werk 75x457 мм, К100 (10 шт)",
+      "category": "shlifuvalni-strichky",
+      "price": 105,
+      "stock": 0,
+      "description": "Шліфувальні стрічки нескінченні на тканинній основі для стрічкових шліфмашин. Для шліфування деревини, металу, лакофарбових покриттів. Нескінченна, 10 шт в упаковці.",
+      "attributes": {
+        "Бренд": "Werk",
+        "Країна виробництва": "Китай"
+      },
+      "tags": [
+        "obrobka-metalu"
+      ],
+      "images": [
+        {
+          "path": "strichka-shlifuvalna-werk-75x457-mm-k100-10-sht-1.webp",
+          "alt": "Стрічка шліфувальна Werk 75x457 мм, К100 (10 шт)"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "sku": "BT-0308",
+      "slug": "strichka-shlifuvalna-intertool-75x457-mm-zerno-80-10-sht",
+      "name": "Стрічка шліфувальна Intertool 75x457 мм, зерно 80 (10 шт)",
+      "category": "shlifuvalni-strichky",
+      "price": 100,
+      "stock": 0,
+      "description": "Шліфувальні стрічки нескінченні на тканинній основі для стрічкових шліфмашин. Для шліфування деревини, металу, лакофарбових покриттів. Оксид алюмінію, тканинна основа, 10 шт.",
+      "attributes": {
+        "Бренд": "Intertool",
+        "Країна виробництва": "Китай"
+      },
+      "tags": [
+        "obrobka-metalu"
+      ],
+      "images": [
+        {
+          "path": "strichka-shlifuvalna-intertool-75x457-mm-zerno-80-10-sht-1.webp",
+          "alt": "Стрічка шліфувальна Intertool 75x457 мм, зерно 80 (10 шт)"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "sku": "8004",
+      "slug": "marker-permanentnyi-josef-otten-eco-8004-chornyi-12-sht",
+      "name": "Маркер перманентний Josef Otten ECO 8004, чорний (12 шт)",
+      "category": "markery",
+      "price": 35,
+      "stock": 0,
+      "description": "Перманентні водостійкі маркери на спиртовій основі, не стираються, пишуть на більшості поверхонь. Товщина лінії 3 мм, упаковка 12 шт. Спиртова основа, водостійкий, 3 мм, пачка 12 шт.",
+      "attributes": {
+        "Бренд": "Josef Otten"
+      },
+      "tags": [
+        "rozmitka"
+      ],
+      "images": [
+        {
+          "path": "marker-permanentnyi-josef-otten-eco-8004-chornyi-12-sht-1.webp",
+          "alt": "Маркер перманентний Josef Otten ECO 8004, чорний (12 шт)"
+        },
+        {
+          "path": "marker-permanentnyi-josef-otten-eco-8004-chornyi-12-sht-2.webp",
+          "alt": "Маркер перманентний Josef Otten ECO 8004, чорний (12 шт), фото 2"
+        },
+        {
+          "path": "marker-permanentnyi-josef-otten-eco-8004-chornyi-12-sht-3.webp",
+          "alt": "Маркер перманентний Josef Otten ECO 8004, чорний (12 шт), фото 3"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "sku": "G-107",
+      "slug": "marker-dlia-cd-dvd-gxin-g-107-12-sht",
+      "name": "Маркер для CD/DVD GXIN G-107 (12 шт)",
+      "category": "markery",
+      "price": 95,
+      "stock": 0,
+      "description": "Маркери для підпису CD/DVD-дисків, двосторонні. Упаковка 12 шт. Двосторонній (двосторонній пишучий вузол), пачка 12 шт.",
+      "attributes": {
+        "Бренд": "GXIN"
+      },
+      "tags": [
+        "rozmitka"
+      ],
+      "images": [
+        {
+          "path": "marker-dlia-cd-dvd-gxin-g-107-12-sht-1.webp",
+          "alt": "Маркер для CD/DVD GXIN G-107 (12 шт)"
+        },
+        {
+          "path": "marker-dlia-cd-dvd-gxin-g-107-12-sht-2.webp",
+          "alt": "Маркер для CD/DVD GXIN G-107 (12 шт), фото 2"
+        },
+        {
+          "path": "marker-dlia-cd-dvd-gxin-g-107-12-sht-3.webp",
+          "alt": "Маркер для CD/DVD GXIN G-107 (12 шт), фото 3"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "sku": "ZM-1235",
+      "slug": "zatyskach-zvariuvalnyi-massa-latunnyi-350a-zm-1235",
+      "name": "Затискач зварювальний (масса) латунний 350А, ЗМ-1235",
+      "category": "aksesuary-zvariuvannia",
+      "price": 235,
+      "stock": 0,
+      "description": "Затискач маси для зварювальних робіт, латунні контакти, розрахований на струм до 350 А. 350А, 17 см, латунь.",
+      "attributes": {
+        "Бренд": "Antonio Mack"
+      },
+      "tags": [
+        "zvariuvannia"
+      ],
+      "images": [
+        {
+          "path": "zatyskach-zvariuvalnyi-massa-latunnyi-350a-zm-1235-1.webp",
+          "alt": "Затискач зварювальний (масса) латунний 350А, ЗМ-1235"
+        },
+        {
+          "path": "zatyskach-zvariuvalnyi-massa-latunnyi-350a-zm-1235-2.webp",
+          "alt": "Затискач зварювальний (масса) латунний 350А, ЗМ-1235, фото 2"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "sku": "3538608",
+      "slug": "koronka-po-betonu-werk-68-mm-z-tsentruvalnym-sverdlom-sds-pl",
+      "name": "Коронка по бетону Werk 68 мм з центрувальним свердлом, SDS-plus",
+      "category": "koronky",
+      "price": 335,
+      "stock": 0,
+      "description": "Коронка по бетону й цеглі з центрувальним свердлом і адаптером SDS-plus для перфоратора. Підходить для розеткових підрозетників, технологічних отворів. свердло 7x110, адаптер SDS-plus, гвинт.",
+      "attributes": {
+        "Бренд": "Werk",
+        "Країна виробництва": "Китай"
+      },
+      "tags": [
+        "hospodarstvo"
+      ],
+      "images": [
+        {
+          "path": "koronka-po-betonu-werk-68-mm-z-tsentruvalnym-sverdlom-sds-pl-1.webp",
+          "alt": "Коронка по бетону Werk 68 мм з центрувальним свердлом, SDS-plus"
+        },
+        {
+          "path": "koronka-po-betonu-werk-68-mm-z-tsentruvalnym-sverdlom-sds-pl-2.webp",
+          "alt": "Коронка по бетону Werk 68 мм з центрувальним свердлом, SDS-plus, фото 2"
+        },
+        {
+          "path": "koronka-po-betonu-werk-68-mm-z-tsentruvalnym-sverdlom-sds-pl-3.webp",
+          "alt": "Коронка по бетону Werk 68 мм з центрувальним свердлом, SDS-plus, фото 3"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "sku": "3538612",
+      "slug": "koronka-po-betonu-werk-100-mm-z-tsentruvalnym-sverdlom-sds-p",
+      "name": "Коронка по бетону Werk 100 мм з центрувальним свердлом, SDS-plus",
+      "category": "koronky",
+      "price": 275,
+      "stock": 0,
+      "description": "Коронка по бетону й цеглі з центрувальним свердлом і адаптером SDS-plus для перфоратора. Підходить для розеткових підрозетників, технологічних отворів. Комплект як у S069.",
+      "attributes": {
+        "Бренд": "Werk",
+        "Країна виробництва": "Китай"
+      },
+      "tags": [
+        "hospodarstvo"
+      ],
+      "images": [
+        {
+          "path": "koronka-po-betonu-werk-100-mm-z-tsentruvalnym-sverdlom-sds-p-1.webp",
+          "alt": "Коронка по бетону Werk 100 мм з центрувальним свердлом, SDS-plus"
+        },
+        {
+          "path": "koronka-po-betonu-werk-100-mm-z-tsentruvalnym-sverdlom-sds-p-2.webp",
+          "alt": "Коронка по бетону Werk 100 мм з центрувальним свердлом, SDS-plus, фото 2"
+        },
+        {
+          "path": "koronka-po-betonu-werk-100-mm-z-tsentruvalnym-sverdlom-sds-p-3.webp",
+          "alt": "Коронка по бетону Werk 100 мм з центрувальним свердлом, SDS-plus, фото 3"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "sku": "S071",
+      "slug": "shchitka-tortseva-chashkova-z-ryflenoho-drotu-chervona",
+      "name": "Щітка торцева (чашкова) з рифленого дроту (червона)",
+      "category": "shchitky",
+      "price": 50,
+      "stock": 0,
+      "description": "Торцева (чашкова) дротяна щітка з різьбою М14 для болгарки: зачистка іржі, окалини, старої фарби та зварних швів. В упаковці Intertool 125 мм М14 (58) та без упаковки (59-61).",
+      "attributes": {},
+      "tags": [
+        "obrobka-metalu"
+      ],
+      "images": [
+        {
+          "path": "shchitka-tortseva-chashkova-z-ryflenoho-drotu-chervona-1.webp",
+          "alt": "Щітка торцева (чашкова) з рифленого дроту (червона)"
+        },
+        {
+          "path": "shchitka-tortseva-chashkova-z-ryflenoho-drotu-chervona-2.webp",
+          "alt": "Щітка торцева (чашкова) з рифленого дроту (червона), фото 2"
+        },
+        {
+          "path": "shchitka-tortseva-chashkova-z-ryflenoho-drotu-chervona-3.webp",
+          "alt": "Щітка торцева (чашкова) з рифленого дроту (червона), фото 3"
+        },
+        {
+          "path": "shchitka-tortseva-chashkova-z-ryflenoho-drotu-chervona-4.webp",
+          "alt": "Щітка торцева (чашкова) з рифленого дроту (червона), фото 4"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "sku": "BT-2150",
+      "slug": "shchitka-tortseva-intertool-150-mm-z-pletenoho-drotu-m14",
+      "name": "Щітка торцева Intertool 150 мм з плетеного дроту, М14",
+      "category": "shchitky",
+      "price": 105,
+      "stock": 0,
+      "description": "Торцева (чашкова) дротяна щітка з різьбою М14 для болгарки: зачистка іржі, окалини, старої фарби та зварних швів. Скручений дріт, діаметр 150 мм, посадка М14.",
+      "attributes": {
+        "Бренд": "Intertool",
+        "Країна виробництва": "Китай"
+      },
+      "tags": [
+        "obrobka-metalu"
+      ],
+      "images": [
+        {
+          "path": "shchitka-tortseva-intertool-150-mm-z-pletenoho-drotu-m14-1.webp",
+          "alt": "Щітка торцева Intertool 150 мм з плетеного дроту, М14"
+        },
+        {
+          "path": "shchitka-tortseva-intertool-150-mm-z-pletenoho-drotu-m14-2.webp",
+          "alt": "Щітка торцева Intertool 150 мм з плетеного дроту, М14, фото 2"
+        },
+        {
+          "path": "shchitka-tortseva-intertool-150-mm-z-pletenoho-drotu-m14-3.webp",
+          "alt": "Щітка торцева Intertool 150 мм з плетеного дроту, М14, фото 3"
+        },
+        {
+          "path": "shchitka-tortseva-intertool-150-mm-z-pletenoho-drotu-m14-4.webp",
+          "alt": "Щітка торцева Intertool 150 мм з плетеного дроту, М14, фото 4"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "sku": "S073",
+      "slug": "shchitky-tortsevi-werk-65-85-100-mm-z-ryflenoho-drotu-m14",
+      "name": "Щітки торцеві Werk 65/85/100 мм з рифленого дроту, М14",
+      "category": "shchitky",
+      "price": 90,
+      "stock": 0,
+      "description": "Торцева (чашкова) дротяна щітка з різьбою М14 для болгарки: зачистка іржі, окалини, старої фарби та зварних швів. Три розміри в коробках, різьба М14x2.0.",
+      "attributes": {
+        "Бренд": "Werk",
+        "Країна виробництва": "Китай"
+      },
+      "tags": [
+        "obrobka-metalu"
+      ],
+      "images": [
+        {
+          "path": "shchitky-tortsevi-werk-65-85-100-mm-z-ryflenoho-drotu-m14-1.webp",
+          "alt": "Щітки торцеві Werk 65/85/100 мм з рифленого дроту, М14"
+        },
+        {
+          "path": "shchitky-tortsevi-werk-65-85-100-mm-z-ryflenoho-drotu-m14-2.webp",
+          "alt": "Щітки торцеві Werk 65/85/100 мм з рифленого дроту, М14, фото 2"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "sku": "S074",
+      "slug": "rozetka-podviina-nakladna-bila-iz-zolotoiu-ramkoiu-bez-zazem",
+      "name": "Розетка подвійна накладна біла із золотою рамкою (без заземлення)",
+      "category": "rozetky",
+      "price": 70,
+      "stock": 0,
+      "description": "Розетка подвійна накладного монтажу, біла із золотистою рамкою, без заземлення. Для установки на поверхню стіни. Виробник Özgünsan (Туреччина).",
+      "attributes": {
+        "Бренд": "Özgünsan",
+        "Країна виробництва": "Туреччина"
+      },
+      "tags": [
+        "elektryka"
+      ],
+      "images": [
+        {
+          "path": "rozetka-podviina-nakladna-bila-iz-zolotoiu-ramkoiu-bez-zazem-1.webp",
+          "alt": "Розетка подвійна накладна біла із золотою рамкою (без заземлення)"
+        },
+        {
+          "path": "rozetka-podviina-nakladna-bila-iz-zolotoiu-ramkoiu-bez-zazem-2.webp",
+          "alt": "Розетка подвійна накладна біла із золотою рамкою (без заземлення), фото 2"
+        },
+        {
+          "path": "rozetka-podviina-nakladna-bila-iz-zolotoiu-ramkoiu-bez-zazem-3.webp",
+          "alt": "Розетка подвійна накладна біла із золотою рамкою (без заземлення), фото 3"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "sku": "4332641",
+      "slug": "dysk-pylialnyi-werk-200x32x24t-po-derevu",
+      "name": "Диск пиляльний Werk 200x32x24T по дереву",
+      "category": "dysky-pylialni",
+      "price": 135,
+      "stock": 0,
+      "description": "Диск пиляльний із твердосплавними напайками (TCT) для різання деревини та плитних матеріалів на циркулярних і торцювальних пилах. Нові, в оригінальній упаковці.",
+      "attributes": {
+        "Бренд": "Werk",
+        "Країна виробництва": "Китай",
+        "Діаметр, мм": "200",
+        "Посадковий отвір, мм": "32",
+        "Кількість зубів": "24"
+      },
+      "tags": [
+        "hospodarstvo"
+      ],
+      "images": [
+        {
+          "path": "dysk-pylialnyi-werk-200x32x24t-po-derevu-1.webp",
+          "alt": "Диск пиляльний Werk 200x32x24T по дереву"
+        },
+        {
+          "path": "dysk-pylialnyi-werk-200x32x24t-po-derevu-2.webp",
+          "alt": "Диск пиляльний Werk 200x32x24T по дереву, фото 2"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "sku": "4332647",
+      "slug": "dysk-pylialnyi-werk-185x20x48t-po-derevu",
+      "name": "Диск пиляльний Werk 185x20x48T по дереву",
+      "category": "dysky-pylialni",
+      "price": 320,
+      "stock": 0,
+      "description": "Диск пиляльний із твердосплавними напайками (TCT) для різання деревини та плитних матеріалів на циркулярних і торцювальних пилах. Нові, в оригінальній упаковці.",
+      "attributes": {
+        "Бренд": "Werk",
+        "Країна виробництва": "Китай",
+        "Діаметр, мм": "185",
+        "Посадковий отвір, мм": "20",
+        "Кількість зубів": "48"
+      },
+      "tags": [
+        "hospodarstvo"
+      ],
+      "images": [
+        {
+          "path": "dysk-pylialnyi-werk-185x20x48t-po-derevu-1.webp",
+          "alt": "Диск пиляльний Werk 185x20x48T по дереву"
+        },
+        {
+          "path": "dysk-pylialnyi-werk-185x20x48t-po-derevu-2.webp",
+          "alt": "Диск пиляльний Werk 185x20x48T по дереву, фото 2"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "sku": "4332625",
+      "slug": "dysk-pylialnyi-werk-160x20x30t-po-derevu",
+      "name": "Диск пиляльний Werk 160x20x30T по дереву",
+      "category": "dysky-pylialni",
+      "price": 185,
+      "stock": 0,
+      "description": "Диск пиляльний із твердосплавними напайками (TCT) для різання деревини та плитних матеріалів на циркулярних і торцювальних пилах. Нові, в оригінальній упаковці.",
+      "attributes": {
+        "Бренд": "Werk",
+        "Країна виробництва": "Китай",
+        "Діаметр, мм": "160",
+        "Посадковий отвір, мм": "20",
+        "Кількість зубів": "30"
+      },
+      "tags": [
+        "hospodarstvo"
+      ],
+      "images": [
+        {
+          "path": "dysk-pylialnyi-werk-160x20x30t-po-derevu-1.webp",
+          "alt": "Диск пиляльний Werk 160x20x30T по дереву"
+        },
+        {
+          "path": "dysk-pylialnyi-werk-160x20x30t-po-derevu-2.webp",
+          "alt": "Диск пиляльний Werk 160x20x30T по дереву, фото 2"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "sku": "WE109145",
+      "slug": "dysk-pylialnyi-werk-180x32x24t-po-derevu",
+      "name": "Диск пиляльний Werk 180x32x24T по дереву",
+      "category": "dysky-pylialni",
+      "price": 185,
+      "stock": 0,
+      "description": "Диск пиляльний із твердосплавними напайками (TCT) для різання деревини та плитних матеріалів на циркулярних і торцювальних пилах. Нові, в оригінальній упаковці.",
+      "attributes": {
+        "Бренд": "Werk",
+        "Країна виробництва": "Китай",
+        "Діаметр, мм": "180",
+        "Посадковий отвір, мм": "32",
+        "Кількість зубів": "24"
+      },
+      "tags": [
+        "hospodarstvo"
+      ],
+      "images": [
+        {
+          "path": "dysk-pylialnyi-werk-180x32x24t-po-derevu-1.webp",
+          "alt": "Диск пиляльний Werk 180x32x24T по дереву"
+        },
+        {
+          "path": "dysk-pylialnyi-werk-180x32x24t-po-derevu-2.webp",
+          "alt": "Диск пиляльний Werk 180x32x24T по дереву, фото 2"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "sku": "4332620",
+      "slug": "dysk-pylialnyi-werk-190x30x24t-po-derevu",
+      "name": "Диск пиляльний Werk 190x30x24T по дереву",
+      "category": "dysky-pylialni",
+      "price": 125,
+      "stock": 0,
+      "description": "Диск пиляльний із твердосплавними напайками (TCT) для різання деревини та плитних матеріалів на циркулярних і торцювальних пилах. Нові, в оригінальній упаковці.",
+      "attributes": {
+        "Бренд": "Werk",
+        "Країна виробництва": "Китай",
+        "Діаметр, мм": "190",
+        "Посадковий отвір, мм": "30",
+        "Кількість зубів": "24"
+      },
+      "tags": [
+        "hospodarstvo"
+      ],
+      "images": [
+        {
+          "path": "dysk-pylialnyi-werk-190x30x24t-po-derevu-1.webp",
+          "alt": "Диск пиляльний Werk 190x30x24T по дереву"
+        },
+        {
+          "path": "dysk-pylialnyi-werk-190x30x24t-po-derevu-2.webp",
+          "alt": "Диск пиляльний Werk 190x30x24T по дереву, фото 2"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "sku": "4311621",
+      "slug": "dysk-pylnyi-haisser-tct-160x20-16-mm-24t",
+      "name": "Диск пильний Haisser TCT 160x20/16 мм, 24T",
+      "category": "dysky-pylialni",
+      "price": 220,
+      "stock": 0,
+      "description": "Диск пиляльний із твердосплавними напайками (TCT) для різання деревини та плитних матеріалів на циркулярних і торцювальних пилах. Нові, в оригінальній упаковці.",
+      "attributes": {
+        "Бренд": "Haisser",
+        "Діаметр, мм": "160",
+        "Посадковий отвір, мм": "20",
+        "Кількість зубів": "24"
+      },
+      "tags": [
+        "hospodarstvo"
+      ],
+      "images": [
+        {
+          "path": "dysk-pylnyi-haisser-tct-160x20-16-mm-24t-1.webp",
+          "alt": "Диск пильний Haisser TCT 160x20/16 мм, 24T"
+        },
+        {
+          "path": "dysk-pylnyi-haisser-tct-160x20-16-mm-24t-2.webp",
+          "alt": "Диск пильний Haisser TCT 160x20/16 мм, 24T, фото 2"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "sku": "4311622",
+      "slug": "dysk-pylnyi-haisser-tct-160x20-16-mm-48t",
+      "name": "Диск пильний Haisser TCT 160x20/16 мм, 48T",
+      "category": "dysky-pylialni",
+      "price": 250,
+      "stock": 0,
+      "description": "Диск пиляльний із твердосплавними напайками (TCT) для різання деревини та плитних матеріалів на циркулярних і торцювальних пилах. Нові, в оригінальній упаковці.",
+      "attributes": {
+        "Бренд": "Haisser",
+        "Діаметр, мм": "160",
+        "Посадковий отвір, мм": "20",
+        "Кількість зубів": "48"
+      },
+      "tags": [
+        "hospodarstvo"
+      ],
+      "images": [
+        {
+          "path": "dysk-pylnyi-haisser-tct-160x20-16-mm-48t-1.webp",
+          "alt": "Диск пильний Haisser TCT 160x20/16 мм, 48T"
+        },
+        {
+          "path": "dysk-pylnyi-haisser-tct-160x20-16-mm-48t-2.webp",
+          "alt": "Диск пильний Haisser TCT 160x20/16 мм, 48T, фото 2"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "sku": "S082",
+      "slug": "dysk-pylnyi-inter-craft-tct-200x60tx32",
+      "name": "Диск пильний Inter-Craft TCT 200x60Tx32",
+      "category": "dysky-pylialni",
+      "price": 175,
+      "stock": 0,
+      "description": "Диск пиляльний із твердосплавними напайками (TCT) для різання деревини та плитних матеріалів на циркулярних і торцювальних пилах. Нові, в оригінальній упаковці.",
+      "attributes": {
+        "Бренд": "Inter-Craft",
+        "Діаметр, мм": "200",
+        "Посадковий отвір, мм": "32",
+        "Кількість зубів": "60"
+      },
+      "tags": [
+        "hospodarstvo"
+      ],
+      "images": [
+        {
+          "path": "dysk-pylnyi-inter-craft-tct-200x60tx32-1.webp",
+          "alt": "Диск пильний Inter-Craft TCT 200x60Tx32"
+        },
+        {
+          "path": "dysk-pylnyi-inter-craft-tct-200x60tx32-2.webp",
+          "alt": "Диск пильний Inter-Craft TCT 200x60Tx32, фото 2"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "sku": "22-212",
+      "slug": "dysk-pylnyi-orion-210x30-mm-24-zuby-po-derevu",
+      "name": "Диск пильний Orion 210x30 мм, 24 зуби по дереву",
+      "category": "dysky-pylialni",
+      "price": 385,
+      "stock": 0,
+      "description": "Диск пиляльний із твердосплавними напайками (TCT) для різання деревини та плитних матеріалів на циркулярних і торцювальних пилах. Нові, в оригінальній упаковці.",
+      "attributes": {
+        "Бренд": "Orion",
+        "Діаметр, мм": "210",
+        "Посадковий отвір, мм": "30",
+        "Кількість зубів": "24"
+      },
+      "tags": [
+        "hospodarstvo"
+      ],
+      "images": [
+        {
+          "path": "dysk-pylnyi-orion-210x30-mm-24-zuby-po-derevu-1.webp",
+          "alt": "Диск пильний Orion 210x30 мм, 24 зуби по дереву"
+        },
+        {
+          "path": "dysk-pylnyi-orion-210x30-mm-24-zuby-po-derevu-2.webp",
+          "alt": "Диск пильний Orion 210x30 мм, 24 зуби по дереву, фото 2"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "sku": "S084",
+      "slug": "dysk-pylnyi-tct-150x22-2-mm-60-zubiv",
+      "name": "Диск пильний TCT 150x22.2 мм, 60 зубів",
+      "category": "dysky-pylialni",
+      "price": 325,
+      "stock": 0,
+      "description": "Диск пиляльний із твердосплавними напайками (TCT) для різання деревини та плитних матеріалів на циркулярних і торцювальних пилах. Нові, в оригінальній упаковці.",
+      "attributes": {
+        "Діаметр, мм": "150",
+        "Посадковий отвір, мм": "22.2",
+        "Кількість зубів": "60"
+      },
+      "tags": [
+        "hospodarstvo"
+      ],
+      "images": [
+        {
+          "path": "dysk-pylnyi-tct-150x22-2-mm-60-zubiv-1.webp",
+          "alt": "Диск пильний TCT 150x22.2 мм, 60 зубів"
+        },
+        {
+          "path": "dysk-pylnyi-tct-150x22-2-mm-60-zubiv-2.webp",
+          "alt": "Диск пильний TCT 150x22.2 мм, 60 зубів, фото 2"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "sku": "S085",
+      "slug": "dysk-pylnyi-inter-craft-tct-150x22-2-30t",
+      "name": "Диск пильний Inter-Craft TCT 150x22.2, 30T",
+      "category": "dysky-pylialni",
+      "price": 125,
+      "stock": 0,
+      "description": "Диск пиляльний із твердосплавними напайками (TCT) для різання деревини та плитних матеріалів на циркулярних і торцювальних пилах. Нові, в оригінальній упаковці.",
+      "attributes": {
+        "Бренд": "Inter-Craft",
+        "Діаметр, мм": "150",
+        "Посадковий отвір, мм": "22.2",
+        "Кількість зубів": "30"
+      },
+      "tags": [
+        "hospodarstvo"
+      ],
+      "images": [
+        {
+          "path": "dysk-pylnyi-inter-craft-tct-150x22-2-30t-1.webp",
+          "alt": "Диск пильний Inter-Craft TCT 150x22.2, 30T"
+        },
+        {
+          "path": "dysk-pylnyi-inter-craft-tct-150x22-2-30t-2.webp",
+          "alt": "Диск пильний Inter-Craft TCT 150x22.2, 30T, фото 2"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "sku": "S086",
+      "slug": "dysk-pylnyi-apro-210x1-4x32-50t-po-derevu",
+      "name": "Диск пильний APRO 210x1.4x32, 50T по дереву",
+      "category": "dysky-pylialni",
+      "price": 180,
+      "stock": 0,
+      "description": "Диск пиляльний із твердосплавними напайками (TCT) для різання деревини та плитних матеріалів на циркулярних і торцювальних пилах. Нові, в оригінальній упаковці.",
+      "attributes": {
+        "Бренд": "APRO",
+        "Діаметр, мм": "210",
+        "Посадковий отвір, мм": "32",
+        "Кількість зубів": "50"
+      },
+      "tags": [
+        "hospodarstvo"
+      ],
+      "images": [
+        {
+          "path": "dysk-pylnyi-apro-210x1-4x32-50t-po-derevu-1.webp",
+          "alt": "Диск пильний APRO 210x1.4x32, 50T по дереву"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "sku": "S088",
+      "slug": "dysk-pylnyi-inter-craft-tct-125x40tx22-2",
+      "name": "Диск пильний Inter-Craft TCT 125x40Tx22.2",
+      "category": "dysky-pylialni",
+      "price": 60,
+      "stock": 0,
+      "description": "Диск пиляльний із твердосплавними напайками (TCT) для різання деревини та плитних матеріалів на циркулярних і торцювальних пилах. Нові, в оригінальній упаковці.",
+      "attributes": {
+        "Бренд": "Inter-Craft",
+        "Діаметр, мм": "125",
+        "Посадковий отвір, мм": "22.2",
+        "Кількість зубів": "40"
+      },
+      "tags": [
+        "hospodarstvo"
+      ],
+      "images": [
+        {
+          "path": "dysk-pylnyi-inter-craft-tct-125x40tx22-2-1.webp",
+          "alt": "Диск пильний Inter-Craft TCT 125x40Tx22.2"
+        },
+        {
+          "path": "dysk-pylnyi-inter-craft-tct-125x40tx22-2-2.webp",
+          "alt": "Диск пильний Inter-Craft TCT 125x40Tx22.2, фото 2"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "sku": "S089",
+      "slug": "dysk-pylnyi-inter-craft-tct-125x24tx22-2",
+      "name": "Диск пильний Inter-Craft TCT 125x24Tx22.2",
+      "category": "dysky-pylialni",
+      "price": 70,
+      "stock": 0,
+      "description": "Диск пиляльний із твердосплавними напайками (TCT) для різання деревини та плитних матеріалів на циркулярних і торцювальних пилах. Нові, в оригінальній упаковці.",
+      "attributes": {
+        "Бренд": "Inter-Craft",
+        "Діаметр, мм": "125",
+        "Посадковий отвір, мм": "22.2",
+        "Кількість зубів": "24"
+      },
+      "tags": [
+        "hospodarstvo"
+      ],
+      "images": [
+        {
+          "path": "dysk-pylnyi-inter-craft-tct-125x24tx22-2-1.webp",
+          "alt": "Диск пильний Inter-Craft TCT 125x24Tx22.2"
+        },
+        {
+          "path": "dysk-pylnyi-inter-craft-tct-125x24tx22-2-2.webp",
+          "alt": "Диск пильний Inter-Craft TCT 125x24Tx22.2, фото 2"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "sku": "S090",
+      "slug": "kruh-zachysnyi-netkanyi-titan-abrasive-clean-strip-p46-125x2",
+      "name": "Круг зачисний нетканий Titan Abrasive Clean&Strip P46 125x22.2, м'який",
+      "category": "shlifuvalni-kruhy",
+      "price": 90,
+      "stock": 0,
+      "description": "Круг зачисний із нетканого абразивного матеріалу для болгарки: видаляє іржу, фарбу, окалину та нагар з металу, не прорізаючи основу. Посадка 22.23 мм, до 7650 об/хв. 1 зірка, soft, чорний; 7650 об/хв.",
+      "attributes": {
+        "Бренд": "Titan Abrasive",
+        "Країна виробництва": "Україна",
+        "Жорсткість": "м'яка"
+      },
+      "tags": [
+        "obrobka-metalu"
+      ],
+      "images": [
+        {
+          "path": "kruh-zachysnyi-netkanyi-titan-abrasive-clean-strip-p46-125x2-1.webp",
+          "alt": "Круг зачисний нетканий Titan Abrasive Clean&Strip P46 125x22.2, м'який"
+        },
+        {
+          "path": "kruh-zachysnyi-netkanyi-titan-abrasive-clean-strip-p46-125x2-2.webp",
+          "alt": "Круг зачисний нетканий Titan Abrasive Clean&Strip P46 125x22.2, м'який, фото 2"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "sku": "S091",
+      "slug": "kruh-zachysnyi-netkanyi-titan-abrasive-clean-strip-p46-125x2-2",
+      "name": "Круг зачисний нетканий Titan Abrasive Clean&Strip P46 125x22.2, середній",
+      "category": "shlifuvalni-kruhy",
+      "price": 120,
+      "stock": 0,
+      "description": "Круг зачисний із нетканого абразивного матеріалу для болгарки: видаляє іржу, фарбу, окалину та нагар з металу, не прорізаючи основу. Посадка 22.23 мм, до 7650 об/хв. 2 зірки, medium, синій.",
+      "attributes": {
+        "Бренд": "Titan Abrasive",
+        "Країна виробництва": "Україна",
+        "Жорсткість": "середня"
+      },
+      "tags": [
+        "obrobka-metalu"
+      ],
+      "images": [
+        {
+          "path": "kruh-zachysnyi-netkanyi-titan-abrasive-clean-strip-p46-125x2-2-1.webp",
+          "alt": "Круг зачисний нетканий Titan Abrasive Clean&Strip P46 125x22.2, середній"
+        },
+        {
+          "path": "kruh-zachysnyi-netkanyi-titan-abrasive-clean-strip-p46-125x2-2-2.webp",
+          "alt": "Круг зачисний нетканий Titan Abrasive Clean&Strip P46 125x22.2, середній, фото 2"
+        },
+        {
+          "path": "kruh-zachysnyi-netkanyi-titan-abrasive-clean-strip-p46-125x2-2-3.webp",
+          "alt": "Круг зачисний нетканий Titan Abrasive Clean&Strip P46 125x22.2, середній, фото 3"
+        },
+        {
+          "path": "kruh-zachysnyi-netkanyi-titan-abrasive-clean-strip-p46-125x2-2-4.webp",
+          "alt": "Круг зачисний нетканий Titan Abrasive Clean&Strip P46 125x22.2, середній, фото 4"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "sku": "S092",
+      "slug": "kruh-zachysnyi-netkanyi-titan-abrasive-clean-strip-p46-125x2-2-2",
+      "name": "Круг зачисний нетканий Titan Abrasive Clean&Strip P46 125x22.2, жорсткий",
+      "category": "shlifuvalni-kruhy",
+      "price": 100,
+      "stock": 0,
+      "description": "Круг зачисний із нетканого абразивного матеріалу для болгарки: видаляє іржу, фарбу, окалину та нагар з металу, не прорізаючи основу. Посадка 22.23 мм, до 7650 об/хв. 3 зірки, hard, фіолетовий.",
+      "attributes": {
+        "Бренд": "Titan Abrasive",
+        "Країна виробництва": "Україна",
+        "Жорсткість": "жорстка"
+      },
+      "tags": [
+        "obrobka-metalu"
+      ],
+      "images": [
+        {
+          "path": "kruh-zachysnyi-netkanyi-titan-abrasive-clean-strip-p46-125x2-2-2-1.webp",
+          "alt": "Круг зачисний нетканий Titan Abrasive Clean&Strip P46 125x22.2, жорсткий"
+        },
+        {
+          "path": "kruh-zachysnyi-netkanyi-titan-abrasive-clean-strip-p46-125x2-2-2-2.webp",
+          "alt": "Круг зачисний нетканий Titan Abrasive Clean&Strip P46 125x22.2, жорсткий, фото 2"
+        },
+        {
+          "path": "kruh-zachysnyi-netkanyi-titan-abrasive-clean-strip-p46-125x2-2-2-3.webp",
+          "alt": "Круг зачисний нетканий Titan Abrasive Clean&Strip P46 125x22.2, жорсткий, фото 3"
+        },
+        {
+          "path": "kruh-zachysnyi-netkanyi-titan-abrasive-clean-strip-p46-125x2-2-2-4.webp",
+          "alt": "Круг зачисний нетканий Titan Abrasive Clean&Strip P46 125x22.2, жорсткий, фото 4"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "sku": "S093",
+      "slug": "elektrody-zvariuvalni-monolith-life-d4-0-mm",
+      "name": "Електроди зварювальні Monolith Life d4.0 мм",
+      "category": "elektrody",
+      "price": 485,
+      "stock": 0,
+      "description": "Зварювальні електроди Monolith зі зниженою токсичністю виділень (серія Life, −28% за даними упаковки) для ручного дугового зварювання.",
+      "attributes": {
+        "Бренд": "Monolith",
+        "Країна виробництва": "Україна",
+        "Діаметр, мм": "4.0"
+      },
+      "tags": [
+        "zvariuvannia"
+      ],
+      "images": [
+        {
+          "path": "elektrody-zvariuvalni-monolith-life-d4-0-mm-1.webp",
+          "alt": "Електроди зварювальні Monolith Life d4.0 мм"
+        },
+        {
+          "path": "elektrody-zvariuvalni-monolith-life-d4-0-mm-2.webp",
+          "alt": "Електроди зварювальні Monolith Life d4.0 мм, фото 2"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "sku": "МР-3",
+      "slug": "elektrody-zvariuvalni-monolith-mr-3-d4-0-mm-5-kh",
+      "name": "Електроди зварювальні Monolith МР-3 d4.0 мм, 5 кг",
+      "category": "elektrody",
+      "price": 630,
+      "stock": 0,
+      "description": "Рутилові електроди для ручного дугового зварювання низьковуглецевих сталей змінним і постійним струмом; стабільна дуга, легке відділення шлаку.",
+      "attributes": {
+        "Бренд": "Monolith",
+        "Країна виробництва": "Україна",
+        "Діаметр, мм": "4.0"
+      },
+      "tags": [
+        "zvariuvannia"
+      ],
+      "images": [
+        {
+          "path": "elektrody-zvariuvalni-monolith-mr-3-d4-0-mm-5-kh-1.webp",
+          "alt": "Електроди зварювальні Monolith МР-3 d4.0 мм, 5 кг"
+        },
+        {
+          "path": "elektrody-zvariuvalni-monolith-mr-3-d4-0-mm-5-kh-2.webp",
+          "alt": "Електроди зварювальні Monolith МР-3 d4.0 мм, 5 кг, фото 2"
+        },
+        {
+          "path": "elektrody-zvariuvalni-monolith-mr-3-d4-0-mm-5-kh-3.webp",
+          "alt": "Електроди зварювальні Monolith МР-3 d4.0 мм, 5 кг, фото 3"
+        },
+        {
+          "path": "elektrody-zvariuvalni-monolith-mr-3-d4-0-mm-5-kh-4.webp",
+          "alt": "Електроди зварювальні Monolith МР-3 d4.0 мм, 5 кг, фото 4"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "sku": "S095",
+      "slug": "elektrody-zvariuvalni-monolith-mr-3-d3-0-mm-2-5-kh-2-pachky",
+      "name": "Електроди зварювальні Monolith МР-3 d3.0 мм, 2.5 кг (2 пачки)",
+      "category": "elektrody",
+      "price": 200,
+      "stock": 0,
+      "description": "Рутилові електроди для ручного дугового зварювання низьковуглецевих сталей змінним і постійним струмом; стабільна дуга, легке відділення шлаку.",
+      "attributes": {
+        "Бренд": "Monolith",
+        "Країна виробництва": "Україна",
+        "Діаметр, мм": "3.0"
+      },
+      "tags": [
+        "zvariuvannia"
+      ],
+      "images": [
+        {
+          "path": "elektrody-zvariuvalni-monolith-mr-3-d3-0-mm-2-5-kh-2-pachky-1.webp",
+          "alt": "Електроди зварювальні Monolith МР-3 d3.0 мм, 2.5 кг (2 пачки)"
+        },
+        {
+          "path": "elektrody-zvariuvalni-monolith-mr-3-d3-0-mm-2-5-kh-2-pachky-2.webp",
+          "alt": "Електроди зварювальні Monolith МР-3 d3.0 мм, 2.5 кг (2 пачки), фото 2"
+        },
+        {
+          "path": "elektrody-zvariuvalni-monolith-mr-3-d3-0-mm-2-5-kh-2-pachky-3.webp",
+          "alt": "Електроди зварювальні Monolith МР-3 d3.0 мм, 2.5 кг (2 пачки), фото 3"
+        },
+        {
+          "path": "elektrody-zvariuvalni-monolith-mr-3-d3-0-mm-2-5-kh-2-pachky-4.webp",
+          "alt": "Електроди зварювальні Monolith МР-3 d3.0 мм, 2.5 кг (2 пачки), фото 4"
+        }
+      ],
+      "isNew": false
+    },
+    {
+      "markdownOf": "S084",
+      "price": 160,
+      "stock": 0,
+      "defect": "Поверхня диска з іржею (корозія), зуби цілі",
+      "images": [
+        {
+          "path": "dysk-pylnyi-tct-150x22-2-mm-60-zubiv-utsinka-1.webp",
+          "alt": "Диск пильний TCT 150x22.2 мм, 60 зубів, уцінка, фото 1"
+        }
+      ]
     }
   ]
 }
