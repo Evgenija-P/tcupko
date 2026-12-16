@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="uk"><head><meta charset="utf-8"><meta name="robots" content="noindex"><title>Overflow probe</title>
+<style>body{font:12px/1.4 monospace;margin:8px}iframe{border:0;display:block}#out{white-space:pre-wrap}</style></head>
+<body><p id="state">running…</p><div id="out"></div><div id="box"></div>
+<script>
+const WIDTHS = [360, 390, 425, 768, 1024, 1366];
+const out = document.getElementById("out");
+const log = (s) => (out.textContent += s + "\n");
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+
+async function pages() {
+  const list = ["/", "/catalog", "/catalog?cond=markdown", "/about", "/contacts", "/delivery",
+    "/returns", "/offer", "/privacy", "/wholesale", "/cart", "/checkout", "/favorites",
+    "/search", "/search?q=%D0%B4%D0%B8%D1%81%D0%BA", "/no-such-page-404"];
+  const home = await (await fetch("/")).text();
+  const cats = [...new Set([...home.matchAll(/href="(\/catalog\/[^"?]+)"/g)].map((m) => m[1]))];
+  const cat = await (await fetch("/catalog")).text();
+  const prods = [...new Set([...cat.matchAll(/href="(\/product\/[^"]+)"/g)].map((m) => m[1]))];
+  const mk = await (await fetch("/catalog?cond=markdown")).text();
+  const mprods = [...new Set([...mk.matchAll(/href="(\/product\/[^"]+)"/g)].map((m) => m[1]))];
+  return [...list, ...cats.slice(0, 3), ...prods.slice(0, 4), ...mprods.slice(0, 2)];
+}
+
+function describe(el) {
+  const c = typeof el.className === "string" ? el.className.trim().split(/\s+/).slice(0, 8).join(".") : "";
+  const t = (el.textContent || "").trim().replace(/\s+/g, " ").slice(0, 50);
+  return `<${el.tagName.toLowerCase()}${c ? " ." + c : ""}> "${t}"`;
+}
+
+function probe(win) {
+  const d = win.document, root = d.documentElement;
+  const vw = root.clientWidth;
+  const over = root.scrollWidth - vw;
+  const bad = [];
+  for (const el of d.body.querySelectorAll("*")) {
+    const cs = win.getComputedStyle(el);
+    if (cs.position === "fixed" || cs.display === "none") continue;
+    const r = el.getBoundingClientRect();
+    if (r.width === 0 && r.height === 0) continue;
+    if (r.right <= vw + 0.5 && r.left >= -0.5) continue;
+    let p = el.parentElement, clipped = false;
+    while (p && p !== d.body) {
+      const ps = win.getComputedStyle(p);
+      if (ps.overflowX !== "visible") { clipped = true; break; }
+      p = p.parentElement;
+    }
+    if (clipped) continue;
+    if (el.parentElement && bad.includes(el.parentElement)) { bad.push(el); continue; }
+    bad.push(el);
+    el.__top = true;
+  }
+  const tops = bad.filter((e) => e.__top).slice(0, 6)
+    .map((e) => { const r = e.getBoundingClientRect(); return `    L${Math.round(r.left)} R${Math.round(r.right)} W${Math.round(r.width)} ${describe(e)}`; });
+  return { vw, over, tops };
+}
+
+(async () => {
+  localStorage.setItem("tcupko:cart", JSON.stringify([1,2,3,4,5,6].map((v) => ({ variantId: v, qty: 1 }))));
+  localStorage.setItem("tcupko:favorites", JSON.stringify([1,2,3,4,5,6]));
+  const list = await pages();
+  const box = document.getElementById("box");
+  let problems = 0;
+  for (const path of list) {
+    for (const w of WIDTHS) {
+      const f = document.createElement("iframe");
+      f.width = w; f.height = 900; f.src = path;
+      box.replaceChildren(f);
+      await new Promise((r) => (f.onload = r));
+      await sleep(1500);
+      let res;
+      try { res = probe(f.contentWindow); } catch (e) { log(`${path} @${w}: ERROR ${e.message}`); continue; }
+      if (res.over > 0 || res.tops.length) {
+        problems++;
+        log(`${path} @${w}: scroll +${res.over}px (vw ${res.vw})`);
+        res.tops.forEach((t) => log(t));
+      }
+    }
+    log(`ok-checked ${path}`);
+  }
+  box.replaceChildren();
+  document.getElementById("state").textContent = `DONE: ${list.length} pages x ${WIDTHS.length} widths, ${problems} with overflow`;
+})();
+</script></body></html>
