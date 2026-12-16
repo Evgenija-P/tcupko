@@ -14,16 +14,19 @@ const slides: Slide[] = [
     title: "Розпродаж залишків: магазин закривається",
     text: "Усе, що є в наявності, за чесними цінами. Що розпродано, того більше не буде.",
     cta: { href: "/catalog", label: "До каталогу" },
+    image: { desktop: "/hero/sale-desktop.webp", mobile: "/hero/sale-mobile.webp" },
   },
   {
     title: `−${DISCOUNT_PERCENT}% на все замовлення`,
     text: `Від ${DISCOUNT_MIN_QTY} шт одного товару або від ${formatPrice(DISCOUNT_MIN_SUBTOTAL)}. Знижки не сумуються.`,
     cta: { href: "/catalog", label: "Обрати товари" },
+    image: { desktop: "/hero/discount-desktop.webp", mobile: "/hero/discount-mobile.webp" },
   },
   {
     title: "Відправка щосереди та щосуботи",
     text: "Нова пошта, Укрпошта, Meest. Самовивіз у Дніпрі — за домовленістю.",
     cta: { href: "/delivery", label: "Умови доставки" },
+    image: { desktop: "/hero/delivery-desktop.webp", mobile: "/hero/delivery-mobile.webp" },
   },
 ];
 
