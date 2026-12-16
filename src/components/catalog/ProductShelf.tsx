@@ -45,7 +45,7 @@ export function ProductShelf({ id, title, link, products }: Props) {
       />
       <ul
         ref={rowRef}
-        className="-mx-4 flex snap-x snap-mandatory scroll-px-4 gap-3 overflow-x-auto px-4 pb-2 lg:mx-0 lg:scroll-px-0 lg:gap-6 lg:px-0 [&::-webkit-scrollbar]:hidden"
+        className="relative -mx-4 flex snap-x snap-mandatory scroll-px-4 gap-3 overflow-x-auto px-4 pb-2 lg:mx-0 lg:scroll-px-0 lg:gap-6 lg:px-0 [&::-webkit-scrollbar]:hidden"
       >
         {products.map((p) => (
           <li key={p.id} className="w-[171px] shrink-0 snap-start lg:w-[302px]">
