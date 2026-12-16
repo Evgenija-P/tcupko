@@ -1,10 +1,46 @@
 "use client";
 
 import { useRef, useState } from "react";
+import { getImageProps } from "next/image";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 import { ButtonLink } from "@/components/ui/Button";
 
-export type Slide = { title: string; text: string; cta: { href: string; label: string } };
+export type Slide = {
+  title: string;
+  text: string;
+  cta: { href: string; label: string };
+  image: { desktop: string; mobile: string };
+};
+
+/**
+ * Decorative background (alt=""): a portrait photo below 640px, a landscape one above. Below lg
+ * it fills the slide under a surface fade at the top, where the text sits; from lg it takes the
+ * right side and fades in from the left, so the products never sit under the text.
+ */
+function SlideImage({ image, first }: { image: Slide["image"]; first: boolean }) {
+  const common = {
+    alt: "",
+    fill: true,
+    loading: first ? "eager" : "lazy",
+    fetchPriority: first ? "high" : "auto",
+  } as const;
+  const { srcSet: mobile } = getImageProps({ ...common, src: image.mobile, sizes: "100vw" }).props;
+  const { props } = getImageProps({
+    ...common,
+    src: image.desktop,
+    sizes: "(min-width: 1312px) 768px, (min-width: 1024px) 60vw, 100vw",
+  });
+
+  return (
+    <div className="absolute inset-0 -z-10 lg:left-[max(40%,600px)] lg:[mask-image:linear-gradient(to_right,transparent,black_30%)]">
+      <picture>
+        <source media="(max-width: 639px)" srcSet={mobile} sizes="100vw" />
+        <img {...props} alt="" className="object-cover" />
+      </picture>
+      <div className="absolute inset-0 bg-linear-to-b from-surface from-30% to-transparent to-60% lg:hidden" />
+    </div>
+  );
+}
 
 /**
  * Figma hero slider: text slides on the brand surface, arrows and dots. Plain CSS scroll-snap,
@@ -40,8 +76,9 @@ export function HeroSlider({ slides }: { slides: Slide[] }) {
               role="group"
               aria-roledescription="slide"
               aria-label={`${i + 1} з ${slides.length}`}
-              className="flex min-h-[480px] w-full shrink-0 snap-center flex-col justify-center gap-4 p-4 pb-14 lg:min-h-[400px] lg:px-[72px]"
+              className="relative isolate flex min-h-[480px] w-full shrink-0 snap-center flex-col justify-start gap-4 p-4 pb-14 lg:min-h-[400px] lg:justify-center lg:px-[72px]"
             >
+              <SlideImage image={s.image} first={i === 0} />
               <Heading className="max-w-[560px] text-[32px] leading-10 font-bold tracking-[-0.3px] lg:text-h1">
                 {s.title}
               </Heading>
