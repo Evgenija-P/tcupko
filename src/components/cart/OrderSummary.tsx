@@ -5,7 +5,8 @@ type Line = { key: number; name: string; size: string; qty: number; price: numbe
 
 type Props = {
   lines: Line[];
-  totals: { count: number; subtotal: number; discount: number; total: number };
+  /** `discount` only on orders placed while the order discount existed */
+  totals: { count: number; subtotal: number; discount?: number; total: number };
   delivery: string;
 };
 
@@ -27,7 +28,7 @@ export function OrderSummary({ lines, totals, delivery }: Props) {
       </ul>
       <hr className="border-line-subtle" />
       <SumRow label={`Товари (${totals.count})`} value={formatPrice(totals.subtotal)} />
-      {totals.discount > 0 && <SumRow label="Знижка" value={`−${formatPrice(totals.discount)}`} />}
+      {!!totals.discount && <SumRow label="Знижка" value={`−${formatPrice(totals.discount)}`} />}
       <div className="flex flex-col gap-1 text-sm">
         <p className="text-ink-muted">Доставка</p>
         <p>за тарифами перевізника</p>
@@ -37,9 +38,7 @@ export function OrderSummary({ lines, totals, delivery }: Props) {
         <p className="flex-1 font-medium">До сплати</p>
         <p className="text-xl font-bold whitespace-nowrap">{formatPrice(totals.total)}</p>
       </div>
-      <p className="text-xs text-ink-muted">
-        Сума товарів до знижки. Знижку враховано один раз; доставка оплачується окремо.
-      </p>
+      <p className="text-xs text-ink-muted">Доставка оплачується окремо.</p>
       <p className="text-xs text-ink-muted">{delivery}</p>
     </aside>
   );

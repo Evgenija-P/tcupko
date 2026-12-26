@@ -42,15 +42,14 @@ document, this document wins.
 - Products have variants (size or none), stock lives on the variant. Filters are built from
   product attributes of the current category; tags = cross-category "purpose".
 - Shipping days: Wednesday and Saturday, cut-off 11:00 Europe/Kyiv.
-- Discount: 10% on the whole order if any product qty ≥ 15 OR cart subtotal ≥ 3500 UAH;
-  never stacked.
+- No order discounts (by quantity or by sum): the total is the sum of the lines. Removed
+  2026-12-26 by the owner's decision; `orders.discount` stays only for older orders.
 - Markdown ("уцінка", `products.defect_note` set): a separate copy of a product with its own
-  sku/price/stock. Its price is FINAL — excluded from the 10% discount and from the discount
-  thresholds. Shown after new items; returns for the described defect are not accepted.
+  sku/price/stock. Its price is FINAL. Shown after new items; returns for the described defect are not accepted.
   Data format for the owner: `docs/PRODUCTS.md`.
 - Stock is finite (sell-out, no restock): order decrements stock atomically, never below 0;
   `stock = 0` → product hidden from catalog and sitemap, product page 404.
-- Prices, discount and totals are computed **on the server** from the DB; the client sends
+- Prices and totals are computed **on the server** from the DB; the client sends
   only product ids and quantities. One pricing function in `src/lib/pricing.ts`.
 
 ## Main Rule: KISS / YAGNI

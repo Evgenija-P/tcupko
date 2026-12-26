@@ -2,8 +2,6 @@ import type { Metadata } from "next";
 import { Package } from "lucide-react";
 import { Container } from "@/components/base/Container";
 import { Breadcrumbs } from "@/components/catalog/Breadcrumbs";
-import { DISCOUNT_MIN_QTY, DISCOUNT_MIN_SUBTOTAL, DISCOUNT_PERCENT } from "@/constants/pricing";
-import { formatPrice } from "@/lib/format";
 import { WholesaleForm } from "./WholesaleForm";
 
 export const metadata: Metadata = {
@@ -14,10 +12,6 @@ export const metadata: Metadata = {
 };
 
 const benefits = [
-  {
-    title: `Знижка ${DISCOUNT_PERCENT} %`,
-    text: `від ${DISCOUNT_MIN_QTY} шт одного товару або від ${formatPrice(DISCOUNT_MIN_SUBTOTAL)} у замовленні`,
-  },
   {
     title: "В наявності на складі",
     text: "Залишки видно на сторінці кожного товару",

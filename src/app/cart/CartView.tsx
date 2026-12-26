@@ -6,7 +6,6 @@ import { CartRow, type Row } from "@/components/cart/CartRow";
 import { StockNotice } from "@/components/cart/StockNotice";
 import { SumRow } from "@/components/cart/SumRow";
 import { ButtonLink } from "@/components/ui/Button";
-import { DISCOUNT_MIN_QTY, DISCOUNT_PERCENT } from "@/constants/pricing";
 import { type StockChange, useStockChanges } from "@/lib/cart";
 import { formatPrice } from "@/lib/format";
 import { pluralUk } from "@/lib/plural";
@@ -30,7 +29,6 @@ export function CartView() {
 
 function Cart({ rows, changes }: { rows: Row[]; changes: StockChange[] }) {
   const totals = priceCart(rows);
-  const hasMarkdown = rows.some((r) => r.isMarkdown);
 
   return (
     <div className="flex flex-col gap-8 lg:flex-row lg:items-start">
@@ -46,7 +44,6 @@ function Cart({ rows, changes }: { rows: Row[]; changes: StockChange[] }) {
               key={r.variantId}
               row={r}
               change={changes.find((c) => c.variantId === r.variantId && c.now > 0)}
-              qtyHint={qtyHint(r, totals.discount > 0, totals.qtyByProduct)}
             />
           ))}
         </ul>
@@ -61,16 +58,6 @@ function Cart({ rows, changes }: { rows: Row[]; changes: StockChange[] }) {
       >
         <h2 className="text-xl font-semibold">Ваше замовлення</h2>
         <SumRow label={`Товари (${totals.count})`} value={formatPrice(totals.subtotal)} />
-        {totals.discount > 0 ? (
-          <SumRow label="Знижка" value={`−${formatPrice(totals.discount)}`} />
-        ) : (
-          totals.toThreshold > 0 && (
-            <p className="text-sm text-ink-accent">
-              До знижки {DISCOUNT_PERCENT}% — ще {formatPrice(totals.toThreshold)} або{" "}
-              {DISCOUNT_MIN_QTY} шт одного товару
-            </p>
-          )
-        )}
         <div className="flex flex-col gap-1 text-sm">
           <p className="text-ink-muted">Доставка</p>
           <p>за тарифами перевізника</p>
@@ -80,24 +67,13 @@ function Cart({ rows, changes }: { rows: Row[]; changes: StockChange[] }) {
           <p className="flex-1 font-medium">До сплати</p>
           <p className="text-xl font-bold whitespace-nowrap">{formatPrice(totals.total)}</p>
         </div>
-        <p className="text-xs text-ink-muted">
-          Знижку {DISCOUNT_PERCENT}% враховано один раз; доставка оплачується окремо.
-          {hasMarkdown && " Уцінені товари — за остаточною ціною, без знижки."}
-        </p>
+        <p className="text-xs text-ink-muted">Доставка оплачується окремо.</p>
         <ButtonLink href="/checkout" className="w-full">
           Оформити замовлення
         </ButtonLink>
       </aside>
     </div>
   );
-}
-
-/** "Add N more → 10 % off" on a line close to the per-product threshold. */
-function qtyHint(r: Row, discounted: boolean, qtyByProduct: Map<number, number>) {
-  if (discounted || r.isMarkdown) return null;
-  const missing = DISCOUNT_MIN_QTY - (qtyByProduct.get(r.productId) ?? 0);
-  if (missing <= 0 || missing > 5 || r.stock - r.qty < missing) return null;
-  return `Додайте ще ${missing} шт — знижка ${DISCOUNT_PERCENT}% на все замовлення`;
 }
 
 function Empty() {

@@ -50,7 +50,7 @@ Turnstile показує статус перевірки і, якщо вона �
    дані беруться з `data/pending-products.json` (sku, slug з назви латиницею, name, category,
    description, attributes, `sizes` → `variants` з розмірами, price = пропозиція або ціна власниці).
 2. Вітринні: окремий запис `{ markdownOf: "<sku>", price, stock, defect: "Вітринний екземпляр…" }`
-   (ціна остаточна, без знижки −10 %; код стане `<sku>-У`). Спершу уточнити, що саме не так.
+   (ціна остаточна; код стане `<sku>-У`). Спершу уточнити, що саме не так.
 3. Нові підкатегорії додати в `categories`: `osnashchennia` («Оснащення для інструменту») і
    `elektroustanovchi` («Електроустановчі вироби») під `hospodarski-tovary`,
    `pryladdia-zvariuvannia` («Приладдя для зварювання») під `zvariuvannia`.
