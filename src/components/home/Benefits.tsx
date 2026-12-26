@@ -1,6 +1,4 @@
-import { BadgePercent, MapPin, Package, Truck, type LucideIcon } from "lucide-react";
-import { DISCOUNT_MIN_QTY, DISCOUNT_MIN_SUBTOTAL, DISCOUNT_PERCENT } from "@/constants/pricing";
-import { formatPrice } from "@/lib/format";
+import { MapPin, Package, Truck, type LucideIcon } from "lucide-react";
 
 const items: { icon: LucideIcon; title: string; text: string }[] = [
   {
@@ -14,11 +12,6 @@ const items: { icon: LucideIcon; title: string; text: string }[] = [
     text: "Замовлення до 11:00 у день відправки їде того ж дня",
   },
   {
-    icon: BadgePercent,
-    title: `Знижка ${DISCOUNT_PERCENT}% на замовлення`,
-    text: `Від ${DISCOUNT_MIN_QTY} шт одного товару або від ${formatPrice(DISCOUNT_MIN_SUBTOTAL)} — автоматично в кошику`,
-  },
-  {
     icon: MapPin,
     title: "Самовивіз у Дніпрі",
     text: "Ринок «Курчатовський», а також центр і лівий берег — за домовленістю",
@@ -27,7 +20,7 @@ const items: { icon: LucideIcon; title: string; text: string }[] = [
 
 export function Benefits() {
   return (
-    <ul className="grid gap-6 rounded-xl bg-surface p-6 sm:grid-cols-2 lg:grid-cols-4 lg:p-8">
+    <ul className="grid gap-6 rounded-xl bg-surface p-6 sm:grid-cols-2 lg:grid-cols-3 lg:p-8">
       {items.map(({ icon: Icon, title, text }) => (
         <li key={title} className="flex gap-4">
           <span className="flex size-12 shrink-0 items-center justify-center rounded-full bg-accent-subtle text-accent-strong">

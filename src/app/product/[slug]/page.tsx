@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import Link from "next/link";
-import { BadgePercent, Banknote, RotateCcw, TriangleAlert, Truck } from "lucide-react";
+import { Banknote, RotateCcw, TriangleAlert, Truck } from "lucide-react";
 import { Container } from "@/components/base/Container";
 import { JsonLd } from "@/components/base/JsonLd";
 import { Breadcrumbs, type Crumb } from "@/components/catalog/Breadcrumbs";
@@ -10,7 +10,6 @@ import { FavoriteButton } from "@/components/favorites/FavoriteButton";
 import { BuyBox } from "@/components/product/BuyBox";
 import { ProductGallery } from "@/components/product/ProductGallery";
 import { Badge } from "@/components/ui/Badge";
-import { DISCOUNT_MIN_QTY, DISCOUNT_MIN_SUBTOTAL, DISCOUNT_PERCENT } from "@/constants/pricing";
 import { SITE_URL } from "@/constants/site";
 import { getProductPage, getSimilar } from "@/db/queries/product";
 import { formatPrice } from "@/lib/format";
@@ -52,7 +51,6 @@ export default async function ProductPage({ params }: PageProps<"/product/[slug]
   const similar = await getSimilar(p.id, p.category.id);
 
   const salePercent = p.oldPrice ? Math.round((1 - p.price / p.oldPrice) * 100) : 0;
-  const discounted = Math.round(p.price * (1 - DISCOUNT_PERCENT / 100));
 
   const crumbs: Crumb[] = [
     { label: "Головна", href: "/" },
@@ -129,8 +127,8 @@ export default async function ProductPage({ params }: PageProps<"/product/[slug]
                     <p className="text-base font-medium">Чому дешевше</p>
                     <p>{p.defectNote}</p>
                     <p className="text-ink-muted">
-                      Ціна остаточна, загальна знижка на неї не діє. Повернення через описаний
-                      недолік не приймається, з інших причин — на загальних умовах.
+                      Ціна остаточна. Повернення через описаний недолік не приймається, з інших
+                      причин — на загальних умовах.
                     </p>
                     {p.related[0] && (
                       <Link
@@ -144,19 +142,6 @@ export default async function ProductPage({ params }: PageProps<"/product/[slug]
                 </div>
               ) : (
                 <>
-                  <div className="flex gap-3 rounded-lg bg-surface p-4 text-sm">
-                    <BadgePercent className="size-5 shrink-0 text-ink-accent" aria-hidden />
-                    <div className="flex flex-col gap-1">
-                      <p className="text-base font-medium">
-                        Знижка {DISCOUNT_PERCENT}% на замовлення
-                      </p>
-                      <p className="text-ink-muted">
-                        Від {DISCOUNT_MIN_QTY} шт цього товару — {formatPrice(discounted)} / шт, або
-                        на весь кошик від {formatPrice(DISCOUNT_MIN_SUBTOTAL)}. Рахується
-                        автоматично.
-                      </p>
-                    </div>
-                  </div>
                   {p.related[0] && (
                     <Link
                       href={`/product/${p.related[0].slug}`}

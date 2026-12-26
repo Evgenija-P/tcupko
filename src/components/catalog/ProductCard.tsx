@@ -3,7 +3,6 @@ import Link from "next/link";
 import { AddToCartButton } from "@/components/cart/AddToCartButton";
 import { FavoriteButton } from "@/components/favorites/FavoriteButton";
 import { Badge } from "@/components/ui/Badge";
-import { DISCOUNT_MIN_QTY, DISCOUNT_PERCENT } from "@/constants/pricing";
 import { formatPrice } from "@/lib/format";
 
 export type ProductCardData = {
@@ -21,7 +20,7 @@ export type ProductCardData = {
   image: { src: string; alt: string } | null;
   isNew: boolean;
   isBestseller: boolean;
-  /** "Уцінка": final price, no order discount */
+  /** "Уцінка": final price */
   isMarkdown: boolean;
 };
 
@@ -77,11 +76,9 @@ export function ProductCard({ product: p }: { product: ProductCardData }) {
             </s>
           )}
         </p>
-        <p className="text-xs text-ink-accent">
-          {p.isMarkdown
-            ? "Вітринний екземпляр, ціна остаточна"
-            : `−${DISCOUNT_PERCENT}% від ${DISCOUNT_MIN_QTY} шт`}
-        </p>
+        {p.isMarkdown && (
+          <p className="text-xs text-ink-accent">Вітринний екземпляр, ціна остаточна</p>
+        )}
       </div>
 
       <p className="mt-auto flex items-center gap-1.5 text-xs">

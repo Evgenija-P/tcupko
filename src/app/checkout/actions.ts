@@ -19,7 +19,7 @@ export type PlaceOrderResult =
 
 const PAY_HOURS = 48;
 
-/** Prices, discount and totals come from the DB; the client sends only ids and quantities. */
+/** Prices and totals come from the DB; the client sends only ids and quantities. */
 export async function placeOrder(input: OrderInput): Promise<PlaceOrderResult> {
   const invalid = (error: string) => ({ ok: false, reason: "invalid", error }) as const;
 
@@ -63,7 +63,7 @@ export async function placeOrder(input: OrderInput): Promise<PlaceOrderResult> {
         delivery,
         payment,
         subtotal: totals.subtotal,
-        discount: totals.discount,
+        discount: 0, // no order discounts; the column keeps older orders
         total: totals.total,
         comment: comment || null,
         // IBAN ships after the money arrives, pickup is by arrangement

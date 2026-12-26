@@ -11,15 +11,7 @@ import { formatPrice } from "@/lib/format";
 
 export type Row = CartItem & { qty: number };
 
-export function CartRow({
-  row: r,
-  change,
-  qtyHint,
-}: {
-  row: Row;
-  change?: StockChange;
-  qtyHint: string | null;
-}) {
+export function CartRow({ row: r, change }: { row: Row; change?: StockChange }) {
   const href = `/product/${r.slug}`;
   const salePercent =
     r.oldPrice && !r.isMarkdown ? Math.round((1 - r.price / r.oldPrice) * 100) : 0;
@@ -66,7 +58,7 @@ export function CartRow({
               )}
             </p>
           )}
-          {r.isMarkdown && <p className="text-xs text-ink-muted">Ціна остаточна, без знижки</p>}
+          {r.isMarkdown && <p className="text-xs text-ink-muted">Ціна остаточна</p>}
         </div>
         <span className="hidden sm:flex">{remove}</span>
       </div>
@@ -82,7 +74,6 @@ export function CartRow({
         <span className="flex sm:hidden">{remove}</span>
       </div>
 
-      {qtyHint && <p className="text-sm text-ink-accent">{qtyHint}</p>}
       {change && (
         <div className="flex flex-col gap-1 rounded-lg bg-warning-subtle p-3">
           <p className="text-sm text-ink-warning">
