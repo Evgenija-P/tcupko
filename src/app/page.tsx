@@ -5,9 +5,7 @@ import { ProductShelf } from "@/components/catalog/ProductShelf";
 import { Benefits } from "@/components/home/Benefits";
 import { HeroSlider, type Slide } from "@/components/home/HeroSlider";
 import { ButtonLink } from "@/components/ui/Button";
-import { DISCOUNT_MIN_QTY, DISCOUNT_MIN_SUBTOTAL, DISCOUNT_PERCENT } from "@/constants/pricing";
 import { getCategoryTree, getShelf } from "@/db/queries/catalog";
-import { formatPrice } from "@/lib/format";
 
 const slides: Slide[] = [
   {
@@ -15,12 +13,6 @@ const slides: Slide[] = [
     text: "Усе, що є в наявності, за чесними цінами. Що розпродано, того більше не буде.",
     cta: { href: "/catalog", label: "До каталогу" },
     image: { desktop: "/hero/sale-desktop.webp", mobile: "/hero/sale-mobile.webp" },
-  },
-  {
-    title: `−${DISCOUNT_PERCENT}% на все замовлення`,
-    text: `Від ${DISCOUNT_MIN_QTY} шт одного товару або від ${formatPrice(DISCOUNT_MIN_SUBTOTAL)}. Знижки не сумуються.`,
-    cta: { href: "/catalog", label: "Обрати товари" },
-    image: { desktop: "/hero/discount-desktop.webp", mobile: "/hero/discount-mobile.webp" },
   },
   {
     title: "Відправка щосереди та щосуботи",
@@ -98,7 +90,7 @@ export default async function HomePage() {
           <h2 className="text-2xl font-bold lg:text-h2">Оптовим покупцям</h2>
           <p className="max-w-[664px] text-base opacity-85 lg:text-lg">
             Закуповуєте для підприємства або бригади? Надішліть перелік товарів і обсяги, і ми
-            підготуємо пропозицію з індивідуальними цінами.
+            підготуємо пропозицію.
           </p>
           <ButtonLink href="/wholesale" className="w-full sm:w-fit">
             Запросити пропозицію

@@ -363,7 +363,6 @@ function PaymentStep({
                 key={r.variantId}
                 row={r}
                 change={changes.find((x) => x.variantId === r.variantId && x.now > 0)}
-                qtyHint={null}
               />
             ))}
           </ul>
